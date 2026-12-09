@@ -92,9 +92,9 @@ Shortlist 5–8 thoughts and test them.
 
 Professionals overweight divergence; consumers weight relevance, craft and humour more (Smith et al., later study). Check T1 and T4 from the viewer's side, not the jury's. Jury weightings vary by Lion (e.g. Creative Effectiveness: 25% idea, 25% strategy, 50% results), so for award-minded work also write a one-line results hypothesis.
 
-### 3.7 Pick one, at most two alternates
+### 3.7 Top 3 routes, one recommended
 
-Recommend **one** idea; it must score **T2 = 5** (nothing like it in the category) and pass the originality gate O1–O8 (`checklists.md`); alternates must pass it too. Show at most **two** alternates, and only if they are genuinely different (different territory or device, not variations) and score 7+ on the review scale. Fewer is fine. A DBA-reported survey found 63% of clients prefer one route to three (The Drum, 2023); practitioners advise "multiple strong routes – not multiple versions of the same idea".
+Show the **top 3 routes**, so the user sees creative range, and **recommend one**. The three must be genuinely different: a different real moment **and** a different lever (`ambition-engine.md`), never variations. The recommended route scores **T2 = 5**, ≥8 on both A1 scales (felt + real, surprise) and passes O1–O8 and F1, F2, R-real; the other two pass every hard gate, score 7+ on the review scale and ≥7 on both A1 scales. Fewer than three only if the pool honestly can't produce them; say so. A DBA-reported survey found 63% of clients prefer one route to three (The Drum, 2023); practitioners advise "multiple strong routes – not multiple versions of the same idea".
 
 ### 3.8 Internal review: the 1–10 creative scale
 
@@ -142,6 +142,7 @@ INSIGHT          [step 8 line]
 RECOMMENDED: "[Title]"  — [score]/10
 Concept          [one line; ooh test: yes] (`hook-engine.md` §1)
 Feeling          [laugh | smile | warmth | pride | lump | relief], peaks at [n] s ([the frame]) · felt test ✓ (`feeling-engine.md`)
+Ambition         Felt/Real [n]/10 · Surprise [n]/10 · lever: [..] · braver pass: yes (`ambition-engine.md`)
 Real life        ✓ moment: "[observed moment]" ([source]) · constructs: none | 1: [..] because [..] (`audience-mind.md` §6)
 Frame 1          [what we see and hear in 0–1 s; the brand asset inside it]
 Length           [n s · reason · cutdowns] (`story-craft.md` §1)
@@ -159,12 +160,12 @@ Risks            [top 3 with fixes]
 Freshness        [searches run, en + local · nearest match → action · ledger clear · bank clear] (`originality-engine.md`)
 Novelty          [nearest existing ad | none found] · [nearest ledger idea] · [why different at the mechanic level]
 
-ALTERNATES (≤2, one line each, only if ≥7/10)
-B "[Title]" — [one sentence] · [device] · Feeling: [x] at [n] s · [score]/10 · Novelty: [nearest ad | none found] · [nearest ledger idea] · [mechanic difference] · why not first: [..]
-C "[Title]" — [one sentence] · [device] · Feeling: [x] at [n] s · [score]/10 · Novelty: [nearest ad | none found] · [nearest ledger idea] · [mechanic difference] · why not first: [..]
+ROUTES B and C (different moment AND lever; each ≥7/10 and ≥7 on both A1 scales; 3–4 lines each)
+B "[Title]" — [concept line] · moment: [..] · lever: [..] · Feeling: [x] at [n] s · Felt/Real [n] · Surprise [n] · [score]/10 · Novelty: [nearest ad | none found] · [nearest ledger idea] · [mechanic difference] · why not first: [..]
+C "[Title]" — [concept line] · moment: [..] · lever: [..] · Feeling: [x] at [n] s · Felt/Real [n] · Surprise [n] · [score]/10 · Novelty: [nearest ad | none found] · [nearest ledger idea] · [mechanic difference] · why not first: [..]
 ```
 
-Then score the recommended idea only on the 16-point gate, the positioning re-check and L1–L10 (`checklists.md`). In the default output show only T1–T7, the 1–10 score, the `Feeling` and `Real life` lines and the `Freshness:` line, plus one line `Other gates: pass / fails: …` (O1–O8 included) (`SKILL.md`). After GATE A, append the idea and shown alternates to `idea-ledger.md`.
+Then score the recommended idea only on the 16-point gate, the positioning re-check and L1–L10 (`checklists.md`). In the default output show only T1–T7, the 1–10 score, the `Feeling`, `Real life` and `Ambition` lines and the `Freshness:` line, plus one line `Other gates: pass / fails: …` (O1–O8 included) (`SKILL.md`). After GATE A, append the idea and shown alternates to `idea-ledger.md`.
 
 **Brand lines.** When a brand playbook exists, the end line and any tagline come from its approved lines. You may propose a new line only labelled "for Brand team review", and never put it in the end frame by default. With no playbook, use the line in use; a new line is still labelled a proposal.
 
@@ -199,4 +200,5 @@ Label it "for idea, not for look"; prefer deliberately rough or stylised previs 
 | Blaming the client | Droga: difficult clients as "an alibi" for mediocre work (headline paraphrase) [S] — find a better idea instead |
 | Unsound but persuasive | Bernbach's warning: check T1 before polishing |
 | Spectacle without concept (FOOH, AI gloss) | The device dramatises the one benefit (`creative-devices.md`) |
+| Nice, not great | True and warm but expected: a sitcom moment. A1 surprise <8; back through `ambition-engine.md` |
 | Clever, not felt | A rule to explain, a symbolic object, a magic premise; the honest reaction is "clever". F2 and R-real (`feeling-engine.md`, `audience-mind.md` §6) |

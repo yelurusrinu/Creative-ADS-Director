@@ -35,6 +35,18 @@ Write 5–8 one-line **moments** drawn from the person file, the dossier, the ge
 - Concrete markers stop the drift into generic metaphor (carried over from the previous anti-sameness rules) **(synthesis)**.
 - Prepare properly first: in the incubation meta-analysis, a longer preparation period gave a bigger benefit (Sio & Ormerod 2009, 117 studies, mean d ≈ 0.29) **(source)**.
 
+## Three passes, then cross-pollinate (step 9)
+
+Generate in **three independent passes**, each with its own seeds and its own levers from `ambition-engine.md`, so the pool doesn't start from one place:
+
+| Pass | Seeds | Levers to favour |
+|---|---|---|
+| 1 Real moments | E1 moments from the person file and pulse | Perspective, time, structure and format |
+| 2 Reframes of the category truth | The category's bad thing, cliché or complaint (been-done bank, 2–3 star reviews) | Reframe, exaggeration, bold act |
+| 3 Rival-map white space | The unowned CEP and the rivals' blind spots (`positioning.md` §6a) | Scale, collision, bold act |
+
+Run E2–E6 inside each pass. Then **cross-pollinate**: take the top 3 from each pass and combine (pass 1's moment told through pass 2's reframe or pass 3's scale). The raw pool is **at least 60 titles** across the passes. Then the ambition engine's braver pass and A1, then E7 onwards.
+
 ## E2 Write the obvious first, then ban it (serial order)
 
 Before any real generation, write the **10 ideas every agency would write for this brief**, plus every stock situation, line and visual from the `been-done-bank.md` sections read in E0, plus the E0 ledger and brand list. This is the **negative list**. No later idea may match an item on it by mechanism.
@@ -51,7 +63,7 @@ Sample 6–10 **ordinary** personas, each as occupation + city + age. Make the c
 
 Examples of the register: a 52-year-old electrician in Jalandhar · a 19-year-old ITI student in Nashik · a 34-year-old night-shift nurse in Kochi · a 61-year-old retired bank clerk in Patna · a 27-year-old pharmacy counter clerk in Guwahati. Never "a Cannes-winning CD", "a genius copywriter" or "a visionary founder".
 
-Each persona, seeded with a different E1 moment, writes **3–5 short idea titles** (≤10 words: real moment + true detail + what the brand does). Rotate a different device family from `creative-devices.md` per persona so the batches don't share a lens. Target 30–60 titles in total, in one context.
+Each persona, seeded with a different E1 moment, writes **3–5 short idea titles** (≤10 words: real moment + true detail + what the brand does). Rotate a different device family from `creative-devices.md` per persona so the batches don't share a lens. Target at least 60 titles across the three passes, in one context.
 
 - Ordinary personas sampled from a large persona bank matched humans on unique category combinations (208 vs 208); creative-entrepreneur personas reached 164 and the default LLM 89 (Deng, Brucks & Toubia) **(verify)**.
 - Ordinary personas plus chain-of-thought reached 240 vs a human baseline of 196 in the second study; a third-party summary gives a different figure, so the exact gain is uncertain **(verify)**.

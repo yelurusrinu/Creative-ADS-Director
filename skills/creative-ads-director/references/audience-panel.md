@@ -45,10 +45,11 @@ Mark regional, vernacular, older, rural and minority seats **low-confidence**.
    3. At the peak, which brand was it? (if a seat names a rival or "any brand", the peak fails the swap test)
    4. What did you feel, and when? (the second, and the feeling in their own words)
    5. Does this happen in real life? Who do you know who does this?
-   6. Tomorrow, what would you remember?
-   7. Would you send this to anyone? Who, and what would you type?
-   8. Anything confusing, cringe or offensive?
-   9. Forced ranking of all options.
+   6. Have you seen anything like this? Would you tell someone about it tomorrow, and how would you describe it? (described by its leap = surprise; by its plot or "a nice family ad" = not)
+   7. Tomorrow, what would you remember?
+   8. Would you send this to anyone? Who, and what would you type?
+   9. Anything confusing, cringe or offensive?
+   10. Forced ranking of all options.
 
    **Felt and real fail:** if most seats (more than half) answer question 4 with "clever", "weird", "interesting" or nothing, or question 5 with "no" or "not real", the option fails, whatever its rank, and goes back to step 9 from a real moment (`feeling-engine.md` §5, `audience-mind.md` §6).
 
@@ -58,7 +59,7 @@ Mark regional, vernacular, older, rural and minority seats **low-confidence**.
 
 ## 4. Round 1: after concepts (step 10)
 
-Stimulus: each idea as its concept line + frame 1 + a 3-line story. Use: **choose** the idea to recommend (rank + objections + the felt and real answers, then the CD decides; the panel has no vote) and **fix** what seats found (brand misattributed, a cringe read, confusion, a cultural risk). A fix that changes the mechanism sends the idea back through the step 9 tests. Then GATE A.
+Stimulus: each of the top 3 routes as its concept line + frame 1 + a 3-line story, plus the control. Seats that call a route "seen it" or describe it only by plot lower its A1 surprise score. Use: **choose** the idea to recommend (rank + objections + the felt and real answers, then the CD decides; the panel has no vote) and **fix** what seats found (brand misattributed, a cringe read, confusion, a cultural risk). A fix that changes the mechanism sends the idea back through the step 9 tests. Then GATE A.
 
 ## 5. Round 2: after the script and hooks (step 12)
 
@@ -69,7 +70,7 @@ Stimulus: 10–15 hooks (blind, with a category-typical hook as control) and the
 ```
 PANEL (simulated, 8 seats + 3 lenses; ranking and problem-finding only)
 R1 concepts  rank: A 5/8 first · B 2/8 · control 1/8 · spread: [who split and why]
-Felt / real  felt: 6/8 (smile at 0:09, lump at 0:21) · real: 7/8 · "clever"/"weird"/"not real": 1/8
+Felt / real  felt: 6/8 (smile at 0:09, lump at 0:21) · real: 7/8 · "clever"/"weird"/"not real": 1/8 · never seen it / would tell: 5/8
 R2 hooks     top 3: H4, H1, H9 · silent-frame test ✓ · brand named unprompted: 6/8 · brand at the peak: 7/8 · drop point: 0:0x
 Fixed        [objection → change], [objection → change]
 Open         [unfixed risk]

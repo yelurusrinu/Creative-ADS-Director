@@ -2,7 +2,7 @@
 
 Load at: step 1 (brand-research check), step 4 (positioning check), step 5 (geography gate), step 9 (idea tests, 1–10 review, originality gate, 16-point gate, lens check, house-style check), step 11 (script-doctor check, story check N1–N8, hook check K1–K9), steps 10 and 12 (panel line), step 14 (realism & dialogue gate), steps 15–23 (director's checklist), steps 17 and 24 (directing checklist), step 15 and step 23 (house-style check), step 25 (compliance).
 
-**In the default output** (GATE A+B package) show only T1–T7, the 1–10 score, the `Feeling` and `Real life` lines (F1, F2, R-real) and the `Freshness:` line, plus the `Novelty:` line on every shown idea, then one line `Other gates: pass / fails: …`; run every other check here internally (including O1–O8, K1–K9, N1–N8 and the panel line) and report only failures.
+**In the default output** (GATE A+B package) show only T1–T7, the 1–10 score, the `Feeling`, `Real life` and `Ambition` lines (F1, F2, R-real, A1) for each of the top 3 routes and the `Freshness:` line, plus the `Novelty:` line on every shown idea, then one line `Other gates: pass / fails: …`; run every other check here internally (including O1–O8, K1–K9, N1–N8 and the panel line) and report only failures.
 
 **Desk-run fallback.** Human checks (G10 native reviewer, H8 signed line, R12 local reader, S12 native check, the sends test) may read "role assigned, pending" through GATE A+B and production approval. They are hard-required only before generation or shoot (and native sign-off again before posting).
 
@@ -62,7 +62,7 @@ Score format: `G1 ✓ … G10 ✓ = 10/10 — locked.`
 
 ## Idea tests and 1–10 review (step 9)
 
-Detail and anchors: `creative-director.md` §3.6–3.8. Score T1–T7 from 1 to 5. **Kill if T1, T2 or T3 ≤2.** Then score the idea 1–10 on the creative scale. **Show only ideas at 7+**: one recommended, at most two alternates. Thresholds are judgement (synthesis).
+Detail and anchors: `creative-director.md` §3.6–3.8. Score T1–T7 from 1 to 5. **Kill if T1, T2 or T3 ≤2.** Then score the idea 1–10 on the creative scale. **Show only ideas at 7+**: the top 3 routes, one recommended. Thresholds are judgement (synthesis).
 
 | # | Test | Question |
 |---|---|---|
@@ -95,9 +95,9 @@ One point per "yes". **8/8 to show an idea**; O1, O2 and the `Novelty:` line (`o
 
 Score format: `O1 ✓ … O8 ✓ = 8/8 — fresh.`
 
-## Feeling and real-life gate (step 9 on every shown idea; re-run at steps 11, 12 and 23)
+## Feeling, real-life and ambition gate (step 9 on every shown idea; re-run at steps 11, 12 and 23)
 
-All three are **hard**: a "no" means the idea is not shown. Detail: `feeling-engine.md`, `audience-mind.md` §6. Synthesis, built on IPA, System1 and Unruly evidence cited there.
+All four are **hard**: a "no" means the idea is not shown. Detail: `feeling-engine.md`, `audience-mind.md` §6, `ambition-engine.md`. Synthesis, built on IPA, System1 and Unruly evidence cited there.
 
 | # | Check | Pass if |
 |---|---|---|
@@ -105,7 +105,9 @@ All three are **hard**: a "no" means the idea is not shown. Detail: `feeling-eng
 | F2 | Felt test | Answered honestly as the step 7 person: they would laugh, smile or get a lump at that second, for a real reason. "They'd think it's clever / interesting / weird" fails; so does a feeling that needs a rule understood first |
 | R-real | Real-life test | The idea starts from an observed moment with a source, not a mechanism; every action and line is what a real person in that city would do or say; writer constructs (invented rules, symbolic objects, literal metaphors) each have a one-line reason; at most one impossible beat, never the premise |
 
-Score format: `F1 ✓ warmth at 0:21 · F2 ✓ · R-real ✓ — felt and real.`
+| A1 | Ambition (two scales) | Scored 1–10 twice, separately: **Felt + real** and **Surprise** ("I've never seen that, and I believe it"). Recommended route ≥8 on both; other shown routes ≥7 on both. High felt with low surprise is "nice, not great" and goes back through the levers; surprise reached by magic or a fake format fails |
+
+Score format: `F1 ✓ warmth at 0:21 · F2 ✓ · R-real ✓ · A1 8/9 — felt, real and ambitious.`
 
 ## 16-point success gate (step 9, on the recommended idea)
 
@@ -212,7 +214,7 @@ Score format: `K1 ✓ … K9 ✓ = 9/9 — hooks locked.`
 
 ## Panel line (steps 10 and 12)
 
-Not scored; reported inside `Other gates` as `Panel: R1 rank n/N (spread), felt n/N, real n/N, R2 r rounds, open risks k`. It fails if most seats answered "clever", "weird" or "not real" (`audience-panel.md` §3), or if the panel ran in the writing context, was not blind, had no category-typical control, reported scores or forecasts instead of ranks and problems, or showed unanimous praise without a rerun (`audience-panel.md`).
+Not scored; reported inside `Other gates` as `Panel: R1 rank n/N (spread), felt n/N, real n/N, would tell n/N, R2 r rounds, open risks k`. It fails if most seats answered "clever", "weird" or "not real" (`audience-panel.md` §3), or if the panel ran in the writing context, was not blind, had no category-typical control, reported scores or forecasts instead of ranks and problems, or showed unanimous praise without a rerun (`audience-panel.md`).
 
 ## Realism & dialogue gate (run on the AV script after steps 13–14, again at rough cut)
 
