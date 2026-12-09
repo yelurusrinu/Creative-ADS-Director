@@ -1,6 +1,6 @@
 # Sector playbooks
 
-Load at: step 1 (brand research: category regulation), step 3 (sector diagnosis); again at steps 10, 14 and 22 for realism, directing defaults and compliance.
+Load at: step 1 (brand research: category regulation), step 3 (sector diagnosis); again at steps 13, 17 and 25 for realism, directing defaults and compliance.
 
 Emotion, product role, codes and directing defaults are **(synthesis)** from the research, not tested per sector. Regulatory lines are sourced and lead with India. Always confirm current rules with the client's legal team before release.
 
@@ -25,7 +25,7 @@ ASCI SGC labelling tiers, label wording, IT Rules 2026 and Meta's label: `checkl
 
 ## Records
 
-The **Camera engine** and **Seams** rows are defaults for a one-take. When the idea is deadpan or a demo, use locked-frame or cut grammar instead and read the Seams row as cut options; add an impossible beat only when it carries the idea (`house-style.md` H1, H3).
+The **Camera engine** and **Seams** rows apply when the idea is a one-take, which is an option, not the default. Otherwise use locked tableau vignettes or cuts and read the Seams row as cut options; add an impossible beat only when it is the idea (`house-style.md` H1, H2, H7).
 
 ### 1. Soft drinks and beverages
 

@@ -1,6 +1,6 @@
 # What matters most: a ranked factor model for ad success
 
-Load at: the start of every job (director's priority order), step 4 (positioning: what the ad can and cannot move), step 8 (the idea: success gate and all-directions stress test), step 12 (director's vision), step 20 (director's cut), teardown mode, and whenever a client asks "what will make this work?".
+Load at: the start of every job (director's priority order), step 4 (positioning: what the ad can and cannot move), step 9 (the idea: success gate and all-directions stress test), step 15 (director's vision), step 23 (director's cut), teardown mode, and whenever a client asks "what will make this work?".
 
 **Evidence grades** (from the research notes): **A** = large multi-campaign econometric or sales-linked dataset · **B** = large observational dataset from a vendor selling a related tool · **C** = platform self-report or single case · **O** = opinion or framework. Convert to the five output tags with the legend in `SKILL.md`. Almost every headline number comes from a party with a commercial interest (TV bodies, pre-testing vendors, platforms): all are **(vendor)**. The *direction* holds across rival vendors (NCS, System1, Kantar, Thinkbox); treat the *magnitudes* as ±.
 

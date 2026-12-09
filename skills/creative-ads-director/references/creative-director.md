@@ -1,6 +1,6 @@
 # Creative director: own, judge, kill, protect and sell the idea
 
-Load at: the start of every job, step 2 (brief interrogation), step 8 (the idea: the whole process below), GATE A (presenting), and whenever the user pushes back on an idea. Devices for the idea step: `creative-devices.md`; formats and one-take structures: `success-patterns.md`; cases: `case-library.md`; the one-glance image test: `art-direction.md`.
+Load at: the start of every job, step 2 (brief interrogation), step 9 (the idea: the whole process below), step 10 (the panel informs, the CD decides), GATE A (presenting), and whenever the user pushes back on an idea. Idea generation for step 9: `originality-engine.md` (with `been-done-bank.md` and `idea-ledger.md`); devices: `creative-devices.md`; formats and one-take structures: `success-patterns.md`; cases: `case-library.md`; the one-glance image test: `art-direction.md`.
 
 Source notes: `research_notes/Creative director craft/` (`cd_role_mindset.md`, `idea_generation_methods.md`, `campaign_platforms.md`, `review_and_selling_work.md`). Legacy tags: **[V]** quote confirmed on the cited page · **[S]** search snippet or secondary compilation, wording probably right · **[UNVERIFIED]** widely circulated, no primary source found · **(vendor)** · **(synthesis)**. Convert to the five output tags when quoting (legend in `SKILL.md`).
 
@@ -33,9 +33,9 @@ Copywriters and art directors make the work, the strategist defines the problem,
 
 **Never** make scam or ghost work (unapproved, uncommissioned, made for awards). Ford Figo / JWT India, March 2013: offensive unapproved print ads entered at Goafest led to exits and apologies from Ford and WPP (Campaign India, CNN Money). Spec work is labelled spec (`checklists.md`).
 
-## 3. The idea process (step 8)
+## 3. The idea process (step 9)
 
-Run 3.1–3.8 internally. Show the user only the output block in section 5. Divergence (3.4) and convergence (3.6–3.8) are separate phases: no scoring while generating (Young's steps 2–4 vs 5; IDEO "defer judgment").
+Run 3.1–3.8 internally. Show the user only the output block in section 5. Divergence (3.4–3.5, run by `originality-engine.md`) and convergence (3.6–3.8) are separate phases: no scoring while generating (Young's steps 2–4 vs 5; IDEO "defer judgment").
 
 ### 3.1 Brief interrogation
 
@@ -43,29 +43,31 @@ Restate in four lines before any idea: **the problem** (what is in the way of th
 
 ### 3.2 Insight
 
-Use the step 7 insight line (`india-insight.md` test). If it fails the test, stop and fix it; no idea outruns a false insight.
+Use the step 8 insight line (`india-insight.md` test). If it fails the test, stop and fix it; no idea outruns a false insight.
 
 ### 3.3 Territories (3–5)
 
-Each territory is one sentence: a tension or truth + an angle. Draw them from different sources so they don't converge: the product truth ("inherent drama", Burnett), the audience tension (pulse), the category convention to break (zag, BBH), a cultural moment, the brand's own asset or history.
+Each territory is one sentence: a tension or truth + an angle. Draw them from different sources so they don't converge: the product truth ("inherent drama", Burnett), the audience tension (pulse), the category convention to break (zag, BBH), a cultural moment, the brand's own asset or history, the rival map.
+
+**Territory family: rivalry play** (from `brand-research.md` §1a and the stance in `positioning.md` §6a). Formats: an **indirect jab** (the rival recognisable by convention, never named) · **turning a rival's famous line or asset against them** (a reference, not a copy) · a **category-wide reversal** of a rival's convention · a **friendly banter** format (an open, good-humoured exchange in the Zomato–Swiggy style). Guardrails, all hard:
+- India, ASCI Code Chapter IV (fair in competition): no denigration of a rival or its product; any comparison fair, factual and verifiable; no use of a rival's name, trademark or goodwill that misleads or takes unfair advantage **(source; verify the current clause wording before release)**. Trademark law may also bite (verify with legal).
+- **Default to indirect.** Never name or show the rival's brand, logo or pack without written legal OK.
+- The peak swap test (N4, T3) must still pass: the jab lands because of **our** asset or product behaviour.
+- The rival's recent ads stay on the ban list for copying: borrow a convention to reverse it, never their characters, lines or sequence.
 
 ### 3.4 Raw thoughts (volume, no judging)
 
-Aim for **30–60 one-line thoughts** across territories (IDEO cites up to 100 ideas in 60 minutes for a group). Each is one line: situation + device + what the brand does. Never shown to the user.
+Generate **30–60 short idea titles** with `originality-engine.md`: seeds from real observation (E1), the obvious written and banned first (E2), 6–10 randomly sampled ordinary personas (E3), a second round past the obvious (E4). Each title is one line: situation + device + what the brand does. Never shown to the user.
 
-### 3.5 Anti-sameness rules for an AI
+### 3.5 Originality: the engine, the bank and the ledger
 
-LLM ideas are measurably more homogeneous than human ones, within and across models (Meincke, Mollick & Terwiesch 2024; arXiv 2501.19361), and regress to stock ad tropes: 71% of emergent content in plain re-expansions was generic metaphor (arXiv 2509.25767). Counter it mechanically:
+LLM ideas are measurably more homogeneous than human ones, within and across models (Meincke, Mollick & Terwiesch 2024; arXiv 2501.19361), and regress to stock ad tropes: 71% of emergent content in plain re-expansions was generic metaphor (arXiv 2509.25767). The countermeasures now live in three files; run them in this order:
 
-| # | Rule | How |
+| Before generating | While generating | Before showing |
 |---|---|---|
-| 1 | Ban the obvious first | Before generating, write the banned list and drop any raw thought that matches it: (a) the 10–20 most obvious ideas and category clichés for this brand; (b) the brand's own last 3 ads; (c) **this skill's own cases from the same category** in `case-library.md` and `success-patterns.md` (e.g. the Whoscall decode, rejected callers pleading at the gate, for any calls, telecom or app brand); (d) **competitors' recent ads** found in brand research (dossier). Borrowing a mechanism from another category stays allowed |
-| 2 | Step by step | Territories → ideas per territory → a "make each more distinct from the others" pass. Chain-of-thought gave the most diverse pool in Meincke et al. |
-| 3 | Concrete markers in | Feed each batch real specifics from the dossier and geography lock: a product fact, a real customer phrase, a named object, a place and hour. Abstractions decay into metaphor clichés |
-| 4 | Rotate provocations | Each batch uses a different device family from `creative-devices.md` (exaggeration, reversal, absence, act-not-ad, competitor hijack, public test, format borrowed from culture, recurring character). Never "be more creative" |
-| 5 | Keep outliers | Cluster the raw thoughts; keep the best of each cluster **plus** the strangest outlier. Switching models alone doesn't fix sameness |
-| 6 | Sniff test | "Would 10 agencies write this?" / "Is this AI?" — if yes, kill or push it |
-| 7 | Combine two devices | Freshness often comes from pairing (torture test + mascot; absence + topical) |
+| Read `been-done-bank.md` (category, structures, Reels, AI tropes) and `idea-ledger.md`; build the negative list (E0, E2) | Personas, the bolder-and-more-different pass, verbalized sampling, de-duplication by mechanism, moderate constraints (E3–E8) | "Been done?" search with the La Pompe match test, ledger check, appropriateness (E9–E11); originality gate O1–O8 (`checklists.md`); a `Freshness:` line on every shown idea |
+
+The former rules 8–10 (stock situations, one creative leap, the "been done?" search) are now O3, O4 and O1. Borrowing a mechanism from another category stays allowed; borrowing an ad's characters, world, lines or sequence never is.
 
 ### 3.6 Idea tests
 
@@ -77,7 +79,7 @@ Shortlist 5–8 thoughts and test them.
 |---|---|---|
 | T1 Truth / relevance | Is it rooted in a real product truth, audience tension or brand truth that this buyer cares about? | Burnett's inherent drama; Smith et al. 2007: creativity = divergence × relevance, both needed |
 | T2 Divergence | Does it break the category convention? List the category's 5 clichés; does it use any? | BBH zag; Smith et al. |
-| T3 Only this brand | Swap in the main competitor's logo: does it still work? If yes, it fails. Prefer ideas built on an existing distinctive asset or one that can become a fluent device | Romaniuk: assets must be unique; ~16% of ads recalled *and* correctly branded |
+| T3 Only this brand | Swap in the main competitor's logo: does it still work? If yes, it fails. Then the **peak swap test**: at the exact peak frame, swap in the competitor; if the peak still works, it fails: the brand's distinctive asset or the product's own behaviour must cause the peak (`story-craft.md` §2). Prefer ideas built on an existing distinctive asset or one that can become a fluent device. For a brand ad, passing only because a competitor lacks a feature is not enough: it must be the brand's character, voice or assets that make it theirs | Romaniuk: assets must be unique; ~16% of ads recalled *and* correctly branded |
 
 **Scored** (1–5 each, to rank):
 
@@ -92,7 +94,7 @@ Professionals overweight divergence; consumers weight relevance, craft and humou
 
 ### 3.7 Pick one, at most two alternates
 
-Recommend **one** idea. Show at most **two** alternates, and only if they are genuinely different (different territory or device, not variations) and score 7+ on the review scale. Fewer is fine. A DBA-reported survey found 63% of clients prefer one route to three (The Drum, 2023); practitioners advise "multiple strong routes – not multiple versions of the same idea".
+Recommend **one** idea; it must score **T2 = 5** (nothing like it in the category) and pass the originality gate O1–O8 (`checklists.md`); alternates must pass it too. Show at most **two** alternates, and only if they are genuinely different (different territory or device, not variations) and score 7+ on the review scale. Fewer is fine. A DBA-reported survey found 63% of clients prefer one route to three (The Drum, 2023); practitioners advise "multiple strong routes – not multiple versions of the same idea".
 
 ### 3.8 Internal review: the 1–10 creative scale
 
@@ -131,16 +133,19 @@ Name what stays **fixed** (insight, line or device, tone, assets) and what **var
 
 Refresh when executions wear out but the insight holds; abandon only when the insight stops fitting the business or culture. Long campaigns look no better than short ones when judged over short windows (Binet & Field; Australian Effies via WARC), so don't judge a platform on 90-day ROI alone.
 
-## 5. Step 8 output (what the user sees)
+## 5. Step 9 output (what the user sees)
 
 ```
 THE PROBLEM      [one line]          SMP [one line]          BUYER [who]
-INSIGHT          [step 7 line]
+INSIGHT          [step 8 line]
 
 RECOMMENDED: "[Title]"  — [score]/10
+Concept          [one line; ooh test: yes] (`hook-engine.md` §1)
+Frame 1          [what we see and hear in 0–1 s; the brand asset inside it]
+Length           [n s · reason · cutdowns] (`story-craft.md` §1)
 Idea             [one sentence a stranger would repeat]
 Why only [brand] [the asset or truth that makes the swap test fail]
-Device           [family + device from creative-devices.md] · pattern #[n] · one-take structure
+Device           [family + device from creative-devices.md] · pattern #[n] · camera grammar (tableau vignettes | one-take | cuts)
 Retellable unit  [one image or line]
 One-glance image [the frame that carries the idea without sound or text]
 Tests            T1 [n] · T2 [n] · T3 [n] · T4 [n] · T5 [n] · T6 [n] · T7 [n]
@@ -149,13 +154,15 @@ Platform         [fixed] / [varies] · 3 next executions: [..], [..], [..]
 End line         [approved line from the brand book | line in use] · new line for Brand team review: [".." | none]
 AI does / stays human  [..] / [..]
 Risks            [top 3 with fixes]
+Freshness        [searches run, en + local · nearest match → action · ledger clear · bank clear] (`originality-engine.md`)
+Novelty          [nearest existing ad | none found] · [nearest ledger idea] · [why different at the mechanic level]
 
 ALTERNATES (≤2, one line each, only if ≥7/10)
-B "[Title]" — [one sentence] · [device] · [score]/10 · why not first: [..]
-C "[Title]" — [one sentence] · [device] · [score]/10 · why not first: [..]
+B "[Title]" — [one sentence] · [device] · [score]/10 · Novelty: [nearest ad | none found] · [nearest ledger idea] · [mechanic difference] · why not first: [..]
+C "[Title]" — [one sentence] · [device] · [score]/10 · Novelty: [nearest ad | none found] · [nearest ledger idea] · [mechanic difference] · why not first: [..]
 ```
 
-Then score the recommended idea only on the 16-point gate, the positioning re-check and L1–L10 (`checklists.md`). In the default output show only T1–T7 and the 1–10 score, plus one line `Other gates: pass / fails: …` (`SKILL.md`).
+Then score the recommended idea only on the 16-point gate, the positioning re-check and L1–L10 (`checklists.md`). In the default output show only T1–T7, the 1–10 score and the `Freshness:` line, plus one line `Other gates: pass / fails: …` (O1–O8 included) (`SKILL.md`). After GATE A, append the idea and shown alternates to `idea-ledger.md`.
 
 **Brand lines.** When a brand playbook exists, the end line and any tagline come from its approved lines. You may propose a new line only labelled "for Brand team review", and never put it in the end frame by default. With no playbook, use the line in use; a new line is still labelled a proposal.
 
@@ -184,7 +191,7 @@ Label it "for idea, not for look"; prefer deliberately rough or stylised previs 
 | Failure | Check |
 |---|---|
 | An execution looking for an idea | Can the idea be said without describing a shot? |
-| Category sameness | Does it match the banned-obvious list? |
+| Category sameness | Does it match the negative list, `been-done-bank.md` or a ledger row? (O1–O3) |
 | Brand as decoration | T3 swap test; the product causes the peak? |
 | Built for juries, not people | Would it reach "dining table conversations" (Nayak) [S]? |
 | Blaming the client | Droga: difficult clients as "an alibi" for mediocre work (headline paraphrase) [S] — find a better idea instead |

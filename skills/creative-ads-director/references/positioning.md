@@ -1,6 +1,6 @@
 # Positioning: brand + region → what this ad must say and show
 
-Load at: step 4 (positioning), step 5 (geography lock: the flex layer), step 8 (the idea: enemy, proof, assets; positioning re-check), teardown mode. Region-by-region cues: `geography.md`; non-India markets: `markets.md`; factor weights: `what-matters-most.md`.
+Load at: step 4 (positioning; stance and white space from the rival map, §6a), step 5 (geography lock: the flex layer), step 9 (the idea: enemy, proof, assets; positioning re-check), teardown mode. Region-by-region cues: `geography.md`; non-India markets: `markets.md`; factor weights: `what-matters-most.md`.
 
 Labels: **[EVIDENCE]** peer-reviewed or large-panel data · **[REPORTED]** company, agency, award-entry or trade-press figures, not audited · **[OPINION]** practitioner view · **[LORE]** consultancy framework with little or no empirical testing. Several cases are **(verify)**; nothing here is invented, and gaps are listed. Convert to the five output tags with the legend in `SKILL.md`.
 
@@ -77,13 +77,32 @@ A miniature of Ritson's diagnosis → strategy → tactics, converted into creat
 | 2 | Positioning line (fixed) | "For [target], [brand] is the [category] that [benefit, ≤3 words] because [proof]." Pass the 3Cs; reject generic virtues. Use the brand's own if it exists |
 | 3 | One feeling | One emotional outcome that serves the position, positive and resolvable (`what-matters-most.md`). Archetype words may describe tone only |
 | 4 | CEP (flex) | 1–2 regional buying or consumption situations from a 5–8 shortlist: when, where, with whom, what need |
-| 5 | Enemy | Challenger: the incumbent or the tension (slow, expensive, foreign, boring). Leader: the problem, never a competitor |
+| 5 | Enemy | Set from the stance (§6a). Challenger: the incumbent's weak spot or the tension (slow, expensive, foreign, boring). Leader: the problem, never a competitor |
 | 6 | Proof (flex) | Product truth, local product, price-pack, reformulation or social proof. One only; never generated (`ai-realism.md`) |
 | 7 | Assets to show (fixed) | Which DBAs, when (by 1.5–2 s and at the peak), for how long; never swapped by region |
 | 8 | Tone (flex within a band) | Language and dialect, humour register, cast and star, pace and price cues (luxury restraint ↔ mass energy) |
 | 9 | Guardrails | Fixed / flex / separate-brand list; repositioning check: are we dropping an asset and the promise together? |
 
-Output it as a table at step 4, then carry the CEP, enemy, proof and assets into steps 7–8. Score the positioning check (P1–P8) in `checklists.md`.
+### 6a. Stance against the rivals and the white space
+
+Read the rival map (`brand-research.md` §1a) and choose **one stance** **(synthesis)**:
+
+| Stance | When | What the ad does | Enemy field |
+|---|---|---|---|
+| **Lead** | The brand is the sourced leader | Own the category and its biggest CEP; never mention rivals | The problem or the category tension |
+| **Challenge** | A clear leader whose strength hides a weakness | Attack the leader's strength-weakness (the other side of what they're famous for), indirectly | The leader's weak spot, never the leader by name |
+| **Flank** | Rivals crowd the same moments and audiences | Own a moment, city or audience no rival claims | The neglect: the moment nobody serves |
+| **Rival-proof** | The brand has an asset rivals can't copy | Build the idea on that asset so a swap fails (T3, N4) | Sameness: what every rival looks like |
+
+**White-space table.** List 6–10 CEPs and moments (from step 3 and the person's day map, `audience-mind.md`) against who owns each:
+
+| CEP / moment | Owned by | Evidence (ad, year) | Open? |
+|---|---|---|---|
+| [when, where, with whom, need] | [A / B / us / nobody] | [..] | unowned / stealable / taken |
+
+Pick an **unowned** CEP, or one a rival owns weakly that we can **steal** (their ads stopped, the complaints pile up there, or our asset fits it better). Write the stance in one line for the default output: `Stance: [lead | challenge | flank | rival-proof] vs [A, B] · CEP [picked], [unowned | stolen from A] · enemy [..]`.
+
+Output it as a table at step 4, then carry the CEP, enemy, proof and assets into steps 8–9. Score the positioning check (P1–P8) in `checklists.md`.
 
 ## 7. Worked example: Thums Up, summer Reel for Telangana and Andhra Pradesh (illustrative)
 

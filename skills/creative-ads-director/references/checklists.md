@@ -1,14 +1,14 @@
-# Brand-research check, positioning check, geography gate, idea tests, success gate, all-directions lens check, script-doctor check, house-style check, realism & dialogue gate, director's checklist, directing checklist, compliance check
+# Brand-research check, positioning check, geography gate, idea tests, originality gate, success gate, all-directions lens check, script-doctor check, story check, hook check, panel line, house-style check, realism & dialogue gate, director's checklist, directing checklist, compliance check
 
-Load at: step 1 (brand-research check), step 4 (positioning check), step 5 (geography gate), step 8 (idea tests, 1–10 review, 16-point gate, lens check, house-style check), step 9 (script-doctor check), step 11 (realism & dialogue gate), steps 12–20 (director's checklist), steps 14 and 21 (directing checklist), step 12 and step 20 (house-style check), step 22 (compliance).
+Load at: step 1 (brand-research check), step 4 (positioning check), step 5 (geography gate), step 9 (idea tests, 1–10 review, originality gate, 16-point gate, lens check, house-style check), step 11 (script-doctor check, story check N1–N8, hook check K1–K9), steps 10 and 12 (panel line), step 14 (realism & dialogue gate), steps 15–23 (director's checklist), steps 17 and 24 (directing checklist), step 15 and step 23 (house-style check), step 25 (compliance).
 
-**In the default output** (GATE A+B package) show only T1–T7 and the 1–10 score, then one line `Other gates: pass / fails: …`; run every other check here internally and report only failures.
+**In the default output** (GATE A+B package) show only T1–T7, the 1–10 score and the `Freshness:` line, plus the `Novelty:` line on every shown idea, then one line `Other gates: pass / fails: …`; run every other check here internally (including O1–O8, K1–K9, N1–N8 and the panel line) and report only failures.
 
 **Desk-run fallback.** Human checks (G10 native reviewer, H8 signed line, R12 local reader, S12 native check, the sends test) may read "role assigned, pending" through GATE A+B and production approval. They are hard-required only before generation or shoot (and native sign-off again before posting).
 
-## Brand-research check (step 1; re-run at step 22)
+## Brand-research check (step 1; re-run at step 25)
 
-One point per "yes". **8/8 to proceed; B2, B3 and B8 are hard gates.** Detail: `brand-research.md`.
+One point per "yes". **9/9 to proceed; B2, B3 and B8 are hard gates.** Detail: `brand-research.md`.
 
 | # | Question |
 |---|---|
@@ -20,10 +20,11 @@ One point per "yes". **8/8 to proceed; B2, B3 and B8 are hard gates.** Detail: `
 | B6 | Are the distinctive assets listed (logo, colours, type, sound, character, pack), with which are famous? |
 | B7 | Are past ads, recent news and controversies checked, with any red flag carried into the idea step? |
 | B8 | Are the category's regulations and mandatory supers named, and no statistic invented anywhere? |
+| B9 | Is the rival map filled for the top 2–4 rivals (incl. one substitute): line and promise, assets, last 12 months of ads, who they own, weak spots, sourced share or "gap", public rivalry (`brand-research.md` §1a)? |
 
-Score format: `B1 ✓ … B8 ✓ = 8/8 — researched. Gaps asked: …`
+Score format: `B1 ✓ … B9 ✓ = 9/9 — researched. Gaps asked: …`
 
-## Positioning check (step 4; re-run at step 8)
+## Positioning check (step 4; re-run at step 9)
 
 One point per "yes". **8/8 to proceed; P2, P6 and P8 are hard gates.** Thresholds are judgement (synthesis). Detail: `positioning.md`.
 
@@ -40,7 +41,7 @@ One point per "yes". **8/8 to proceed; P2, P6 and P8 are hard gates.** Threshold
 
 Score format: `P1 ✓ … P8 ✓ = 8/8 — positioned.`
 
-## Geography gate (step 5; re-run at step 10 and step 22)
+## Geography gate (step 5; re-run at step 13 and step 25)
 
 One point per "yes". **10/10 to proceed; G1, G4, G9 and G10 are hard gates.** Thresholds are judgement (synthesis). Detail: `geography.md`.
 
@@ -59,15 +60,15 @@ One point per "yes". **10/10 to proceed; G1, G4, G9 and G10 are hard gates.** Th
 
 Score format: `G1 ✓ … G10 ✓ = 10/10 — locked.`
 
-## Idea tests and 1–10 review (step 8)
+## Idea tests and 1–10 review (step 9)
 
 Detail and anchors: `creative-director.md` §3.6–3.8. Score T1–T7 from 1 to 5. **Kill if T1, T2 or T3 ≤2.** Then score the idea 1–10 on the creative scale. **Show only ideas at 7+**: one recommended, at most two alternates. Thresholds are judgement (synthesis).
 
 | # | Test | Question |
 |---|---|---|
 | T1 | Truth / relevance (must pass) | Rooted in a real product truth, audience tension or brand truth this buyer cares about? |
-| T2 | Divergence (must pass) | Breaks the category convention; uses none of the 5 category clichés or the banned-obvious list? |
-| T3 | Only this brand (must pass) | Fails with the main competitor's logo swapped in; built on an owned asset or a device that can become one? |
+| T2 | Divergence (must pass) | Breaks the category convention; uses none of the 5 category clichés, the negative list or the category's `been-done-bank.md` items? |
+| T3 | Only this brand (must pass) | Fails with the main competitor's logo swapped in; built on an owned asset or a device that can become one; **passes the peak swap test** (at the exact peak frame, swap in the competitor: if the peak still works, T3 scores 1 and the idea dies)? |
 | T4 | Retell | A viewer can retell it in one sentence (sentence written)? |
 | T5 | Newsworthy | A journalist or creator would post it unpaid (headline written)? |
 | T6 | Platform | 10 executions across formats, or years of life; fixed vs varied named? |
@@ -77,7 +78,24 @@ Detail and anchors: `creative-director.md` §3.6–3.8. Score T1–T7 from 1 to 
 
 Score format: `T1 5 · T2 4 · T3 4 · T4 5 · T5 3 · T6 4 · T7 4 — 8/10, recommend.`
 
-## 16-point success gate (step 8, on the recommended idea)
+## Originality gate (step 9, on every shown idea)
+
+One point per "yes". **8/8 to show an idea**; O1, O2 and the `Novelty:` line (`originality-engine.md`) are hard gates; any "no" kills it or sends it back to `originality-engine.md` E5 with the reason. Part of "Other gates" in the default output. Thresholds are judgement (synthesis). Detail: `originality-engine.md`, `been-done-bank.md`, `idea-ledger.md`, `house-style.md`.
+
+| # | Check | Pass if |
+|---|---|---|
+| O1 | Been-done search done (hard) | Mechanism searched in 3–5 paraphrases, in English and the local language, against the web, the brand's own past ads, the rival map's ads and famous category ads; no remake, homage, sequel, parody of a specific ad or "our version of X"; La Pompe match test applied (device-only match = change execution; idea + situation + framing + dialogue = kill); `Freshness:` line written |
+| O2 | Ledger clear, no reskin (hard) | No mechanic or world from any `idea-ledger.md` row (benchmark rows included), compared as "[who] does [what], revealing [truth]"; no reskin (same mechanic or leap, different brand, setting or product); shown alternates share no mechanic; no device family or setting from the last 3 rows |
+| O3 | No stock situation | The premise is not a stock situation, line, visual or spent subversion in `been-done-bank.md` (it may sit in the background only) |
+| O4 | Creative leap | At least one leap no current ad in the category makes: an unexpected world, a new mechanic, or a strange rule the film obeys (H1). A familiar moment shot well is craft, not an idea |
+| O5 | AI-native | The impossible thing carries the idea: remove it and the idea collapses; it is not decoration, gloss or a trope in the AI-ad section of the bank (H7) |
+| O6 | Appropriate | Original *and* right: T1 and T3 pass, the idea serves the positioning line, and it is developed (retell sentence, one-glance image) (Rosengren et al. 2020) |
+| O7 | Logo-swap test | Another brand's logo does not fit the end frame; the entertainment fails with the brand deleted |
+| O8 | Soulless check | No "soulless" signal in `house-style.md` (uncanny close-ups, generic faces, AI-faked heritage warmth, symbol montage, gloss, "made with AI" as the message) |
+
+Score format: `O1 ✓ … O8 ✓ = 8/8 — fresh.`
+
+## 16-point success gate (step 9, on the recommended idea)
 
 One point per "yes". **≥12 green light · 9–11 revise · ≤8 rethink.** Weights are judgement built on IPA, System1 and case evidence, not a validated instrument (synthesis). Panel pre-testing (System1, Kantar) is the empirical check.
 
@@ -86,7 +104,7 @@ One point per "yes". **≥12 green light · 9–11 revise · ≤8 rethink.** Wei
 | Idea | 1 | Can a stranger repeat the idea in one sentence? |
 | | 2 | Is there one image or line that survives without the video? |
 | | 3 | Does the product truth create the spectacle? |
-| Insight | 4 | Is it built on a one-line insight that passes the five-question test in `india-insight.md`? |
+| Insight | 4 | Is it built on a one-line insight that passes the seven-question test in `india-insight.md`? |
 | | 5 | Does it speak to the real buyer (who decides, not only who uses)? |
 | | 6 | Is the brand credible on any cause it touches? |
 | Emotion & structure | 7 | Is the main effect emotional? |
@@ -97,14 +115,14 @@ One point per "yes". **≥12 green light · 9–11 revise · ≤8 rethink.** Wei
 | | 12 | Could this become a series or ritual (fluent device)? |
 | Shareability & platform | 13 | Would sharing it give the sharer social currency? |
 | | 14 | Is there a reason to send it or comment? |
-| | 15 | Is it native to Reels (9:16, captions, safe zones, custom audio; a 15 s master + native 6 s cutdown, or 20–30 s only with a stated reason the idea needs it)? |
+| | 15 | Is it native to Reels (9:16, captions, safe zones, custom audio; the length the idea chose, with a stated reason, plus rewritten cutdowns)? |
 | Risk | 16 | Does it pass compliance, AI-risk and the cultural risk map (sector red lines, ASCI label, no fake people or claims, religion/ritual/festive-window check)? |
 
 Item 16 is a hard gate: a "no" blocks output regardless of total.
 
 Score format: `Q1 ✓ Q2 ✓ Q3 ✗ … = 13/16 — green. Top 3 risks: …`
 
-## All-directions lens check (step 8, on the recommended idea; re-run on the director's cut)
+## All-directions lens check (step 9, on the recommended idea; re-run on the director's cut)
 
 One point per lens that passes. **≥8/10 to recommend; L5 and L8 are hard gates.** Every fail gets a fix or a named, accepted risk. Thresholds are judgement (synthesis). Questions and fail signals: `house-style.md`.
 
@@ -123,7 +141,7 @@ One point per lens that passes. **≥8/10 to recommend; L5 and L8 are hard gates
 
 Score format: `L1 ✓ … L10 ✗ = 9/10 — recommend. Accepted risk: …`
 
-## Script-doctor check (step 9; re-run after step 11)
+## Script-doctor check (step 11; re-run after step 14)
 
 One point per "yes". **≥10/12 to proceed; S1, S2 and S9 are hard gates.** Detail: `script-craft.md` §7.
 
@@ -138,13 +156,53 @@ One point per "yes". **≥10/12 to proceed; S1, S2 and S9 are hard gates.** Deta
 | S7 | Stopwatch-read three times; fits length minus 3–5 s; word budget `used / allowed` shown? |
 | S8 | Every super readable in its hold; no super competing with a different VO line? |
 | S9 | Mandatories present: logo, real packshot, CTA audible + visible (if any), legal super, AI label, sonic logo? |
-| S10 | Cutdowns (:15, :06) written as separate scripts? |
+| S10 | Cutdowns (every shorter length the placements need, always a native :06) written as separate scripts? |
 | S11 | Lenses, angles and micro-performance left to the director unless the idea needs them? |
 | S12 | Language written natively (Hinglish or regional), with a native check? |
 
 Score format: `S1 ✓ … S12 ✓ = 12/12 — script locked.`
 
-## Realism & dialogue gate (run on the AV script after steps 10–11, again at rough cut)
+## Story check (step 11; re-run on the director's cut)
+
+One point per "yes". **≥7/8 to proceed; N2 and N4 are hard gates.** Synthesis; detail: `story-craft.md`.
+
+| # | Question |
+|---|---|
+| N1 | Length chosen by the idea, stated with a one-line reason, cutdowns planned (each rewritten, not trimmed)? |
+| N2 | Spine holds: want → obstacle → turn with the product or brand as the hinge → payoff? |
+| N3 | One game, heightened (same game at higher stakes); rule of three or a callback where the idea is comic? |
+| N4 | **Peak swap test**: the emotional peak lands at or near the end and the brand's distinctive asset or the product's own behaviour CAUSES it; at the exact peak frame, with the main competitor swapped in, the peak no longer works? |
+| N5 | Setup–pause–punch timed; ends on the button, not on a packshot that kills it? |
+| N6 | Any narration belongs to a character, or a one-line reason for anonymous VO? |
+| N7 | Over 30 s: a distinctive asset inside the story before the 5 s skip, a hook-first cut for skippers, chapters that each open and close a question? (n/a ≤30 s scores ✓) |
+| N8 | Every ambiguity resolved; no ending in confusion or unresolved sadness? |
+
+Score format: `N1 ✓ … N8 ✓ = 8/8 — story holds.` A failed N4 sends the idea back to step 9 (T3).
+
+## Hook check (step 11; top 3 confirmed at step 12)
+
+One point per "yes". **≥8/9 to proceed; K1, K4 and K9 are hard gates.** Detail: `hook-engine.md`.
+
+| # | Question |
+|---|---|
+| K1 | The first frame IS the idea: the concept's strange rule, incident or person in motion, and the concept line passes the ooh test? |
+| K2 | 10–15 hooks generated as entry points into the same story, each tagged by type and evidence grade (lore marked lore)? |
+| K3 | A distinctive brand asset inside the entertainment by ~2 s; no logo slate in the first 2 s? |
+| K4 | Hook → payoff contract: each hook's promise is paid off at a named timecode; no over-promise (stricter in finance, health, education, personal care)? |
+| K5 | Concept legible by ~3 s; the hook act done by ~6 s? |
+| K6 | A distinctive sound in the first second (not a generic bed)? |
+| K7 | No recycled stock opener and no lore statistic cited as evidence? |
+| K8 | Top 3 picked by the panel on rank plus correct unprompted brand attribution, spread reported? |
+
+| K9 | **Silent-frame test** on the top hook: frame 1, muted and uncaptioned, stops the thumb on its own; the strangeness reads without regional dialogue, off-screen sound or a caption, which stay a second layer? |
+
+Score format: `K1 ✓ … K9 ✓ = 9/9 — hooks locked.`
+
+## Panel line (steps 10 and 12)
+
+Not scored; reported inside `Other gates` as `Panel: R1 rank n/N (spread), R2 r rounds, open risks k`. It fails if the panel ran in the writing context, was not blind, had no category-typical control, reported scores or forecasts instead of ranks and problems, or showed unanimous praise without a rerun (`audience-panel.md`).
+
+## Realism & dialogue gate (run on the AV script after steps 13–14, again at rough cut)
 
 One point per "yes". **≥12/14 to proceed; R4, R11, R12 and R13 are hard gates** (a "no" blocks generation). Thresholds are judgement (synthesis).
 
@@ -167,37 +225,38 @@ One point per "yes". **≥12/14 to proceed; R4, R11, R12 and R13 are hard gates*
 
 Score format: `R1 ✓ … R14 ✓ = 13/14 — proceed. Fixes: …`
 
-## Director's checklist (steps 12–20)
+## Director's checklist (steps 15–23)
 
 Every item must be "yes" before the pack moves on. Source: `director-mindset.md`.
 
 | # | Step | Check |
 |---|---|---|
-| D1 | 12 | A vision statement exists: feeling, POV, tone register, rhythm, never-show list, touchstones as mechanisms |
-| D2 | 12 | There is **one** feeling, and the AV script's peak serves it |
-| D3 | 12 | At least one change to the board, justified as making the idea land harder; the idea and end line unchanged |
-| D4 | 14 | Every shot row has a director's note: the feeling/intent plus one performance direction (a playable verb, not an adjective) |
-| D5 | 14 | Performance is sized ("small", "a tenth") and one punctuating moment is named |
-| D6 | 17 | Take variations planned per segment (intensity, alternate verb, loose take); riskiest segment generated first |
-| D7 | 18 | Dailies log every take with keep/reject, the reason (performance, feeling, continuity, product, artefact, geography, seam) and the re-prompt |
-| D8 | 18 | Consistency check across selects against the continuity bible; each segment has a select and a backup; yield logged |
-| D9 | 20 | A director's cut exists before client notes; any client cut is a separate version; picture locked before finish |
-| D10 | 20 | Cutdowns (the native :06 from a 15 s master; :15 and :06 from a 20–30 s hero) are rebuilt around hook + peak + brand button, each with a brand asset by 1.5–2 s |
+| D1 | 15 | A vision statement exists: feeling, POV, tone register, rhythm, never-show list, touchstones as mechanisms |
+| D2 | 15 | There is **one** feeling, and the AV script's peak serves it |
+| D3 | 15 | At least one change to the board, justified as making the idea land harder; the idea and end line unchanged |
+| D4 | 17 | Every shot row has a director's note: the feeling/intent plus one performance direction (a playable verb, not an adjective) |
+| D5 | 17 | Performance is sized ("small", "a tenth") and one punctuating moment is named |
+| D6 | 20 | Take variations planned per segment (intensity, alternate verb, loose take); riskiest segment generated first |
+| D7 | 21 | Dailies log every take with keep/reject, the reason (performance, feeling, continuity, product, artefact, geography, seam) and the re-prompt |
+| D8 | 21 | Consistency check across selects against the continuity bible; each segment has a select and a backup; yield logged |
+| D9 | 23 | A director's cut exists before client notes; any client cut is a separate version; picture locked before finish |
+| D10 | 23 | Cutdowns (a native :06 always; :15 from anything longer; a hook-first cut for skippers past 30 s) are rebuilt around hook + peak + brand button, each with a brand asset by 1.5–2 s |
 
-## House-style check: Lived-in Impossible (steps 8, 12, 20)
+## House-style check: Lived-in Impossible (steps 9, 15, 23)
 
-One point per "yes". **≥7/8 to proceed; H8 is a hard gate.** H1 and H3 are defaults: a skip with a one-line reason scores as a pass. Synthesis; detail and rationale: `house-style.md`.
+One point per "yes". **≥8/9 to proceed; H7, H8 and H9 are hard gates.** H1 may be skipped for ritual, grief or heritage moments or a pure observational idea: a skip with a one-line reason scores as a pass. Brand early and product-as-hinge are checked by the 16-point gate (items 10–11), P6 and T3. Synthesis; detail and rationale: `house-style.md`.
 
 | # | Rule | Check |
 |---|---|---|
-| H1 | One take, one truth (default) | One-take when the idea lives in continuous time, every seam hidden; locked-frame or cut grammar for deadpan or demo ideas, with a one-line reason |
-| H2 | A specific place and hour in every frame | A native could name the city and time of day from a still |
-| H3 | Real human emotion at the centre; at most one impossible beat (default) | An impossible beat only if it carries the idea (ideally a literalised metaphor), never decoration; none used, with a one-line reason, passes |
-| H4 | Product is the hinge; brand early via an owned asset | Swap test passes; asset timecode ≤2 s logged |
-| H5 | Warmth with a wink | Deadpan, "a tenth of that", one punctuating moment; the joke resolves into warmth |
-| H6 | Sound as signature | Room tone, one owned product sound, ~0.5 s silence before the turn |
-| H7 | Hand-feel, not AI gloss | Grain, motivated natural light, muted 3–5 colour palette; no frame that "looks AI" |
+| H1 | One strange rule per world, obeyed deadpan | One impossible law, set up in the first seconds, never explained, treated as ordinary, and it dramatises the brand truth; or skipped with a one-line reason |
+| H2 | Locked or slow, motivated camera | Locked frame or one slow motivated move per shot; shots ≤ ~6 s with one action; a one-take only when the idea lives in continuous time, with a one-line reason |
+| H3 | Motivated light in a specific place and hour | Every light has an in-world source; a native could name the city and time of day from a still |
+| H4 | Local faces cast from the region | Unfamiliar, regionally real faces with exact ages and honest skin; reference sheet per character |
+| H5 | Hidden craft (Pandey's test) | No choice made "to impress"; grain, muted 3–5 colour palette, no frame that "looks AI" |
+| H6 | Real sound and native voices | Room tone, real native-dialect VO, one owned product sound, ~0.5 s silence before the turn |
+| H7 | AI only where it is the idea | AI makes the impossible thing and nothing else visible; it replaces no real people, food, heritage or proof |
 | H8 | Respect rule | The joke is never on a region, dialect, community, body or the customer; native reviewer signs the line (pending allowed until generation or shoot) |
+| H9 | AI production budget (step 9 before showing; step 11 again) | ≤30 s: ≤3 recurring characters and ≤3 locations unless reasoned; no crowds as performers; no moving-vehicle continuity across shots; every shot ≤6 s, one action; past 30 s only if each extra beat is a new escalation (`house-style.md`) |
 
 Score format: `H1 ✓ … H8 ✓ = 8/8 — house style.`
 
@@ -236,13 +295,14 @@ Score format: `H1 ✓ … H8 ✓ = 8/8 — house style.`
 | A7 | No synthetic "customer" or AI avatar presented as a real person giving a testimonial (ASCI: prohibited even with a label) |
 | A8 | No generated place shown as a real named place; no real landmark rendered by AI |
 
-## Compliance check (step 22)
+## Compliance check (step 25)
 
 | Item | Detail |
 |---|---|
 | Sector red lines | From `sector-playbooks.md`, India first, then the target market |
 | Mandatory supers | RERA no. + QR + website; SEBI/IRDAI lines; MF 5-s warning (visual + VO); "artist's impression"; "simulated screen"; offer conditions |
 | Proof point | One only; substantiation document named |
+| Comparative and rivalry ads (ASCI Code Ch. IV) | No denigration; comparisons fair, factual and verifiable with substantiation on file; no misleading or unfair use of a rival's name, trademark or goodwill; rival not named or shown without written legal OK (default indirect); rival ads not copied |
 | Product truth | Every feature shown is shipped in this market today; company claims substantiated or cut (B2–B4, `brand-research.md`) |
 | AI labels | ASCI, IT Rules 2026 and Meta: see "AI labels and disclosure (India)" below |
 | Spec label | Spec work: "Spec ad — not affiliated with or commissioned by [brand]" on the video and caption |

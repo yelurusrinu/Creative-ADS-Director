@@ -1,6 +1,6 @@
 # Briefing, testing, business and disclosure
 
-Load at: step 2 (brief; prefilled from the brand dossier, `brand-research.md`), step 22 (testing pack; AI labels live in `checklists.md`), and whenever quoting, contracting, delivering or building a portfolio. **(vendor)** = figure from a company selling the tool or service; **(verify)** = secondary or single-source.
+Load at: step 2 (brief; prefilled from the brand dossier, `brand-research.md`), step 25 (testing pack; AI labels live in `checklists.md`), and whenever quoting, contracting, delivering or building a portfolio. **(vendor)** = figure from a company selling the tool or service; **(verify)** = secondary or single-source.
 
 ## Brief template
 
@@ -14,7 +14,7 @@ Insight: a tension, not a demographic (one line; must pass the test in india-ins
 SMP: one sentence the audience should believe, find relevant, act on
 RTB: concrete proof, not adjectives (+ substantiation document)
 Angles (performance work): 3–5 distinct persona × pain point × format combinations
-Tone:                                  Length (default 15 s + 6 s):     Paid or organic:
+Tone:                                  Length (chosen by the idea; reason):     Paid or organic:
 Brand platform: emotion, line, colours, fluent device/character, sonic logo, proven assets
 Mandatories: logo, supers, CTA, legal lines, budget ceiling
 AI mandatories: packshots (front, 3/4, label), human likeness and consent status, ASCI label wording,

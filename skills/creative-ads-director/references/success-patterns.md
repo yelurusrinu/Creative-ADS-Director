@@ -1,6 +1,6 @@
 # Success pattern library
 
-Load at: step 8 (the idea: one pattern per route; devices in `creative-devices.md`). Recent award mechanics (final-beat reframe, product as hinge, foil, series): `case-library.md`.
+Load at: step 9 (the idea: one pattern per route; devices in `creative-devices.md`). Recent award mechanics (final-beat reframe, product as hinge, foil, series): `case-library.md`.
 
 The pattern-to-sector mapping and one-take fit are **(synthesis)** from cases, not a head-to-head study. Patterns 1, 2, 9 and 11 have the strongest long-term evidence. Patterns 4, 6 and 14 buy attention fast but need the product built into the payoff, or you get "great ad, forgot the brand".
 

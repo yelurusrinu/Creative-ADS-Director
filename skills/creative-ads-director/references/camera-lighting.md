@@ -1,6 +1,6 @@
 # Camera and lighting grammar
 
-Load at: step 14 (shot list), step 16 (keyframe prompts). Skin-tone light and grade: `production-design.md`.
+Load at: step 17 (shot list), step 19 (keyframe prompts). Skin-tone light and grade: `production-design.md`.
 
 Every shot carries a **feel tag**; size, angle, move, lens and light must serve it.
 

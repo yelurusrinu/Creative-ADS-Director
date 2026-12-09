@@ -1,6 +1,6 @@
 # Production design, casting, wardrobe and product styling
 
-Load at: step 10 (realism pass), step 13 (treatment: casting, art direction, wardrobe), step 15 (continuity bible), step 16 (keyframes). Art direction, one-glance image and AI look: `art-direction.md`. Region-by-region cues: `geography.md`.
+Load at: step 13 (realism pass), step 16 (treatment: casting, art direction, wardrobe), step 18 (continuity bible), step 19 (keyframes). Art direction, one-glance image and AI look: `art-direction.md`. Region-by-region cues: `geography.md`.
 
 Principle: "there's nothing that we create, really; we simply observe well" and "craft should always be backstage" (Prasoon Pandey, shots 2024). Sourcing on Indian regional and class cues is thin; cue lists below are practitioner knowledge marked (verify) — check on a recce or with a native reader.
 

@@ -1,6 +1,6 @@
 # Creative devices: an internal menu for the idea step
 
-Load at: step 8 (the idea: pick devices for the insight, rotate provocations), step 12 (director's vision: the device the execution must protect), teardown mode. **Internal tool, never a deliverable**: don't show the user this menu or a list of devices; show the one idea and name its device in one line.
+Load at: step 9 (the idea: pick devices for the insight, rotate provocations), step 15 (director's vision: the device the execution must protect), teardown mode. **Internal tool, never a deliverable**: don't show the user this menu or a list of devices; show the one idea and name its device in one line.
 
 Source: `research_notes/Creative director craft/creative_device_idea_bank.md` (56 devices, 11 families). Tags: **[V]** example verified against a linked source · **[U]** unverified, check before quoting to a client · **(synthesis)**. Convert to the five output tags with the legend in `SKILL.md`. Formats and one-take structures: `success-patterns.md` (pattern numbers in the last column).
 

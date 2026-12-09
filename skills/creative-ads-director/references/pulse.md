@@ -1,6 +1,6 @@
 # Pulse: reading audiences and clients
 
-Load at: step 2 (client pulse: brief interrogation), step 6 (pulse check), step 7 (insight: pulse evidence feeds the tension), step 8 (L1 and L2 lenses; presenting the idea, with `creative-director.md` §6), step 22 (testing and 24-hour readout), and when presenting work for approval. Tags: **(vendor)**, **(verify)**, **(synthesis)**. Most figures come from press releases or trade write-ups, not the full reports.
+Load at: step 2 (client pulse: brief interrogation), step 6 (pulse check), step 7 (audience mind: the desk verbatims seed the person file, `audience-mind.md`), step 8 (insight: pulse evidence feeds the tension), step 9 (L1 and L2 lenses; presenting the idea, with `creative-director.md` §6), step 25 (testing and 24-hour readout), and when presenting work for approval. Tags: **(vendor)**, **(verify)**, **(synthesis)**. Most figures come from press releases or trade write-ups, not the full reports.
 
 ## Part 1: Audience pulse
 
@@ -71,7 +71,7 @@ No India-specific data on AI-ad attitudes was found; US figures may not transfer
 
 ### From finding to insight
 
-Observation → tension → brand role. Example: "people tag friends on lo-fi wedding-chaos Reels" → "people want polish-free proof of real life" → "the brand shows up unpolished". The tension goes into the insight line at step 7.
+Observation → tension → brand role. Example: "people tag friends on lo-fi wedding-chaos Reels" → "people want polish-free proof of real life" → "the brand shows up unpolished". The tension goes into the insight line at step 8.
 
 ## Part 2: Client pulse
 
@@ -117,7 +117,7 @@ Blair Enns: offer options on **price and scope**, and always recommend one; clie
 6. Give tiered scope options with one recommended.
 7. Define measurement, with sends per reach as the leading indicator and a 24-hour comment readout.
 
-Pre-empt "will people hate that it's AI?" with the IAB disclosure finding (73% raise or unchanged) and Kantar's finding that seamless GenAI ads can be top-tier; then show why your AI beat is motivated (`house-style.md`, H3).
+Pre-empt "will people hate that it's AI?" with the IAB disclosure finding (73% raise or unchanged) and Kantar's finding that seamless GenAI ads can be top-tier; then show why your AI beat is the idea (`house-style.md`, H7).
 
 ## Pulse note (step 6 output)
 

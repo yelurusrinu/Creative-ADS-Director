@@ -1,6 +1,6 @@
 # Ad psychology and brand linkage
 
-Load at: step 3 (diagnosis), step 7 (insight), step 8 (the idea), teardown mode.
+Load at: step 3 (diagnosis), step 8 (insight), step 9 (the idea), teardown mode.
 
 Evidence tags: **(vendor)** = reported by a company selling the method; **(synthesis)** = craft convention or our own mapping, not a study; **(verify)** = sources conflict or unconfirmed.
 

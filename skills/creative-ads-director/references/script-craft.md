@@ -1,6 +1,6 @@
 # Script craft: the professional AV script
 
-Load at: step 9 (AV script), step 10–11 (realism and dialogue passes rewrite this script), step 14 (the shot list is derived from the VIDEO column), step 20 (cutdowns are written as separate scripts). Companions, not duplicated here: `script-frameworks.md` (one-take and montage beat timings, brand-touch plan), `dialogue-copy.md` (word budgets in full, natural dialogue, Hinglish, supers, humour), `reels-attention.md` (time budget, safe zones, hooks), `sound.md` (audio column detail).
+Load at: step 11 (AV script), step 13–14 (realism and dialogue passes rewrite this script), step 17 (the shot list is derived from the VIDEO column), step 23 (cutdowns are written as separate scripts). Companions, not duplicated here: `story-craft.md` (length choice, spine, escalation, narration, long-form), `hook-engine.md` (hooks born from the concept), `script-frameworks.md` (one-take and montage beat timings, brand-touch plan), `dialogue-copy.md` (word budgets in full, natural dialogue, Hinglish, supers, humour), `reels-attention.md` (time budget, safe zones, hooks), `sound.md` (audio column detail).
 
 Source: `research_notes/Creative director craft/ad_scriptwriting_craft.md`. Legacy tags: **[V]** verified from a cited source · **[UNVERIFIED]** practitioner convention · **(synthesis)**; convert with the legend in `SKILL.md`.
 
@@ -10,7 +10,7 @@ The industry standard for commercials is the two-column audio/visual (AV) script
 
 ```
 CLIENT: [client | "Spec"]   BRAND: [brand]   PRODUCT: [SKU / app feature, shipped]
-TITLE: "[title]"   DURATION: [15s master + 6s cutdown]   FORMAT: [9:16 Reel]   LANGUAGE: [Hinglish; captions Roman]
+TITLE: "[title]"   DURATION: [master length · reason · cutdowns]   FORMAT: [9:16 Reel]   LANGUAGE: [Hinglish; captions Roman]
 VERSION: [v1]   DATE: [..]
 IDEA: [one sentence]                       INSIGHT: [one line]
 GEOGRAPHY: [place · class · language · month/hour]
@@ -45,7 +45,7 @@ HOOK VARIANTS (3–5): H1 … H5 (0–2 s only; same body)
 
 **Bilingual convention** [UNVERIFIED]: Hindi and regional lines in Roman script so the client and director can read them; Devanagari or native script for the voice artist; English translation in brackets for non-speakers. Regional versions are written natively, never translated (`dialogue-copy.md`).
 
-**Script vs board vs shooting script** [UNVERIFIED, standard practice]: the agency script sells the idea → storyboard/animatic tests and approves it → the director's treatment interprets it (step 13) → the shot list breaks it into setups (step 14) → the PPM locks it (GATE C).
+**Script vs board vs shooting script** [UNVERIFIED, standard practice]: the agency script sells the idea → storyboard/animatic tests and approves it → the director's treatment interprets it (step 16) → the shot list breaks it into setups (step 17) → the PPM locks it (GATE C).
 
 ## 2. Writing pictures
 
@@ -63,11 +63,11 @@ HOOK VARIANTS (3–5): H1 … H5 (0–2 s only; same body)
 | Length | Shape | Rules |
 |---|---|---|
 | **6 s** (written natively, never cut down: Google bumper guidance [V]) | 0–2 s visual hook with product or brand in frame · 2–5 s one twist or proof · 5–6 s logo, line, CTA | One thought, 0–12 words, no setup that needs context |
-| **15 s** (house default master) | 0–3 s hook with a brand cue · 3–11 s one benefit, shown · 11–15 s packshot, line, CTA; one-take timings in `script-frameworks.md` | One message; ships with a native 6 s cutdown |
+| **15 s** | 0–3 s hook with a brand cue · 3–11 s one benefit, shown · 11–15 s packshot, line, CTA; one-take timings in `script-frameworks.md` | One message; spine in `story-craft.md` §2 |
 | **20 s one-take** | See `script-frameworks.md` (held human beat at the turn) | Only when the idea needs the held beat; state the reason |
 | **30 s** | 0–5 s hook + brand cue · 5–18 s conflict, escalation · 18–24 s resolution through the product · 24–30 s packshot, end frame, legal | One message, one product truth; must still work trimmed to 15 (essentials by 10 s) |
 | **60 s** | The 30 s arc with a second escalation or emotional turn; brand woven through as plot (Reunion), not held to the end | Cutdowns rewritten, not trimmed |
-| **Reel / TikTok (9:16; 15 s default, longer only with a stated reason)** | 0–3 s spoken + on-screen hook · 3–6 s value stated · body of fast stitches (demo, proof, people) · close with an audible and visible CTA · optional loop | Write the on-screen text track first |
+| **Reel / TikTok (9:16; any length the idea needs, with a stated reason)** | 0–3 s spoken + on-screen hook · 3–6 s value stated · body of fast stitches (demo, proof, people) · close with an audible and visible CTA · optional loop | Write the on-screen text track first |
 
 Structures are **(synthesis)** of the sources below plus standard practice. One-take timings and montage rhythms: `script-frameworks.md`.
 
@@ -110,13 +110,13 @@ Run after the first draft and after the dialogue pass. Score it as S1–S12 in `
 7. **Timing.** Read aloud three times with a stopwatch; fit within length minus 3–5 s for breath, packshot and legal; check ≈2.5 w/s.
 8. **Supers.** Each readable in its on-screen time (~3 words per second of hold + 0.5 s, `dialogue-copy.md`); never a super and a different VO line at once.
 9. **Mandatories.** Logo, real packshot, CTA (audible + visible), legal super, AI label, sonic logo.
-10. **Cutdowns** written as separate scripts (the :06 from a 15 s master; :15 and :06 from a 20–30 s hero), not trims.
+10. **Cutdowns** written as separate scripts (a native :06 always; :15 from anything longer; a hook-first cut past 30 s), not trims.
 11. **Director room.** Remove lenses, angles and micro-performance unless the idea depends on them.
 12. **Language pass.** Natural Hinglish or regional, written natively, native check.
 
 ## 8. From AV script to AI production rows
 
-AI pipelines are storyboard-first: lock hero frames and references, then break the script into per-shot rows (invideo; CapCut) **(vendor)**. Derive the step 14 shot list from the VIDEO column: **split any row with two verbs into two shots**; one action per shot; 2–5 s per generated clip.
+AI pipelines are storyboard-first: lock hero frames and references, then break the script into per-shot rows (invideo; CapCut) **(vendor)**. Derive the step 17 shot list from the VIDEO column: **split any row with two verbs into two shots**; one action per shot; 2–5 s per generated clip.
 
 ```
 SHOT 03 | 00:06–00:09 (3s) | PURPOSE: proof of benefit
@@ -128,4 +128,4 @@ AUDIO: SFX [..]; MVO "[..]" (≤7 words) | SUPER: none (added in edit)
 TRANSITION: [hard cut | seam # from one-take-transitions.md]
 ```
 
-Product appearance locked by the real packshot reference; supers, logo and legal added in the edit, never in the generation prompt; dialogue minimal, VO preferred; Indian-language speech recorded by real voices (`ai-realism.md`). Full shot-list columns: SKILL.md step 14.
+Product appearance locked by the real packshot reference; supers, logo and legal added in the edit, never in the generation prompt; dialogue minimal, VO preferred; Indian-language speech recorded by real voices (`ai-realism.md`). Full shot-list columns: SKILL.md step 17.

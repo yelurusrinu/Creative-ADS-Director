@@ -1,6 +1,6 @@
 # Markets: how China, the USA, Japan, Korea and Thailand portray brands and people
 
-Load at: step 1 (brand research outside India), step 4 (positioning: what flexes by market), step 5 (geography lock for a non-India market), step 8 (the idea: mechanisms to borrow), step 22 (compliance: market rules), teardown mode. India, GCC, SE Asia, UK and US basics: `geography.md` (Global markets). Cases in full: `case-library.md` (Market cases).
+Load at: step 1 (brand research outside India), step 4 (positioning: what flexes by market), step 5 (geography lock for a non-India market), step 9 (the idea: mechanisms to borrow), step 25 (compliance: market rules), teardown mode. India, GCC, SE Asia, UK and US basics: `geography.md` (Global markets). Cases in full: `case-library.md` (Market cases).
 
 Tags: **(vendor)**, **(self-reported)**, **(synthesis)**, **(verify)**, **[UNVERIFIED]**. Convert to the five output tags with the legend in `SKILL.md`. Borrow mechanisms, never the ad. Any work set in or aimed at these markets needs a native reviewer from that market (`geography.md`).
 

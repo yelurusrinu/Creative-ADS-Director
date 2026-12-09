@@ -1,12 +1,12 @@
 # Dialogue, VO, supers and copy
 
-Load at: step 9 (word budget in the AV script header), step 11 (dialogue pass), step 19 (sound plan), step 22 (captions and posting copy). Script format and doctoring checklist: `script-craft.md`. Which language per market: `geography.md`.
+Load at: step 11 (word budget in the AV script header), step 14 (dialogue pass), step 22 (sound plan), step 25 (captions and posting copy). Script format and doctoring checklist: `script-craft.md`. Which language per market: `geography.md`.
 
 Rule: write to one person, in the register they speak at home, and let the picture do the selling. Write under the word cap; a script at the ceiling forces "announcer" delivery, which is itself ad-speak.
 
 ## Word budgets
 
-Canonical home for word budgets; other files point here. English commercial VO runs ~2.3–3 words/sec (Killerspots, Voicecrafters). Working budgets use ~2.5 w/s with headroom **(synthesis)**. Default length: 15 s master + native 6 s cutdown.
+Canonical home for word budgets; other files point here. English commercial VO runs ~2.3–3 words/sec (Killerspots, Voicecrafters). Working budgets use ~2.5 w/s with headroom **(synthesis)**. Length is chosen by the idea (`story-craft.md` §1); budget the master and every cutdown separately.
 
 | Length | Solo VO ceiling (sourced) | Working VO budget | Two-voice dialogue | AI one-take, on-camera speech **(synthesis)** |
 |---|---|---|---|---|
@@ -15,6 +15,7 @@ Canonical home for word budgets; other files point here. English commercial VO r
 | 20 s | — | 35–45 (interpolated) | ~35–40 | 15–25 |
 | 30 s | 65–85; ~80 (Voices.com); 65–75 ideal +10% headroom | 55–75; aim ≤65 when music or SFX carry beats | 65–70 (Killerspots) | 25–40 |
 | 60 s | 140–160 | 120–150 | — | — |
+| 90 s+ | — | ~2 w/s × seconds, minus ~20% for silences, music and the peak (synthesis) | Character voice preferred (`story-craft.md` §6) | — |
 | Off-screen, phone or speaker voice (any length) | — | Not VO: count as dialogue | ~2 words/s, inside the dialogue budget | Same; count every interjection, leave silences |
 
 | Rule | Detail |

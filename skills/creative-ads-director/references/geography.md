@@ -1,6 +1,6 @@
 # Geography: lock the place before the script
 
-Load at: step 5 (geography lock), step 7 (insight details), step 10 (realism pass: region cues), step 18 (dailies geography check), step 22 (compliance: language, map, market rules), teardown mode. Non-India market detail: `markets.md`.
+Load at: step 5 (geography lock; the setting city rotates per `idea-ledger.md`), step 7 (audience mind: the person's region), step 8 (insight details), step 13 (realism pass: region cues), step 21 (dailies geography check), step 25 (compliance: language, map, market rules), teardown mode. Non-India market detail: `markets.md`.
 
 Sources: `research_notes/Geography and regional ad localisation/` (north, south, west-central, east-northeast, India playbook, global). Rows or items marked **[UNVERIFIED]** are practitioner or general knowledge the research could not source: use them as scene prompts and check them with a native reviewer, never cite them as fact. Census language and urbanisation figures are 2011 (no later census data exists).
 

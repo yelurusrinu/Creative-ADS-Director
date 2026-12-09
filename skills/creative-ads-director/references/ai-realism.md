@@ -1,6 +1,6 @@
 # AI realism: what fails, what to script around, how to finish
 
-Load at: step 10 (realism pass), steps 15–17 (kit and prompts), step 18 (dailies QC), step 21 (finish), teardown of AI ads.
+Load at: step 13 (realism pass), steps 18–20 (kit and prompts), step 21 (dailies QC), step 24 (finish), teardown of AI ads.
 
 Snapshot as of Dec 2026. Models change every few months (Veo 3 → 3.1, Sora → Sora 2, Kling 2.x → 3.0, Seedance 1 → 2.x); most sources are vendor or creator blogs, not benchmarks. Re-test the riskiest shot on the model you will actually use before locking the script.
 

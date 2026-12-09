@@ -1,6 +1,6 @@
 # Reels attention rules and safe zones
 
-Load at: step 9 (AV script), step 20 (cutdowns), step 21 (finish), step 22 (posting kit).
+Load at: step 11 (AV script; hooks are written with `hook-engine.md`), step 23 (cutdowns), step 24 (finish), step 25 (posting kit).
 
 ## The time budget
 
@@ -30,7 +30,7 @@ Load at: step 9 (AV script), step 20 (cutdowns), step 21 (finish), step 22 (post
 | R5 | Sound-on with captions | Burned-in captions for every spoken line; a sound hit in the first second; custom audio only for paid |
 | R6 | Native 9:16 at 1080×1920 | Never letterboxed 16:9 |
 | R7 | Safe zones | See below |
-| R8 | Default: 15 s master + native 6 s cutdown | Trim 15 s to 8–10 s on fast feeds (Amplified); 20–30 s only when the idea needs it (a held human beat, a mandated warning), with the reason stated; everything essential lands by 10 s |
+| R8 | Length chosen by the idea, with a reason, plus rewritten cutdowns (`story-craft.md` §1) | 8–10 s cuts for fast feeds (Amplified); in 15–30 s everything essential lands by 10 s; past 30 s, the long-form rules and a hook-first cut |
 | R9 | One idea, one CTA | CTA in VO + on-screen text in the last 2–3 s; Meta's button does the click |
 | R10 | Design for a send | "That's so you", a surprising reveal, or something useful; final frame loops into frame 1 |
 
@@ -68,8 +68,9 @@ Canonical home for safe zones; other files point here. No official Meta spec was
 
 | Length | Use when |
 |---|---|
-| 6 s | Native cutdown of every 15 s master; bumper, single idea, brand throughout |
+| 6 s | Native cutdown of every longer master, or a master for a one-image idea; bumper, single idea, brand throughout |
 | 8–10 s | Fast-feed cut of a 15 |
-| 15 s | Default master (one-take, locked frame or cuts, whichever the idea needs) |
-| 20 s | Only when the idea needs a held human beat (one more segment); state why |
-| 30 s | Only for a regulated sector (e.g. mutual-fund 5 s warning) or a story that needs it; state why; must still work cut to 15 |
+| 15 s | One want, one turn (one-take, locked frame or cuts, whichever the idea needs) |
+| 20 s | The idea needs a held human beat (one more segment); state why |
+| 30 s | The game needs escalation ×2–3, or a regulated sector (e.g. mutual-fund 5 s warning); state why; must still work cut to 15 |
+| 45–90 s+ | The story needs a dip before the rise, chapters or a series; brand asset inside the story before the 5 s skip; ship a hook-first cut for skippers (`story-craft.md` §5) |

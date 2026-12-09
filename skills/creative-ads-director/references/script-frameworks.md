@@ -1,6 +1,6 @@
 # Script frameworks and beat timings
 
-Load at: step 9 (AV script timings), step 20 (cutdown rhythm). Format, labels and writing rules: `script-craft.md`. Timings are **(synthesis)**: Reels attention evidence combined with standard ad structure (And–But–Therefore; problem–tension–resolution). Not a published standard.
+Load at: step 11 (AV script timings), step 23 (cutdown rhythm). Format, labels and writing rules: `script-craft.md`; story at any length: `story-craft.md`. Timings are **(synthesis)**: Reels attention evidence combined with standard ad structure (And–But–Therefore; problem–tension–resolution). Not a published standard.
 
 ## Beat map (directors' skeleton)
 
@@ -14,7 +14,7 @@ Load at: step 9 (AV script timings), step 20 (cutdown rhythm). Format, labels an
 
 Swap test: if the product can be removed and the story still works, the situation is wrong.
 
-## 15-second one-take (default master; plus a native 6 s cutdown)
+## 15-second master, one-take timings (use when the idea lives in continuous time; the same beats apply to locked tableau vignettes, the default grammar; plus a native 6 s cutdown)
 
 | Time | Picture (camera path) | Sound | On screen |
 |---|---|---|---|
@@ -86,4 +86,4 @@ Minimum: 3 touches across sight and sound; name spoken ≥2×.
 
 ## Audio-visual script format
 
-The step 9 output is the professional two-column AV script in `script-craft.md` (header block, VIDEO | AUDIO, labels, hook variants). Use the timings above to fill its TIME column.
+The step 11 output is the professional two-column AV script in `script-craft.md` (header block, VIDEO | AUDIO, labels, hook variants). Use the timings above to fill its TIME column.

@@ -1,6 +1,8 @@
 # One-take method and transition library
 
-Load at: step 14 (seam plan), step 17 (motion prompts), step 21 (finish).
+Load at: step 17 (seam plan), step 20 (motion prompts), step 24 (finish).
+
+A one-take is an option, not the house default: use it only when the idea lives in continuous time and a continuity anchor can hold across every seam; otherwise use locked tableau vignettes (`house-style.md` H2).
 
 A one-take is continuous **to the viewer**, not literally uncut. Even the famous oners hid joins: Honda "Cog" was two takes stitched (no studio was long enough); Epic Split digitally removed its safety rig; Old Spice was one real take after ~36–37 attempts over three days. An AI one-take is a **keyframe ladder**: 3–6 segments of 5–8 s, joined where motion blur, an occluder or a flash hides the seam.
 
@@ -57,7 +59,7 @@ Every hidden cut exploits a moment the eye can't register a frame change: motion
 
 Precedents: Honda "The Other Side" (two films framed shot-for-shot, switchable with continuous sound) = the start/end-frame principle; Guinness "noitulovE" (continuous CG regression, storyboarded by graphic-novel artists) = AI morphs.
 
-## Seam plan table (step 14 output)
+## Seam plan table (step 17 output)
 
 ```
 Seam | Out of (last frame)          | Into (first frame)          | Device (#) | Camera move across seam   | Sound on seam

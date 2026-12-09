@@ -1,6 +1,6 @@
 # Worked example — Coca-Cola, 20 s continuous Reel
 
-A complete production pack produced by following `SKILL.md` step by step, starting from the brand name alone. In the default output (`SKILL.md`, "Default output when given only a brand name") the user would see one GATE A+B package: the dossier (≤15 rows with source keys), a three-line position-and-place summary, the insight, the step 8 idea block with T1–T7, the score and an "Other gates" line, a 15 s AV script with its 6 s cutdown, the vision, a 12-column draft shot list, open questions and a ≤3-line compliance footer. This pack is 20 s because the user asked for a 20-second Reel and the reveal needs the held beat; the full pack below shows every step. **Spec work:** an original concept, not affiliated with or commissioned by The Coca-Cola Company. It avoids "Masterpiece", "Share a Coke", "Thanda Matlab" and every other existing Coca-Cola ad. Gates are shown as passed; in a live job, stop at each one.
+A complete production pack produced by following `SKILL.md` step by step, starting from the brand name alone. In the default output (`SKILL.md`, "Default output when given only a brand name") the user would see one GATE A+B package: the dossier (≤15 rows with source keys), a three-line position-and-place summary, the insight, the step 9 idea block with T1–T7, the score and an "Other gates" line, a 15 s AV script with its 6 s cutdown, the vision, a 12-column draft shot list, open questions and a ≤3-line compliance footer. This pack is 20 s because the user asked for a 20-second Reel and the reveal needs the held beat; the full pack below shows every step. **Spec work:** an original concept, not affiliated with or commissioned by The Coca-Cola Company. It avoids "Masterpiece", "Share a Coke", "Thanda Matlab" and every other existing Coca-Cola ad. Gates are shown as passed; in a live job, stop at each one.
 
 ---
 
@@ -40,7 +40,7 @@ BRAND DOSSIER — Coca-Cola (Original Taste) · India · spec
 | Market / languages | India, Hindi belt* / Hinglish dialogue, one Marwari (Rajasthani) line (native check), Roman-script captions + English-caption export* |
 | Objective | Brand-building* (no offer, no CTA button copy) |
 | Audience | Urban and small-city 18–34s who buy and share soft drinks at home*; buyer = the same household |
-| Insight | See step 7 |
+| Insight | See step 8 |
 | SMP | One cold Coca-Cola is worth fighting over, and the first sip ends the fight |
 | RTB | None — sensory moment only (no claims) |
 | Length / placement | 20 s, paid + organic Reels |
@@ -197,7 +197,7 @@ BRAND TOUCHES: 0.0 bottle + red · 3.3 "Coke" spoken · 13.3 sip "aah" causes th
 
 Turn at 11.0–13.6 s = 55–68% of runtime; final-beat reframe (Nani) at 17 s. Product, name and conflict all land by 10 s. No CTA: brand-building piece.
 
-**Script-doctor check:** S1 ✓ S2 ✓ (bottle at 0.0 s) S3 ✓ S4 ✓ S5 ✓ S6 ✓ S7 ✓ S8 ✓ S9 ✓ S10 ✓ (:06 written separately, step 20) S11 ✓ S12 ✓ (Marwari native check pending) = **12/12**.
+**Script-doctor check:** S1 ✓ S2 ✓ (bottle at 0.0 s) S3 ✓ S4 ✓ S5 ✓ S6 ✓ S7 ✓ S8 ✓ S9 ✓ S10 ✓ (:06 written separately, step 23) S11 ✓ S12 ✓ (Marwari native check pending) = **12/12**.
 
 **Hook variants (same body):**
 
@@ -218,7 +218,7 @@ Turn at 11.0–13.6 s = 55–68% of runtime; final-beat reframe (Nani) at 17 s. 
 | | Bottle generated as hero | Bottle static throughout; label and end packshot composited from the real packshot |
 | Impossible element | Frost blooming on the window (reads as a cooling claim; glossy AI tell) | Replaced by a real Indian event: the power coming back on the "aah" |
 | Lived-in detail | Generic "middle-class flat" | Mansarovar flat, last painted ~6 years ago; cooler rust streaks and a damp khus pad; fingerprints on the steel almirah; wires taped along the wall; inverter battery under the table with a green LED; mismatched plastic chair and steel stool; floral PVC tablecloth with a hot-pan burn mark |
-| Casting | "Indian woman, 27" | Exact ages, honest skin and undertone, imperfections, performance register (see step 13) |
+| Casting | "Indian woman, 27" | Exact ages, honest skin and undertone, imperfections, performance register (see step 16) |
 | Region/class cues | None | Desert cooler, power cut and inverter, Nani's Marwari line (the reveal; the joke is never on the dialect), Hindi newspaper kept out of focus |
 | Cultural risk | Not checked | No religion, ritual or festival; no deity imagery on set; summer release; no surnames or caste markers |
 | Speech | Lip-synced Hindi in medium shots | Every line off-camera, behind an object or with mouth small; human voice actors |
@@ -276,7 +276,7 @@ HOUSE STYLE  Lived-in Impossible, with one declared exception: no impossible bea
              no music swell on the "aah", no drone or exterior establishing shot
 ```
 
-**House-style check:** H1 ✓ (one pull-back → truck → reveal) H2 ✓ (Jaipur, May, 3 pm, power cut) H3 ✗ (declared: no impossible beat; realism serves a comedy of scale) H4 ✓ (bottle at 0.0 s; the "aah" ends the case) H5 ✓ ("a tenth", Nani's line) H6 ✓ (power-cut room tone, 0.5 s silence, sip + "aah" as hero sound) H7 ✓ (grain, window light, muted palette) H8 ✓ (Marwari line spoken in pride) = **7/8, proceed.**
+**House-style check:** H1 skipped (declared: no strange rule; the court of ruler and spirit level is heightened but possible, realism serves a comedy of scale) H2 ✓ (one slow pull-back → truck → reveal; a one-take because the case plays out in continuous time) H3 ✓ (window light only, Jaipur, May, 3 pm, power cut) H4 ✓ (Jaipur family cast from the region) H5 ✓ (grain, muted palette, no flourish) H6 ✓ (power-cut room tone, Marwari line, 0.5 s silence, sip + "aah" as hero sound) H7 ✓ (AI stays invisible craft) H8 ✓ (Marwari line spoken in pride) = **8/8, proceed.** (Scored on the house-style method as revised Dec 2026.)
 
 ## 13. Director's treatment
 
@@ -284,13 +284,13 @@ HOUSE STYLE  Lived-in Impossible, with one declared exception: no impossible bea
 |---|---|---|
 | 1 | Logline | In a Jaipur power cut, two grown siblings litigate the last cold Coca-Cola with a ruler and a spirit level, until Nani reveals she was never in the case. |
 | 2 | Truth | Adults still compare glass levels at eye level, and enjoy it. |
-| 3 | Director's note | The vision statement (step 12): mock-legal seriousness about something tiny, seen from table height, deadpan; the release is the "aah" and Nani's reveal. |
+| 3 | Director's note | The vision statement (step 15): mock-legal seriousness about something tiny, seen from table height, deadpan; the release is the "aah" and Nani's reveal. |
 | 4 | Tone | Dry, warm, specific — NOT slapstick |
 | 5 | Beat map | Hook eye-through-glass (0–3) · setup "Coke maine kholi thi" (3–7) · escalation level (7–11) · turn: silence, sip behind the wipe, "aah", power returns (11–16.5) · reveal: Nani's own bottle (16.5–17.8) · end card 2.2 s |
 | 6 | Casting | **Meera**, 27, eldest, CA trainee; precise, holds things by the base; medium-brown skin with warm golden undertone, faint acne marks on the jaw, oiled low plait with flyaways. **Kabir**, 23, home from engineering college for the summer; lean, slight slouch, a shade darker from the sun with a watch-strap tan line, patchy stubble, untidy hair; shuts one eye to inspect. **Nani**, 74, grew up in Jodhpur (Marwari at home), small frame, deep-brown skin with age spots, thin grey bun, gold-rimmed reading glasses on a beaded chain mended with a rubber band. Register: underplayed, theatre-trained. All synthetic; if commissioned, cast veteran stage actors (the "Reunion" approach) and keep AI for the set only |
 | 7 | Performance | Actions only: squint, fold arms, sit, crouch, look, rise, lean back, close eyes, raise newspaper. The one held reaction: siblings eyes-closed after the "aah", 1.5 s. Idle beats: blinks, breath, Kabir's thumb tapping the table |
 | 8 | World | Mansarovar, Jaipur; mid-May, 3 pm; power cut. Background micro-actions: curtain hem barely moving before power returns, dust in the window light, inverter LED blinking |
-| 8a | Art direction | Middle-class register, flat last painted ~6 years ago. Palette: sun-bleached cream walls, pale-mint cooler, faded ochre curtains, faded green-yellow floral PVC; **Coke red is the only saturated red**. Story props: geometry-box ruler, yellow spirit level from dad's toolbox, the bottle, Nani's own bottle with straw, the newspaper. Signs of use: listed in step 10. Avoid: showroom furniture, deity photos, readable signage, plastic plants |
+| 8a | Art direction | Middle-class register, flat last painted ~6 years ago. Palette: sun-bleached cream walls, pale-mint cooler, faded ochre curtains, faded green-yellow floral PVC; **Coke red is the only saturated red**. Story props: geometry-box ruler, yellow spirit level from dad's toolbox, the bottle, Nani's own bottle with straw, the newspaper. Signs of use: listed in step 13. Avoid: showroom furniture, deity photos, readable signage, plastic plants |
 | 8b | Wardrobe / HMU | Meera: faded indigo cotton kurta with pilling, sleeves rolled, grey pyjama pants, mustard dupatta over the chair back, black claw clip. Kabir: faded maroon T-shirt with a cracked abstract print (no text), black track pants with white side stripes, thin black thread bracelet. Nani: pale cream cotton saree with thin maroon border, steel bangle. No beauty retouch; no skin lightening |
 | 9 | Look & camera | Oner: dolly back → locked → pull-back/rise → locked → truck right → settle. 100mm macro feel for the hook, 35mm two-shots, 85mm from a distance for faces. One key: hard afternoon daylight through ochre cotton curtains from camera-left (~4500K feel), terrazzo floor bounce; no artificial light (power cut). Kodak Vision3 250D feel, fine grain; warm-neutral grade, shadow detail kept on Nani's face, no orange cast |
 | 10 | Edit rhythm | Continuous; five hidden joins; slowest at the turn; L-cut laugh into the reveal |
@@ -305,7 +305,7 @@ GATE B passed.
 
 **Continuity anchor:** the Coca-Cola bottle, static, centre frame in C01–C05. **Journey:** "We travel from one jealous eye to Nani's satisfied ones, and one Coca-Cola is why." **Screen direction:** camera pulls back (C01, C03), trucks right (C05); bottle centre until C05.
 
-| # | Time | Beat | Director's note (feeling + one performance direction) | Size/angle | Lens/DOF | Move + speed | Light/grade | Action (one) | Contact + product | Audio | Text | Seam # (step 15) | Model/mode (step 15) |
+| # | Time | Beat | Director's note (feeling + one performance direction) | Size/angle | Lens/DOF | Move + speed | Light/grade | Action (one) | Contact + product | Audio | Text | Seam # (step 18) | Model/mode (step 18) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | C01 | 0–3 | Hook | Jealous scrutiny. Kabir *inspects*: one eye shut, still as a jeweller; no frown | ECU → MCU · Table height | 100mm macro feel, shallow | Slow dolly back | Window key camera-left | Kabir squints | Glasses pre-poured; static, composite label | Fizz, beep, line | Caption | S1 #2 arm | Kling 3.0 I2V-FL (verify) |
 | C02 | 3–7 | Setup | Mock-legal. Meera *states her claim*: sits, folds arms, a tenth of a smirk | MW two-shot · Eye level (seated) | 35mm | Locked, slight drift | Same | Meera sits, arms fold | None; static centre | Lines, chair scrape | Captions | S2 #3 match | Kling 3.0 I2V-FL |

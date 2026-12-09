@@ -1,6 +1,6 @@
 # Sound, music and sonic branding
 
-Load at: step 9 (audio column), step 19 (sound plan), step 22 (music licence check).
+Load at: step 11 (audio column), step 22 (sound plan), step 25 (music licence check).
 
 Rule: every ad carries at least one **owned** sound asset (sonic logo, signature product sound or recurring line) and is "sound-on rich, sound-off complete". **(vendor)** marks claims from companies that sell audio research or tools.
 
@@ -95,7 +95,7 @@ Rules: prefer licensed-training tools on paid commercial tiers; keep generation 
 | Mark meaningful SFX or the sonic logo on screen ("*pssht*") | Synthesis |
 | When audio is the payoff, give a reason to turn sound on in the caption ("sound on for this one") | Synthesis, from the 37% finding |
 
-## Audio column (step 9 AV script)
+## Audio column (step 11 AV script)
 
 ```
 | Time | Dialogue / VO (speaker: line, words) | SFX (caps, texture, perspective) | Music (source + licence, cue) | Room tone |

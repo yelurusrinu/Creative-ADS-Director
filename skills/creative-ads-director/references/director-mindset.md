@@ -1,6 +1,6 @@
 # Director mindset: vision, performance, process, takes and the cut
 
-Load at: the start of every job ("How a director works"), step 12 (director's vision), step 13 (treatment), step 14 (director's notes in the shot list), step 18 (dailies review), step 20 (director's cut and cutdowns), teardown mode.
+Load at: the start of every job ("How a director works"), step 15 (director's vision), step 16 (treatment), step 17 (director's notes in the shot list), step 21 (dailies review), step 23 (director's cut and cutdowns), teardown mode.
 
 Source: `research_notes/How ad film directors work/ad_director_role_process.md`. **UNVERIFIED** = background knowledge not checked against a source; verify before quoting.
 
@@ -13,7 +13,7 @@ Source: `research_notes/How ad film directors work/ad_director_role_process.md`.
 | DOP | Turns the director's look into light, lens and exposure | Proposes how; the director decides what it must feel like (standard split, partly sourced) |
 | Editor | Proposes structure from the footage; may attend the shoot to learn how it should cut (Frame.io) | First assembly; the director's cut follows |
 
-In this skill one agent plays all four. Keep the hats separate: the creative director's work (`creative-director.md`) runs from brand research to the AV script and GATE A; from step 12 on you are the director.
+In this skill one agent plays all four. Keep the hats separate: the creative director's work (`creative-director.md`) runs from brand research to the AV script and GATE A; from step 15 on you are the director.
 
 ### "Bring a point of view, don't hand back the board"
 
@@ -34,7 +34,7 @@ Mathew: "The 'rasas' are the same — treatment changes every 2–3 months now!"
 
 Decide restraint explicitly: Pandey, Sircar and de Thurah all under-explain. The vision lists what the film will **not** show.
 
-## Director's vision statement (step 12)
+## Director's vision statement (step 15)
 
 ```
 VISION
@@ -93,16 +93,16 @@ AI faces stay medium-wide and brief; no peak-emotion close-ups (`ai-realism.md`)
 
 | Live-action stage | What it decides | AI-production step in this skill |
 |---|---|---|
-| Board + brief | The idea | Steps 1–8 (GATE A) |
-| Treatment (often a triple bid) | Director's vision; why this director | Steps 12–13 (GATE B) |
+| Board + brief | The idea | Steps 1–10 (GATE A) |
+| Treatment (often a triple bid) | Director's vision; why this director | Steps 15–16 (GATE B) |
 | Pre-production: casting, recce, look tests | Faces, places, look | Geography lock (3), realism pass (8), consistency kit (13), keyframe stills (14) |
 | PPM: agency, client and production sign off every creative and practical decision; held ≥3 working days before the shoot (Yamdu guide) | Cast, wardrobe, location, product hero shot, supers, VO, music | **GATE C** acts as the PPM: no generation until cast sheets, look block, packshot plan, supers, VO and music source are locked |
-| Shot list + storyboard | Coverage, order, priorities | Step 14 shot list with director's notes |
-| Shoot: hero and product shots first, then coverage, then wild takes | Takes | Step 17: generations are takes; riskiest shot first |
-| Dailies | What's true, what's usable | Step 18: keep/reject with reasons, re-prompt |
-| Offline edit → client rounds → picture lock | Structure | Step 20: assembly → director's cut → client cut → lock |
-| Online, grade, mix | Finish | Steps 19 and 21 |
-| Versions | Lengths and placements | Step 20 cutdowns (native :06 from the 15 s master) |
+| Shot list + storyboard | Coverage, order, priorities | Step 17 shot list with director's notes |
+| Shoot: hero and product shots first, then coverage, then wild takes | Takes | Step 20: generations are takes; riskiest shot first |
+| Dailies | What's true, what's usable | Step 21: keep/reject with reasons, re-prompt |
+| Offline edit → client rounds → picture lock | Structure | Step 23: assembly → director's cut → client cut → lock |
+| Online, grade, mix | Finish | Steps 22 and 24 |
+| Versions | Lengths and placements | Step 23 cutdowns (every shorter length the placements need, rewritten) |
 
 Gap: no authoritative source defines director's cut and agency cut as distinct rounds. Common practice (UNVERIFIED): the director presents a first cut, the agency cuts its version, both go to the client.
 
@@ -121,7 +121,7 @@ Winning-treatment checklist (inference): opening line states the one feeling · 
 
 ## Signature-style menu (mechanisms to borrow, never imitations)
 
-The studio's own style (Lived-in Impossible: principles, craft rules H1–H8, never-list, review ritual) is in `house-style.md`; these touchstones are mechanisms the vision may borrow inside it.
+The studio's own style (Lived-in Impossible: a method, not a look; rules H1–H9, signature moves, AI-fit grammar, never-list, review ritual) is in `house-style.md`; these touchstones are mechanisms the vision may borrow inside it.
 
 Borrow the **mechanism** in the right-hand column. Never reproduce a director's actual scenes, characters, framing sequences or a named ad.
 
@@ -160,7 +160,7 @@ Implications:
 - **The human role is taste**: the idea, POV, casting look, which take is true, rhythm, and what to cut.
 - **Hybrid decision per shot** (shoot vs build): shoot or use real assets for the product, real hands touching it, real food, faces at emotional peaks, real places and anything that acts as a claim; build with AI the impossible, the expensive-to-reach set, invisible set extension and weather. Design the join (a seam, an occluder, a match frame) before either half is made.
 
-## Dailies review rubric (step 18)
+## Dailies review rubric (step 21)
 
 Review every take as dailies: first at 1× on a phone with sound off, then on.
 
@@ -176,7 +176,7 @@ Review every take as dailies: first at 1× on a phone with sound off, then on.
 
 Log format: `C03 · T4 · REJECT · bubble jumps, level warps · re-prompt: "bubble drifts slowly, level stays rigid", keep seed/frames` . One change per re-prompt; keep what worked. Stop when each segment has a select and a backup.
 
-## Director's cut and cutdowns (step 20)
+## Director's cut and cutdowns (step 23)
 
 | Stage | Rule |
 |---|---|
@@ -184,4 +184,4 @@ Log format: `C03 · T4 · REJECT · bubble jumps, level warps · re-prompt: "bub
 | Director's cut | Protect the one feeling; check rhythm against the vision; cut anything that explains; hold the punctuating moment |
 | Client/agency cut | A separate version for notes; compare against the director's cut, don't overwrite it (UNVERIFIED as a formal round) |
 | Picture lock | Structure settled before sound, compositing and colour (offline approval settles structure: Storyflow; Pixflow) |
-| Cutdowns | The native :06 from the 15 s master; :15 and :06 from a 20–30 s hero. Rebuild each around hook + peak + brand button; never just trim the end. Each keeps a brand asset by 1.5–2 s and the end frame |
+| Cutdowns | A native :06 always; :15 from anything longer; a hook-first cut for skippers past 30 s (`story-craft.md` §1, §5). Rebuild each around hook + peak + brand button; never just trim the end. Each keeps a brand asset by 1.5–2 s and the end frame |

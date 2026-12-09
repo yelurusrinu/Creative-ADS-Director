@@ -1,6 +1,6 @@
 # Indian consumer insight
 
-Load at: step 5 (geography lock: festive calendar, risk map), step 7 (insight), step 8 (the idea), step 10 (realism pass: cultural risk), teardown mode. Region-by-region detail, language strategy and season timing: `geography.md`.
+Load at: step 5 (geography lock: festive calendar, risk map), step 7 (audience mind: where to mine; the person file is in `audience-mind.md`), step 8 (insight), step 9 (the idea), step 13 (realism pass: cultural risk), teardown mode. Region-by-region detail, language strategy and season timing: `geography.md`.
 
 ## What an insight is
 
@@ -24,13 +24,17 @@ Load at: step 5 (geography lock: festive calendar, risk map), step 7 (insight), 
 | D | Jobs to be done: when I'm [situation], I want to [motivation], so I can [functional + emotional + social outcome] | "When I'm buying ₹20 of something, I want to pay without hunting for change, so I don't look petty in front of the shopkeeper." (UPI at the kirana) |
 | E | Only in India: a universal truth through a hyper-specific ritual, object or phrase | Steel tiffin; WhatsApp "Good Morning" flower; "Sharma ji ka beta" |
 
-## Insight test (all five must pass; step 7 output)
+## Insight test (all seven must pass; step 8 output)
 
 1. Would a target viewer say "that's so me / my mother"?
 2. Is it non-obvious? A fact the client already knows fails.
 3. Does it contain a tension?
 4. Can the brand credibly resolve or dramatise it?
 5. Can it be shot as a scene, not a slogan?
+6. **Squirm test**: would the step 7 person wince or laugh in recognition? No squirm, no tension (`audience-mind.md` §4).
+7. **Competitor-paste test**: pasted unchanged into the main rival's brief, does it fail? If it still fits, it is an observation.
+
+Also: the tension shows up in two or more independent source types, and the "thinks" line behind it is a real verbatim, not a model guess.
 
 Write it as **one line, ≤25 words, containing a tension word (but, yet, still, until)**. If it needs a second sentence, it is not sharp yet.
 

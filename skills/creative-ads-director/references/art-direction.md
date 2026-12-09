@@ -1,6 +1,6 @@
 # Art direction: the one image, the system, text on video, and AI imagery
 
-Load at: step 8 (the one-glance image for each idea), step 12–13 (vision and art direction in the treatment), step 15–16 (look block, keyframe prompts), step 18 (dailies: review like an art director), step 21 (finish: supers and safe zones), teardown mode. Sets, casting, wardrobe and skin-tone grade: `production-design.md`; prompt formulas: `ai-prompting.md`, `ai-realism.md`; pixel safe zones: `reels-attention.md`.
+Load at: step 9 (the one-glance image for each idea), step 15–16 (vision and art direction in the treatment), step 18–19 (look block, keyframe prompts), step 21 (dailies: review like an art director), step 24 (finish: supers and safe zones), teardown mode. Sets, casting, wardrobe and skin-tone grade: `production-design.md`; prompt formulas: `ai-prompting.md`, `ai-realism.md`; pixel safe zones: `reels-attention.md`.
 
 Source: `research_notes/Creative director craft/art_direction_social.md`. Legacy tags: **[PRIMARY]** brand, agency, tool docs or awards body · **(vendor)** · **[UNVERIFIED]** · **(synthesis)**; convert with the legend in `SKILL.md`.
 
@@ -24,7 +24,7 @@ For the idea step, write each idea's **one-glance image** in one line: the frame
 
 ## 2. Visual metaphor
 
-A metaphor works because it is incomplete and the viewer fills the gap (Phillips & McQuarrie typology: juxtaposition → fusion → replacement). Visual figures lift recall and liking without needing directed attention (McQuarrie & Mick 2003), which suits a scroll feed. Two cautions: the benefit fades for viewers who lack the cultural reference, so check metaphors per region and language; and the house style's one impossible beat should ideally be a **literalised metaphor** for the benefit (`house-style.md`, H3), never spectacle for its own sake (`creative-devices.md`).
+A metaphor works because it is incomplete and the viewer fills the gap (Phillips & McQuarrie typology: juxtaposition → fusion → replacement). Visual figures lift recall and liking without needing directed attention (McQuarrie & Mick 2003), which suits a scroll feed. Two cautions: the benefit fades for viewers who lack the cultural reference, so check metaphors per region and language; and the house style's strange rule should ideally be a **literalised metaphor** for the benefit (`house-style.md`, H1 and H7), never spectacle for its own sake (`creative-devices.md`).
 
 ## 3. A system without sameness: fix 2–3, vary 1
 
@@ -87,9 +87,9 @@ Edits: one change per turn, ending with a keep clause ("keep everything else unc
 
 ### Avoiding the generic AI look
 
-The generic AI look is itself a brand risk: Coca-Cola's AI "Holidays Are Coming" (2024) and its 2025 follow-up were called "soulless" and drew boycott calls, though System1 reportedly scored the 2025 ads highly and no business harm is evidenced. Audiences punish visible AI artifice most in emotional and nostalgic categories (inference). So: start from a visual idea, not a pretty render; specify imperfection and texture; use real optics and a real-world light logic; lock a style reference; keep faces and proof real (`house-style.md` H7, `ai-realism.md`).
+The generic AI look is itself a brand risk: Coca-Cola's AI "Holidays Are Coming" (2024) and its 2025 follow-up were called "soulless" and drew boycott calls, though System1 reportedly scored the 2025 ads highly and no business harm is evidenced. Audiences punish visible AI artifice most in emotional and nostalgic categories (inference). So: start from a visual idea, not a pretty render; specify imperfection and texture; use real optics and a real-world light logic; lock a style reference; keep faces and proof real (`house-style.md` H5 and the soulless check, `ai-realism.md`).
 
-## 6. Reviewing outputs like an art director (dailies, step 18)
+## 6. Reviewing outputs like an art director (dailies, step 21)
 
 | Check | Pass if |
 |---|---|

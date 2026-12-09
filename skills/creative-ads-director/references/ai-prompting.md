@@ -1,6 +1,6 @@
 # AI prompting: consistency kit, keyframes, motion
 
-Load at: steps 15–17. Art-director prompt skeleton and style references: `art-direction.md`. Realism recipe, safe shots and post pipeline: `ai-realism.md`; continuity bible: `production-design.md`.
+Load at: steps 18–20. Art-director prompt skeleton and style references: `art-direction.md`. Realism recipe, safe shots and post pipeline: `ai-realism.md`; continuity bible: `production-design.md`.
 
 ## Wording rules (from tool guides)
 
@@ -23,7 +23,7 @@ Load at: steps 15–17. Art-director prompt skeleton and style references: `art-
 
 Helpful words: realism — "shot on cinema camera", "natural skin texture", "subtle film grain", "practical lighting"; polish — "studio product lighting", "rim light", "specular highlights", "condensation droplets"; continuity — "single continuous shot", "constant speed", "motion continues from first frame".
 
-## Consistency kit (step 15) — build before any shot prompt
+## Consistency kit (step 18) — build before any shot prompt
 
 ### Product lock (paste into every keyframe)
 
