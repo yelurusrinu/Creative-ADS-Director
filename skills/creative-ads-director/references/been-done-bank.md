@@ -62,6 +62,7 @@ Two more rules **(synthesis)**:
 |---|---|
 | Situations | Delivery partner "finally treated as human" **S** [SB-pack] · late-night craving, hostel or office hunger, mom's food vs ordered food, guests arriving unannounced **J** · Zomato's multiverse-style self-parody **S** [Print-zom] |
 | Lines | Quirky push notifications: Zomato set it, a wave of brands copied it **S** [afaqs-zom; SS-push] · sassy brand voice, meme billboards, Bollywood-song puns: "quirky" is now the expected baseline, not the subversion **J** (bank inference from [e4m-qcomm]) |
+| Situations (address) | Delivery partner can't find the house; addresses given as landmarks (what3words India, Vijay Raaz, Kolkata; Swiggy save-family-address "cow" film) **(verify)** [afaqs] |
 | Visuals | 10-minute clock races, rider weaving through traffic **J** |
 | Spent subversions | Medium hijack via notifications decays once copied **S** [SS-push] · meme-to-OOH stunts (Instamart) **J**: fresh only once |
 | Note | Humour builds recall but discounts drive orders; consumers treat memes as entertainment **S** [e4m-qcomm] (opinion) |
