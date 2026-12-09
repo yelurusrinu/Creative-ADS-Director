@@ -1,6 +1,6 @@
 # Ad psychology and brand linkage
 
-Load at: step 2 (diagnosis), steps 6–7 (insight and concepts), teardown mode.
+Load at: step 3 (diagnosis), step 7 (insight), step 8 (the idea), teardown mode.
 
 Evidence tags: **(vendor)** = reported by a company selling the method; **(synthesis)** = craft convention or our own mapping, not a study; **(verify)** = sources conflict or unconfirmed.
 
@@ -100,6 +100,6 @@ Ask: what does the buyer feel the moment *after* using the product? Build the ad
 | Synthesise a real person, celebrity, doctor or customer, or clone a voice, without documented consent | Consent flag per likeness; licensed route (Cadbury "Shah Rukh Khan-My-Ad" used a consenting star) |
 | Recreate an existing ad, character or campaign | Borrow the mechanism, build a new idea |
 | Present spec work as commissioned | Label "Spec ad — not affiliated with [brand]" |
-| Hide AI use where rules or platforms require disclosure | ASCI label + platform AI label (see `sector-playbooks.md`) |
+| Hide AI use where rules or platforms require disclosure | ASCI label + platform AI label (see `checklists.md`, AI labels) |
 | Fake human warmth with AI in Diwali, wedding or family-ritual moments | Stylise clearly, or shoot the human beat live |
 | Set unattainable body or skin norms | Real texture, diverse and true skin tones |

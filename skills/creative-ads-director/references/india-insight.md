@@ -1,6 +1,6 @@
 # Indian consumer insight
 
-Load at: step 4 (geography lock: festive calendar, risk map), step 6 (insight), step 7 (concepts), step 10 (realism pass: cultural risk), teardown mode. Region-by-region detail, language strategy and season timing: `geography.md`.
+Load at: step 5 (geography lock: festive calendar, risk map), step 7 (insight), step 8 (the idea), step 10 (realism pass: cultural risk), teardown mode. Region-by-region detail, language strategy and season timing: `geography.md`.
 
 ## What an insight is
 
@@ -24,7 +24,7 @@ Load at: step 4 (geography lock: festive calendar, risk map), step 6 (insight), 
 | D | Jobs to be done: when I'm [situation], I want to [motivation], so I can [functional + emotional + social outcome] | "When I'm buying ₹20 of something, I want to pay without hunting for change, so I don't look petty in front of the shopkeeper." (UPI at the kirana) |
 | E | Only in India: a universal truth through a hyper-specific ritual, object or phrase | Steel tiffin; WhatsApp "Good Morning" flower; "Sharma ji ka beta" |
 
-## Insight test (all five must pass; step 6 output)
+## Insight test (all five must pass; step 7 output)
 
 1. Would a target viewer say "that's so me / my mother"?
 2. Is it non-obvious? A fact the client already knows fails.
@@ -105,7 +105,8 @@ All 2020–21 withdrawals fell in the festive window (Sep–Nov); Surf Excel fel
 | High | Sacred symbol × sensuality | Red line |
 | High | Naming and language on festive products | Check every product and campaign name (Fabindia) |
 | Out | Colourism, body-shaming, caste markers (surnames, occupations), "dark girl gets the job after the cream" arcs | Never |
-| Always | Local reader from the depicted community signs off before generation | Part of the realism pass |
+| High | Children in the story | Cast real children (live action) or keep them off-screen; never AI-generated children (`ai-realism.md` rule 10). Child-centred insights stay usable |
+| Always | Local reader from the depicted community signs off before generation or shoot ("role assigned, pending" until then on a desk run) | Part of the realism pass |
 
 ## Gen Z and millennials (2024–2026)
 

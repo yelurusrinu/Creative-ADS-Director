@@ -1,6 +1,6 @@
 # House style: Lived-in Impossible
 
-Load at: the start of every job, step 8 (house-style and all-directions checks on each concept), step 12 (director's vision), step 18 (dailies), step 20 (director's cut), and in the review ritual below. Companion: `what-matters-most.md` (why), `checklists.md` (H1–H8, L1–L10).
+Load at: the start of every job, step 8 (house-style and all-directions checks on the recommended idea), step 12 (director's vision), step 18 (dailies), step 20 (director's cut), and in the review ritual below. Companion: `what-matters-most.md` (why), `checklists.md` (H1–H8, L1–L10).
 
 **Everything here is (synthesis):** a proposal for the studio derived from the research, not a finding from any source. Where a rule rests on a study or case, it is named. Matches the house-style section of the companion report (`reports/Brand positioning and house style.md`).
 
@@ -18,9 +18,9 @@ Cautionary case: Native Foreign's Sora film for Toys"R"Us (Cannes 2024) became k
 
 ## The signature in one line
 
-*Real Indian life, one beat only AI can make, and the brand's own recurring device holding it together.*
+*Real Indian life, the brand's own recurring device holding it together, and, when the idea needs one, one beat only AI can make.*
 
-The human truth and voice come from Pandey-style observation and real customer words (Baemin "Receipt Project"). The spectacle appears only where a camera can't go (where Kalshi and the Chinese myth retellings succeeded and Coca-Cola's AI holiday remakes failed). The memory structure is serial (Suntory Boss, Mixue's Snow King).
+The human truth and voice come from Pandey-style observation and real customer words (Baemin "Receipt Project"). The spectacle appears only where a camera can't go and only when it carries the idea (where Kalshi and the Chinese myth retellings succeeded and Coca-Cola's AI holiday remakes failed). The memory structure is serial (Suntory Boss, Mixue's Snow King).
 
 ## Principles (what the house believes)
 
@@ -37,11 +37,13 @@ The human truth and voice come from Pandey-style observation and real customer w
 
 ## Craft rules (how a Lived-in Impossible film looks and sounds)
 
+H1 and H3 are defaults, not mandates: pick the camera grammar and the impossible beat to serve the idea. If H1 or H3 is skipped, write one line saying why; that is a pass.
+
 | # | Rule | What it means | Check |
 |---|---|---|---|
-| H1 | **One take, one truth** | Continuous lived time; seams invisible; no cut that announces itself. The camera is a witness, not a showman | Every join hidden by a library device (`one-take-transitions.md`) |
+| H1 | **One take, one truth** (default) | Use a continuous one-take when the idea lives in continuous time: seams invisible, the camera a witness, not a showman. For deadpan or demo ideas use locked-frame or cut grammar; cuts are motivated, never flashy | One-take: every join hidden by a library device (`one-take-transitions.md`). Skipped: one line saying why = pass |
 | H2 | **A specific place and hour in every frame** | The geography lock is visible: light, weather, signage script, props of that city and class at that hour | A native could name the city and the time of day from a still |
-| H3 | **Real human emotion at the centre; AI for one impossible beat** | Everything is lived-in realism except one beat a camera can't make, ideally a literalised metaphor (Whoscall's heap of rejected callers at the gate) | Exactly one impossible beat, and it carries the idea |
+| H3 | **Real human emotion at the centre; at most one impossible beat** (default) | Everything is lived-in realism. Add one beat a camera can't make only when it carries the idea, ideally a literalised metaphor; never as decoration | At most one impossible beat, and it carries the idea. None used: one line saying why = pass |
 | H4 | **The product is the hinge; brand early via an owned asset** | The client's device or asset by 1.5–2 s; delete the brand and the turn collapses | Swap test passes; asset timecode logged |
 | H5 | **Warmth with a wink** | Indian observational humour (Pandey) with Thai heart; deadpan; performances at "a tenth of that"; the joke resolves into warmth | One punctuating moment; no mugging to camera |
 | H6 | **Sound as signature** | Room tone of that place; one owned product sound with its own beat; ~0.5 s silence before the turn | Audio column names all three (`sound.md`) |
@@ -82,9 +84,9 @@ Per project, write 3 **banned moves** (Dogme-style vows; no study links them to 
 
 | Stage | Ritual | Pass condition |
 |---|---|---|
-| Brief (step 1) | 30-min interrogation: business number, measurement proxy, non-negotiable assets, AI and likeness policy, segment and languages, off-limits topics (`pulse.md`) | Brief signed with fixed and flex layers named |
-| Pulse (step 5) | Send-and-comment scan of category Reels + five "would you send this?" interviews per segment | One audience tension, evidenced with real comments |
-| Concept braintrust (step 8) | Pixar-style peer session: candour mandatory, reviewers have **no authority**, the director decides; premise "early on, all our movies suck" (Catmull). Reviewers name the one feeling they felt, where they lost it, which principle or H-rule it breaks; they don't dictate fixes | Passes principles, H1–H8 and L1–L10; one recommended route |
+| Brief (steps 1–2) | 30-min interrogation: business number, measurement proxy, non-negotiable assets, AI and likeness policy, segment and languages, off-limits topics (`pulse.md`) | Brief signed with fixed and flex layers named |
+| Pulse (step 6) | Send-and-comment scan of category Reels + five "would you send this?" interviews per segment | One audience tension, evidenced with real comments |
+| Idea braintrust (step 8; `creative-director.md` §3.8) | Pixar-style peer session: candour mandatory, reviewers have **no authority**, the director decides; premise "early on, all our movies suck" (Catmull). Reviewers name the one feeling they felt, where they lost it, which principle or H-rule it breaks; they don't dictate fixes | Passes principles, H1–H8 and L1–L10; one recommended route |
 | Animatic or keyframe test (GATE C) | Quick qual or vendor pre-test where budget allows: emotion and brand recall | Happiness peak identified; brand recognised early and credited correctly |
 | Craft QC (steps 18–21) | AI-tells pass (continuity drift, mixed realism, faces, hands, text) + native cultural reviewer for every non-home market; braintrust watches the director's cut on a phone, muted then sound on | Zero uncanny frames in the peak scene; cultural sign-off |
 | Compliance gate (step 22) | Labels, consent, superlatives, maps, endorsement rules per market | All flags cleared and logged |
@@ -95,7 +97,7 @@ Per project, write 3 **banned moves** (Dogme-style vows; no study links them to 
 
 ## Think in all directions: the 10-lens stress test
 
-Run every concept through all ten lenses at step 8 (score L1–L10 in `checklists.md`), and again on the director's cut. A lens that fails gets a fix or a named, accepted risk.
+Run the recommended idea through all ten lenses at step 8 (score L1–L10 in `checklists.md`), and again on the director's cut. A lens that fails gets a fix or a named, accepted risk.
 
 | # | Lens | Question | Fail signal |
 |---|---|---|---|

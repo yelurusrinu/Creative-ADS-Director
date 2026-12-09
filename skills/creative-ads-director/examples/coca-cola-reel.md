@@ -1,10 +1,38 @@
 # Worked example — Coca-Cola, 20 s continuous Reel
 
-A complete production pack produced by following `SKILL.md` step by step. **Spec work:** an original concept, not affiliated with or commissioned by The Coca-Cola Company. It avoids "Masterpiece", "Share a Coke", "Thanda Matlab" and every other existing Coca-Cola ad. Gates are shown as passed; in a live job, stop at each one.
+A complete production pack produced by following `SKILL.md` step by step, starting from the brand name alone. In the default output (`SKILL.md`, "Default output when given only a brand name") the user would see one GATE A+B package: the dossier (≤15 rows with source keys), a three-line position-and-place summary, the insight, the step 8 idea block with T1–T7, the score and an "Other gates" line, a 15 s AV script with its 6 s cutdown, the vision, a 12-column draft shot list, open questions and a ≤3-line compliance footer. This pack is 20 s because the user asked for a 20-second Reel and the reveal needs the held beat; the full pack below shows every step. **Spec work:** an original concept, not affiliated with or commissioned by The Coca-Cola Company. It avoids "Masterpiece", "Share a Coke", "Thanda Matlab" and every other existing Coca-Cola ad. Gates are shown as passed; in a live job, stop at each one.
 
 ---
 
-## 1. Brief
+## 1. Brand research
+
+Brand skill or book in session: none found. In a live job every row below is filled from the web by the source priority in `brand-research.md` and dated; here the rows are what this spec pack relies on, with tags where a source must still be checked.
+
+```
+BRAND DOSSIER — Coca-Cola (Original Taste) · India · spec
+★ What it is today     Carbonated cola; Original Taste and zero-sugar variants; glass, PET and can SKUs.
+                       300 ml returnable glass contour bottle used here (verify current Indian SKU)
+  Not for the ad       Any variant, flavour or pack not on sale in Rajasthan on the release date
+★ Category & role      Soft drinks, cola · category leader · competitors: Pepsi, Campa Cola (verify current
+                       range); Thums Up is the same company's challenger brand (owns toughness)
+★ Line & positioning   Global platform "Real Magic" (launched 2021; Coca-Cola Company press release);
+                       Indian line in use: verify (company claim until checked)
+★ Distinctive assets   Coke red, contour bottle, Spencerian wordmark, fizz and first-sip "aah" — all famous;
+                       client sonic logo (verify)
+★ Past ads             "Thanda Matlab Coca-Cola" (McCann India, Prasoon Joshi): borrowed an everyday word ·
+                       "Share a Coke": personalisation · "Masterpiece": relay through art · AI "Holidays Are
+                       Coming" (2024, 2025): called "soulless", backlash → keep AI invisible here
+★ Audience & markets   Buyer and user: urban and small-city households, 18–34 sharers; Hindi belt hero
+★ Voice                Warm, optimistic, togetherness; short spoken idiom, never claims
+★ Red flags            AI-ad backlash (above); HFSS: no child targeting; no health, energy or cooling claims
+★ Regulation           FSSAI and ASCI food & beverage rules; ASCI AI label; IT Rules 2026 synthetic label
+  Proof available      None needed: sensory moment only, no claims
+★ Gaps / asked user    Current Indian line and sonic logo; returnable-glass SKU status; real packshots
+```
+
+**Brand-research check:** B1 ✓ B2 ✓ (SKU to verify) B3 ✓ B4 ✓ B5 ✓ B6 ✓ B7 ✓ B8 ✓ = **8/8**.
+
+## 2. Brief
 
 | Field | Value (inferred defaults marked *) |
 |---|---|
@@ -12,7 +40,7 @@ A complete production pack produced by following `SKILL.md` step by step. **Spec
 | Market / languages | India, Hindi belt* / Hinglish dialogue, one Marwari (Rajasthani) line (native check), Roman-script captions + English-caption export* |
 | Objective | Brand-building* (no offer, no CTA button copy) |
 | Audience | Urban and small-city 18–34s who buy and share soft drinks at home*; buyer = the same household |
-| Insight | See step 6 |
+| Insight | See step 7 |
 | SMP | One cold Coca-Cola is worth fighting over, and the first sip ends the fight |
 | RTB | None — sensory moment only (no claims) |
 | Length / placement | 20 s, paid + organic Reels |
@@ -21,7 +49,7 @@ A complete production pack produced by following `SKILL.md` step by step. **Spec
 | AI mandatories | Real packshots (front, 3/4, label detail, in hand); all characters synthetic; no cloned voices; label wording "Video created using AI" |
 | Must avoid | Health, energy or cooling claims; children drinking; recreating any Coke ad; trending film songs |
 
-## 2. Sector diagnosis
+## 3. Sector diagnosis
 
 | Field | Record (`sector-playbooks.md` → Beverages) |
 |---|---|
@@ -35,7 +63,7 @@ A complete production pack produced by following `SKILL.md` step by step. **Spec
 | AI risk | Garbled wordmark, liquid physics, pour and sip contact, wrong SKU, Hindi lip sync |
 | **CEP** | A May afternoon power cut at home, cooler dead, family together, **one** cold bottle left |
 
-## 3. Positioning
+## 4. Positioning
 
 Checked against `references/positioning.md`. Coca-Cola is the category leader: own the big CEP, keep the enemy a problem, never a rival.
 
@@ -56,7 +84,7 @@ Checked against `references/positioning.md`. Coca-Cola is the category leader: o
 
 **Positioning check:** P1 ✓ P2 ✓ (client line to verify) P3 ✓ P4 ✓ P5 ✓ P6 ✓ P7 ✓ P8 ✓ = **8/8**.
 
-## 4. Geography lock
+## 5. Geography lock
 
 Checked against `references/geography.md` (North India). Cues marked [UNVERIFIED] are practitioner knowledge: the Jaipur reviewer confirms them before generation.
 
@@ -76,9 +104,9 @@ Checked against `references/geography.md` (North India). Cues marked [UNVERIFIED
 
 **Geography gate:** G1 ✓ G2 ✓ G3 ✓ G4 ✓ G5 ✓ G6 ✓ (election calendar pending) G7 ✓ (SKU pending) G8 ✓ G9 ✓ (no map) G10 ✓ = **10/10 — locked.**
 
-## 5. Pulse check
+## 6. Pulse check
 
-Checked against `references/pulse.md`. In a live job these rows come from the comment scan and five sends-test interviews; here they are the **plan and the hypotheses** to confirm, not findings.
+Checked against `references/pulse.md`. In a live job these rows come from the comment scan (or a labelled desk pulse from Reddit, YouTube, news comments and app-store reviews) and five sends-test interviews; here they are the **plan and the hypotheses** to confirm, not findings.
 
 | Field | Note |
 |---|---|
@@ -89,7 +117,7 @@ Checked against `references/pulse.md`. In a live job these rows come from the co
 | Client pressure | Brand-building piece; agree a proxy: sends per reach and 3 s hold vs the account median; what survives a cut: the :06 "spirit level" cutdown |
 | Moment check | Pre-monsoon, outside festive and IPL-final dates (verify the IPL calendar and state elections) |
 
-## 6. Insight
+## 7. Insight
 
 **Insight line (template B, Say/Do):** *Grown siblings swear they've outgrown fighting, but put one cold bottle between them and they're eight again — and the fight is the fun.* (25 words)
 
@@ -104,70 +132,72 @@ Checked against `references/pulse.md`. In a live job these rows come from the co
 **Observed truth:** siblings crouch to eye level to compare glasses. **Truth detail:** the plastic ruler from an old geometry box, leaning against the glass as "evidence".
 Both hold inside the geography lock: a Jaipur middle-class flat in a May power cut.
 
-## 7. Three concepts
+## 8. The idea (creative director)
 
-| | A — "Barabar" (Equal) | B — "Pssht" | C — "Cold Front" |
-|---|---|---|---|
-| Insight | Siblings are eight again over one cold bottle; the fight is the fun | In a hostel nothing stays private: one cold-drink sound and the corridor finds a reason to drop by | (weak) Heat makes strangers generous |
-| Idea | During a power cut, two grown siblings litigate one Coca-Cola with a ruler and a spirit level; Nani, with her own bottle, was never in the case | One bottle-opening "pssht" in a PG echoes door to door until the whole floor is at the opener's door | On a 45°C street a bubble rises from a bottle and the heat haze turns to drifting fizz over two strangers |
-| Pattern / mechanic | 5 escalation + 9 fluent device; final-beat reframe | 15 micro-behaviour hack | 14 impossible-but-plausible |
-| Retellable unit | A spirit level across two Coke glasses | "One pssht and the floor shows up" | Fizz falling like snow |
-| Hook | Magnified eye through a glass: "Iska zyada hai." | A door creaks open at a sound | Macro of a sweating bottle |
-| What AI does | Invisible craft: a set and cast with no shoot | Corridor and crowd (risky: background faces) | The impossible weather |
-| Stays human | Sibling comedy, Nani's deadpan | Hostel banter | A shared sip |
-
-## 8. Success gate (16 points)
-
-| Q | A | B | C |
-|---|---|---|---|
-| 1 Repeatable in a sentence | ✓ | ✓ | ✓ |
-| 2 Survives without video | ✓ | ✓ | ✓ |
-| 3 Product truth creates spectacle | ✗ (product is the prize, not the mechanism; the "aah" turn mitigates) | ✗ | ✓ |
-| 4 Insight passes the test | ✓ | ✓ | ✗ |
-| 5 Real buyer | ✓ | ✓ | ✓ |
-| 6 Credible on any cause | ✓ | ✓ | ✓ |
-| 7 Emotional | ✓ | ✓ | ✓ |
-| 8 Tension → branded release | ✓ | ✓ | ✓ |
-| 9 Motion + interrupt in 0–2 s | ✓ | ✗ | ✓ |
-| 10 Asset by 1.5–2 s, name ×2 | ✓ | ✗ ("pssht" is category, not Coke) | ✓ |
-| 11 Product causes peak | ✓ | ✓ | ✓ |
-| 12 Series potential | ✓ | ✓ | ✗ |
-| 13 Social currency | ✓ (tag your sibling) | ✓ | ✗ |
-| 14 Reason to send/comment | ✓ | ✓ | ✗ |
-| 15 Reels-native | ✓ (20 s justified by the reveal) | ✓ | ✓ |
-| 16 Compliance, AI-risk, cultural map | ✓ | ✗ (crowd faces, background drift) | ✓ |
-| **Score** | **15/16 green** | **11/16 revise** | **12/16 green** |
-
-**Recommendation: A "Barabar".** Strongest insight and send value; a fluent device (the sibling court; Nani always wins) for years; a final-beat reframe. Top 3 risks: (1) Hindi speech on AI faces → lines off-camera, behind objects or in medium-wide, recorded by voice actors; (2) wordmark warp → static bottle, label composited from the packshot; (3) sip and pour contact → hidden in seams, results only.
-
-**All-directions stress test (concept A):** L1 audience ✓ (send to a sibling) · L2 client ✓ (brand proxy agreed) · L3 brand ✓ (fixed assets early; extends a "sibling court" device) · L4 category ✓ (subverts the slow-mo splash) · L5 region ✓ (G-gate 10/10) · L6 moment ✓ (pre-monsoon; IPL dates to verify) · L7 platform ✓ · L8 regulation ✓ (no claims; ASCI and IT Rules labels) · L9 production/AI ✓ (contact hidden in seams; Hindi off-camera) · L10 competitor ✗ (a sibling-sharing joke is easy for any cola to copy; fix: the spirit level, red and "aah" must be in the joke, and Nani's own bottle is the Coke-only payoff) = **9/10, recommend; accepted risk L10.**
-
-GATE A passed: concept A.
-
-## 9. Beat sheet with audio column
+**Internal working (not shown in the default output).** Problem: Coke is the leader but summer sharing moments are generic and copyable · SMP: one cold Coca-Cola is worth fighting over, and the first sip ends the fight · buyer: the household. Banned obvious first: slow-mo splash, ice and condensation hero, "beat the heat", friends on a beach, festival family table, celebrity sip, anything from "Share a Coke", "Masterpiece" or "Thanda Matlab". Territories: (1) the sibling fight over who got more, (2) the sound of opening as a summons, (3) heat as the enemy, (4) the elder who quietly wins. About 40 raw thoughts, device families rotated (genre borrowing, exaggeration, twist, sound); three survived to the tests.
 
 ```
-TITLE: Barabar | BRAND: Coca-Cola (spec) | SECTOR: Beverages | LENGTH: 20 s | LANGUAGE: Hinglish + 1 Marwari line
-INSIGHT: Grown siblings swear they've outgrown fighting, but put one cold bottle between them and they're eight again.
-GEOGRAPHY: Mansarovar, Jaipur · middle class · Hindi/Hinglish + 1 Marwari line · mid-May, 3 pm, power cut · Rajasthan + Hindi belt
+THE PROBLEM      Summer sharing moments are generic; any cola could run them
+SMP              One cold Coca-Cola is worth fighting over, and the first sip ends the fight
+BUYER            The household
+INSIGHT          Grown siblings swear they've outgrown fighting, but put one cold bottle between them
+                 and they're eight again — and the fight is the fun.
+
+RECOMMENDED: "Barabar" (Equal) — 7/10
+Idea             In a power cut, two grown siblings litigate one Coca-Cola with a ruler and a spirit
+                 level; Nani, with her own bottle, was never in the case.
+Why only Coke    The contour bottle and red are the evidence on the table; the first-sip "aah" is the
+                 verdict; Nani's own bottle is the Coke-only payoff
+Device           E genre borrowing (mock courtroom) + C misdirection (final-beat reframe) · patterns 5 + 9
+                 · one-take pull-back → truck → reveal
+Retellable unit  A spirit level across two Coke glasses
+One-glance image Spirit-level bubble centred across two fizzing Coke glasses, bottle behind
+Tests            T1 5 · T2 4 · T3 3 · T4 5 · T5 3 · T6 4 · T7 4
+                 Retell: "They used a spirit level to split a Coke, and Nani had her own."
+                 Headline: "Siblings bring a spirit level to a Coke fight"
+Platform         Fixed: the sibling court, an absurd measuring instrument, the "aah" verdict, Nani wins ·
+                 Varies: the case and cast · next: cousins at a wedding lunch, hostel roommates, office
+                 chai break
+AI does / stays human   Invisible craft: set and cast with no shoot / sibling comedy, Nani's deadpan
+Risks            Hindi speech on AI faces → lines off-camera, real voices · wordmark warp → static
+                 bottle, label composited · sip and pour contact → hidden in seams, results only
+
+ALTERNATES       None at 7+. "Pssht" (6/10: the opening sound is category, not Coke; fails T3) and
+                 "Cold Front" (killed: T1 2, the insight fails the test) were dropped.
+```
+
+**16-point gate (recommended idea):** Q1 ✓ Q2 ✓ Q3 ✗ (product is the prize, not the mechanism; the "aah" turn mitigates) Q4 ✓ Q5 ✓ Q6 ✓ Q7 ✓ Q8 ✓ Q9 ✓ Q10 ✓ Q11 ✓ Q12 ✓ Q13 ✓ (tag your sibling) Q14 ✓ Q15 ✓ (20 s justified by the reveal) Q16 ✓ = **15/16 green.** Positioning re-check 8/8.
+
+**All-directions stress test:** L1 audience ✓ (send to a sibling) · L2 client ✓ (brand proxy agreed) · L3 brand ✓ (fixed assets early; extends a "sibling court" device) · L4 category ✓ (subverts the slow-mo splash) · L5 region ✓ (G-gate 10/10) · L6 moment ✓ (pre-monsoon; IPL dates to verify) · L7 platform ✓ · L8 regulation ✓ (no claims; ASCI and IT Rules labels) · L9 production/AI ✓ (contact hidden in seams; Hindi off-camera) · L10 competitor ✗ (a sibling-sharing joke is easy for any cola to copy; fix: the spirit level, red and "aah" must be in the joke, and Nani's own bottle is the Coke-only payoff) = **9/10, recommend; accepted risk L10.**
+
+GATE A passed: "Barabar".
+
+## 9. AV script
+
+```
+CLIENT: Spec   BRAND: Coca-Cola   PRODUCT: Original Taste, 300 ml returnable glass (verify SKU)
+TITLE: "Barabar"   DURATION: 20s   FORMAT: 9:16 Reel   LANGUAGE: Hinglish + 1 Marwari line; captions Roman
+VERSION: v3 (after realism and dialogue passes)
 IDEA: In a power cut, siblings litigate one Coca-Cola with a ruler and a spirit level; Nani has her own.
-RETELLABLE UNIT: spirit level across two Coke glasses | PATTERN: 5 + 9, final-beat reframe | ONE-TAKE: pull-back → truck → reveal
-CEP: May power cut, one cold bottle | EMOTION: togetherness through comedy | PROOF: none (sensory)
-WORD BUDGET: dialogue 23 / 25 (AI on-camera, 20 s) · total incl. VO 28 / 40
-MUSIC SOURCE: commissioned original (brand owns composition + master) | OWNED SOUND: fizz + first-sip "aah"; client sonic logo if commissioned
-BRAND TOUCHES: 0.0 s bottle + red (visual) · 3.3 s "Coke" spoken · 13.3 s sip "aah" causes the peace · 18.0 s VO name · 19.2 s owned sound button
+INSIGHT: Grown siblings swear they've outgrown fighting, but put one cold bottle between them and they're eight again.
+GEOGRAPHY: Mansarovar, Jaipur · middle class · Hindi/Hinglish + 1 Marwari line · mid-May, 3 pm, power cut
+WORD BUDGET: on-camera 23 / 25 (AI, 20 s) · all-in incl. VO 28 / 40
+MUSIC: commissioned original (brand owns composition + master)   OWNED SOUND: fizz + first-sip "aah"
+BRAND TOUCHES: 0.0 bottle + red · 3.3 "Coke" spoken · 13.3 sip "aah" causes the peace · 18.0 MVO name · 19.2 owned sound
 ```
 
-| Time | Beat | Picture / camera path | Seam | Dialogue / VO (words) | SFX | Music | On-screen text |
-|---|---|---|---|---|---|---|---|
-| 0.0–3.0 | Hook | ECU at table height: two ribbed glasses already ¾ full, fizz settling; Kabir's magnified eye through the empty top band of the left glass; a clear ruler leans on it; the open bottle stands behind. Slow dolly back | S1 3.0: Meera's forearm crosses foreground as she pulls a chair (#2) | KABIR (mouth behind glass): "Iska zyada hai." (3) | 0.0 FIZZ HISS (close-mic, dry); INVERTER BEEP every 4 s (room) | — | "Iska zyada hai." |
-| 3.0–7.0 | Setup | Medium-wide two-shot: Meera sits in a plastic chair, arms folded; Kabir crouched, chin on the table edge; bottle centre; Nani soft behind a newspaper by the silent cooler | S2 7.0: camera settles on the glasses, centred (#3 match frame) | MEERA (¾ back): "Coke maine kholi thi." (4) · KABIR: "Toh?" (1) · MEERA: "Toh—" (1) · KABIR (over her): "Ruler jhooth nahi bolta." (4) | Plastic chair scrape on terrazzo; distant pressure-cooker whistle | — | Captions per line |
-| 7.0–11.0 | Escalation | Opens on a yellow spirit level already resting across both rims, bubble drifting to centre; slow pull-back and rise to the two-shot | S3 11.0: two-shot, near-still (#14 twin frame) | MEERA (O.S.): "Barabar." (1) · KABIR (O.S.): "Level galat hai." (3) | LEVEL BUBBLE TICK (close); beep | 7.0 commissioned motif in: plucked dotara + finger snaps, ~96 BPM, dry | "Barabar." / "Level galat hai." |
-| 11.0–13.0 | Turn | They look at each other; silence; Kabir rises and leans in, shoulder crossing the lens | S4 13.0: shoulder fills frame (#2 body wipe); the sip happens behind it | — | 11.0–11.5 SILENCE (one inverter beep only) | Music out at 11.0 | — |
-| 13.0–16.5 | Peak | Wipe clears: both seated back, eyes closed, glass levels a third lower; at 13.6 the power returns — ceiling fan starts, curtain lifts; camera trucks right on the breeze | S5 16.5: curtain sweeps the lens (#2 object wipe) | NEIGHBOUR (O.S., distant): "Light aa gayi!" (3) | 13.0 DOUBLE SIP + FIZZ (close, behind wipe) → 13.3 "AAH" ×2 → 13.6 COOLER THUNK + FAN WHIR (room, rising) | 13.3 motif resolves on the "aah" | — |
-| 16.5–20.0 | Button + end card | Curtain clears on Nani in a cane chair by the now-running cooler, her own 300 ml bottle with a paper straw on the cooler top, two-thirds empty; she raises the newspaper over her mouth as she speaks; eyes over her glasses | Loops to K0 (an eye peering over an object) | NANI (behind newspaper): "Mhaaro alag hai." (3) · VO 18.0: "Coca-Cola." + client line (~5) | Siblings' laugh L-cut 16.5–17.3; newspaper rustle; 19.2 BOTTLE FIZZ + "AAH" REPRISE, hard button | Motif tag, hard stop at 20.0 | 17.0: "Mhaaro alag hai. (Mine's separate.)" · 17.8–20.0 wordmark + line (upper-middle) · "Video created using AI" · "Spec ad — not affiliated with The Coca-Cola Company" |
+| # | TIME | VIDEO | AUDIO |
+|---|---|---|---|
+| 1 | 00:00–00:03 | ECU, table height: two ribbed glasses already ¾ full, fizz settling. Kabir's magnified eye through the empty top band of the left glass. A clear ruler leans on it; the open bottle stands behind. SUPER: "Iska zyada hai." SEAM → #2: Meera's forearm crosses foreground | SFX: fizz hiss, close, dry; inverter beep every 4 s. KABIR (sync, mouth behind glass): "Iska zyada hai." (3w) |
+| 2 | 00:03–00:07 | MW two-shot: Meera sits in a plastic chair, arms fold. Kabir crouches, chin on the table edge. Bottle centre; Nani soft behind a newspaper by the silent cooler. SUPER: caption per line. SEAM → #3 match frame on the glasses | MEERA (sync, ¾ back): "Coke maine kholi thi." (4w) KABIR: "Toh?" (1w) MEERA: "Toh—" (1w) KABIR (over her): "Ruler jhooth nahi bolta." (4w). SFX: chair scrape on terrazzo; distant pressure-cooker whistle |
+| 3 | 00:07–00:11 | CU: a yellow spirit level already rests across both rims; the bubble drifts to centre. Widen to the two-shot. SUPER: "Barabar." / "Level galat hai." SEAM → #14 twin frame | MUSIC: commissioned motif in, plucked dotara + finger snaps, ~96 BPM, dry. MEERA (O.S.): "Barabar." (1w) KABIR (O.S.): "Level galat hai." (3w). SFX: level bubble tick, close; beep |
+| 4 | 00:11–00:13 | MW: they look at each other. Kabir rises; his shoulder crosses the lens. SEAM → #2 body wipe (the sip happens behind it) | MUSIC: out at 11.0. SFX: 0.5 s silence, one inverter beep |
+| 5 | 00:13–00:16.5 | MW: the wipe clears on both seated back, eyes closed, glass levels a third lower. The power returns: ceiling fan starts, curtain lifts. SEAM → #2 curtain wipe | SFX: double sip + fizz behind the wipe → "AAH" ×2 → cooler thunk, fan whir rising. MUSIC: motif resolves on the "aah". NEIGHBOUR (O.S., distant): "Light aa gayi!" (3w) |
+| 6 | 00:16.5–00:20 | MW: Nani in a cane chair by the running cooler; her own 300 ml bottle with a paper straw on the cooler top, two-thirds empty. She raises the newspaper over her mouth; eyes over her glasses. SUPER: "Mhaaro alag hai. (Mine's separate.)" PACKSHOT: real bottle composited on the cooler. END FRAME 17.8–20.0: wordmark + line, upper-middle. LEGAL SUPER: "Video created using AI" · "Spec ad — not affiliated with The Coca-Cola Company". Loops to row 1 | SFX: siblings' laugh L-cut 16.5–17.3; newspaper rustle. NANI (sync, behind newspaper): "Mhaaro alag hai." (3w). MVO (18.0): "Coca-Cola." + client line (~5w). SONIC LOGO 19.2: bottle fizz + "aah" reprise, hard button. MUSIC: tag, hard stop 20.0 |
 
-Turn at 11.0–13.6 s = 55–68% of runtime; final-beat reframe (Nani) at 17 s. Product, name and conflict all land by 10 s.
+Turn at 11.0–13.6 s = 55–68% of runtime; final-beat reframe (Nani) at 17 s. Product, name and conflict all land by 10 s. No CTA: brand-building piece.
+
+**Script-doctor check:** S1 ✓ S2 ✓ (bottle at 0.0 s) S3 ✓ S4 ✓ S5 ✓ S6 ✓ S7 ✓ S8 ✓ S9 ✓ S10 ✓ (:06 written separately, step 20) S11 ✓ S12 ✓ (Marwari native check pending) = **12/12**.
 
 **Hook variants (same body):**
 
@@ -265,7 +295,7 @@ HOUSE STYLE  Lived-in Impossible, with one declared exception: no impossible bea
 | 9 | Look & camera | Oner: dolly back → locked → pull-back/rise → locked → truck right → settle. 100mm macro feel for the hook, 35mm two-shots, 85mm from a distance for faces. One key: hard afternoon daylight through ochre cotton curtains from camera-left (~4500K feel), terrazzo floor bounce; no artificial light (power cut). Kodak Vision3 250D feel, fine grain; warm-neutral grade, shadow detail kept on Nani's face, no orange cast |
 | 10 | Edit rhythm | Continuous; five hidden joins; slowest at the turn; L-cut laugh into the reveal |
 | 11 | Sound | Power-cut room tone (inverter beep, distant cooker whistle); commissioned dotara motif in the escalation; 0.5 s silence; sip + "aah" as hero sound; cooler thunk and fan whir as the release; VO + owned-sound button |
-| 12 | On-screen text | Works muted; Roman Hinglish captions; translation only for the Marwari line; English-caption export for portfolio and diaspora use only (other Indian markets get native scripts, step 4) |
+| 12 | On-screen text | Works muted; Roman Hinglish captions; translation only for the Marwari line; English-caption export for portfolio and diaspora use only (other Indian markets get native scripts, step 5) |
 | 13 | Improvement to the brief | Make "Barabar" a fluent device: the sibling court in new cases (cousins at a wedding lunch, hostel roommates, office chai break), Nani always wins. Hero the returnable glass bottle: the most distinctive asset |
 | 14 | Risks & fixes | Hindi lip sync → off-camera lines; wordmark warp → composite; face drift → continuity bible, re-anchor at K3 and K5; Marwari line → native check; power-return gag read as a claim → no temperature or body-effect language anywhere |
 
@@ -275,14 +305,14 @@ GATE B passed.
 
 **Continuity anchor:** the Coca-Cola bottle, static, centre frame in C01–C05. **Journey:** "We travel from one jealous eye to Nani's satisfied ones, and one Coca-Cola is why." **Screen direction:** camera pulls back (C01, C03), trucks right (C05); bottle centre until C05.
 
-| # | Time | Beat | Director's note (feeling + one performance direction) | Size | Angle | Lens/DOF | Move + speed | Light | Action (one) | Contact handled | Audio | Product | Text | Seam out | Model |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| C01 | 0–3 | Hook | Jealous scrutiny. Kabir *inspects*: one eye shut, still as a jeweller; no frown | ECU → MCU | Table height | 100mm macro feel, shallow | Slow dolly back | Window key camera-left | Kabir squints | Glasses pre-poured | Fizz, beep, line | Static, composite label | Caption | S1 #2 arm | Kling 3.0 I2V-FL (verify) |
-| C02 | 3–7 | Setup | Mock-legal. Meera *states her claim*: sits, folds arms, a tenth of a smirk | MW two-shot | Eye level (seated) | 35mm | Locked, slight drift | Same | Meera sits, arms fold | None | Lines, chair scrape | Static centre | Captions | S2 #3 match | Kling 3.0 I2V-FL |
-| C03 | 7–11 | Escalation | Absurd precision. Both *wait out* the bubble; faces off-frame, the level is the actor | MCU glasses → two-shot | Table height → eye level | 50mm → 35mm | Slow pull-back and rise | Same | Level bubble settles | Level already resting | O.S. lines, tick, motif | Static centre | Captions | S3 #14 twin | Kling 3.0 I2V-FL |
-| C04 | 11–13 | Turn | Truce (the held breath). They *look*, 1.5 s, half a beat from a smile; Kabir rises without hurry | MW two-shot | Eye level | 85mm from distance | Locked | Same | Kabir rises, shoulder crosses lens | Sip happens behind the wipe | Silence, beep | Static | — | S4 #2 body wipe | Kling 3.0 I2V-FL |
-| C05 | 13–16.5 | Peak | Relief. Eyes closed, one small exhale each; nobody smiles at camera | MW two-shot | Eye level | 85mm | Slow truck right after 13.6 | Same; curtain lifts | Fan starts, curtain lifts | Glasses already on table, levels lower | Sip, aah, cooler, neighbour | Static, then exits left | — | S5 #2 curtain | Kling 3.0 I2V-FL |
-| C06 | 16.5–20 | Button | Deadpan reveal, the punctuating moment. Nani *hides* behind the newspaper; only her eyes move, toward frame-left | MW single | Eye level | 85mm from distance | Truck settles to stop | Same; bottle backlit | Nani raises newspaper | Her bottle untouched | Laugh L-cut, rustle, VO, button | Real packshot composited on cooler | End card | Loop → K0 | Kling 3.0 I2V-FL |
+| # | Time | Beat | Director's note (feeling + one performance direction) | Size/angle | Lens/DOF | Move + speed | Light/grade | Action (one) | Contact + product | Audio | Text | Seam # (step 15) | Model/mode (step 15) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| C01 | 0–3 | Hook | Jealous scrutiny. Kabir *inspects*: one eye shut, still as a jeweller; no frown | ECU → MCU · Table height | 100mm macro feel, shallow | Slow dolly back | Window key camera-left | Kabir squints | Glasses pre-poured; static, composite label | Fizz, beep, line | Caption | S1 #2 arm | Kling 3.0 I2V-FL (verify) |
+| C02 | 3–7 | Setup | Mock-legal. Meera *states her claim*: sits, folds arms, a tenth of a smirk | MW two-shot · Eye level (seated) | 35mm | Locked, slight drift | Same | Meera sits, arms fold | None; static centre | Lines, chair scrape | Captions | S2 #3 match | Kling 3.0 I2V-FL |
+| C03 | 7–11 | Escalation | Absurd precision. Both *wait out* the bubble; faces off-frame, the level is the actor | MCU glasses → two-shot · Table height → eye level | 50mm → 35mm | Slow pull-back and rise | Same | Level bubble settles | Level already resting; static centre | O.S. lines, tick, motif | Captions | S3 #14 twin | Kling 3.0 I2V-FL |
+| C04 | 11–13 | Turn | Truce (the held breath). They *look*, 1.5 s, half a beat from a smile; Kabir rises without hurry | MW two-shot · Eye level | 85mm from distance | Locked | Same | Kabir rises, shoulder crosses lens | Sip happens behind the wipe; static | Silence, beep | — | S4 #2 body wipe | Kling 3.0 I2V-FL |
+| C05 | 13–16.5 | Peak | Relief. Eyes closed, one small exhale each; nobody smiles at camera | MW two-shot · Eye level | 85mm | Slow truck right after 13.6 | Same; curtain lifts | Fan starts, curtain lifts | Glasses already on table, levels lower; static, then exits left | Sip, aah, cooler, neighbour | — | S5 #2 curtain | Kling 3.0 I2V-FL |
+| C06 | 16.5–20 | Button | Deadpan reveal, the punctuating moment. Nani *hides* behind the newspaper; only her eyes move, toward frame-left | MW single · Eye level | 85mm from distance | Truck settles to stop | Same; bottle backlit | Nani raises newspaper | Her bottle untouched; real packshot composited on cooler | Laugh L-cut, rustle, VO, button | End card | Loop → K0 | Kling 3.0 I2V-FL |
 
 | Seam | Out of | Into | Device | Camera across | Sound on seam |
 |---|---|---|---|---|---|

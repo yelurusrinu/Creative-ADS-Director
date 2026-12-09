@@ -83,7 +83,7 @@ Rules: prefer licensed-training tools on paid commercial tiers; keep generation 
 | Personality rights protect voice | Arijit Singh v. Codible Ventures (Bombay HC, Jul 2024, interim): voice, vocal style and manner protected against AI cloning; offering voice-conversion tools without permission may itself infringe. Asha Bhosle v. Mayk Inc (Bombay HC, 2025, interim) |
 | Never script "sounds like [celebrity]" | No imitation, cloning or sound-alike of a known voice without written consent |
 | TTS / cloned VO | Licensed stock voices or a consented, contracted actor clone only; written consent and usage scope on file |
-| IT Rules 2026 | IT (Intermediary Guidelines) Amendment Rules 2026, G.S.R. 120(E), notified 10 Feb, in force 20 Feb 2026: synthetic audio, visual and audio-visual content must be labelled — visual with a prominent label; audio reportedly with a prefixed disclosure (exact wording unverified against the Gazette) |
+| IT Rules 2026 | Synthetic audio needs a disclosure: label rules in `checklists.md` (AI labels) |
 | Default | Human voice actors for dialogue; it avoids lip-sync drift and the audio-label question |
 
 ## Captions
@@ -95,7 +95,7 @@ Rules: prefer licensed-training tools on paid commercial tiers; keep generation 
 | Mark meaningful SFX or the sonic logo on screen ("*pssht*") | Synthesis |
 | When audio is the payoff, give a reason to turn sound on in the caption ("sound on for this one") | Synthesis, from the 37% finding |
 
-## Audio column (step 9 beat sheet)
+## Audio column (step 9 AV script)
 
 ```
 | Time | Dialogue / VO (speaker: line, words) | SFX (caps, texture, perspective) | Music (source + licence, cue) | Room tone |

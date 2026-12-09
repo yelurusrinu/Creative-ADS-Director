@@ -1,6 +1,6 @@
 # Case library
 
-Load at: step 6 (insight), step 7 (concepts) and teardown mode. Borrow mechanisms, never the ad. Market-by-market grammar and rules: `markets.md`; positioning cases (Thums Up, Tropicana, Cadbury): `positioning.md`.
+Load at: step 7 (insight), step 8 (the idea) and teardown mode. Borrow mechanisms, never the ad. Market-by-market grammar and rules: `markets.md`; positioning cases (Thums Up, Tropicana, Cadbury): `positioning.md`.
 
 Production facts are sourced. Beat structures are reconstructed from the films; timings approximate (±1–2 s) — no source gives a frame-accurate shot list, so verify against the film before quoting a timecode.
 

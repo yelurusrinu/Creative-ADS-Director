@@ -1,6 +1,6 @@
 # Script frameworks and beat timings
 
-Load at: step 9 (beat sheet). Timings are **(synthesis)**: Reels attention evidence combined with standard ad structure (And–But–Therefore; problem–tension–resolution). Not a published standard.
+Load at: step 9 (AV script timings), step 20 (cutdown rhythm). Format, labels and writing rules: `script-craft.md`. Timings are **(synthesis)**: Reels attention evidence combined with standard ad structure (And–But–Therefore; problem–tension–resolution). Not a published standard.
 
 ## Beat map (directors' skeleton)
 
@@ -14,7 +14,7 @@ Load at: step 9 (beat sheet). Timings are **(synthesis)**: Reels attention evide
 
 Swap test: if the product can be removed and the story still works, the situation is wrong.
 
-## 15-second one-take (default)
+## 15-second one-take (default master; plus a native 6 s cutdown)
 
 | Time | Picture (camera path) | Sound | On screen |
 |---|---|---|---|
@@ -25,7 +25,7 @@ Swap test: if the product can be removed and the story still works, the situatio
 | 10.0–13.0 | Land on the real human moment at the CEP; product causes the emotional peak | Peak music beat; human reaction | — |
 | 13.0–15.0 | Product hero and logo; final frame echoes frame 1 for the loop | Sonic logo with the brand name | Line + CTA + AI label + sector supers |
 
-## 20-second one-take (story with a held human beat)
+## 20-second one-take (only when the idea needs a held human beat; state why)
 
 | Time | Beat | Notes |
 |---|---|---|
@@ -35,7 +35,7 @@ Swap test: if the product can be removed and the story still works, the situatio
 | 10–15 | Turn: product causes the peak | Silence beat 0.5 s before; one held reaction 1–2 s |
 | 15–20 | Button + end card | End frame held 1.5–3 s; loops to frame 1 |
 
-## 30-second one-take (story or regulated sector)
+## 30-second one-take (only for a story that needs it or a regulated sector; state why)
 
 | Time | Beat |
 |---|---|
@@ -79,22 +79,11 @@ Minimum: 3 touches across sight and sound; name spoken ≥2×.
 |---|---|
 | One short line per character, in a medium shot | AI lip-sync in close-up is a common uncanny failure |
 | Brand name carried by VO and sonic logo | Reliable; doesn't depend on lip-sync |
-| Word budget by length and format (e.g. 15 s: 25–35 VO words; 12–20 for on-camera AI speech) | `dialogue-copy.md`; room for reactions, sound and silence |
+| Word budget by length and format | `dialogue-copy.md` (canonical); room for reactions, sound and silence |
 | Every spoken line captioned | Sound-off viewing |
 | Local language where the market lives (Hindi, Hinglish, regional) | Cultural texture; captions in the viewer's reading language; Hinglish/regional rules in `dialogue-copy.md` |
 | Indian-language speech recorded as real VO; speakers' mouths hidden, small or off-camera | No cited native lip-sync model covers Hindi/Tamil/Telugu (`ai-realism.md`) |
 
-## Audio-visual script format (step 9 output)
+## Audio-visual script format
 
-```
-TITLE | BRAND | SECTOR | LENGTH | LANGUAGE | OBJECTIVE
-IDEA (one sentence) | RETELLABLE UNIT | PATTERN # | ONE-TAKE STRUCTURE
-CEP | EMOTION | CODE USED / CLICHÉ SUBVERTED | PROOF POINT (+ substantiation)
-BRAND TOUCHES: [time, channel, asset]
-
-| Time | Beat | Keyframe / camera path | Seam into next | Dialogue / VO (words) | SFX | Music (source + licence) | On-screen text (safe zone) |
-
-INSIGHT (one line) | WORD BUDGET: used / allowed | MUSIC SOURCE | OWNED SOUND ASSET
-
-HOOK VARIANTS (3–5)
-```
+The step 9 output is the professional two-column AV script in `script-craft.md` (header block, VIDEO | AUDIO, labels, hook variants). Use the timings above to fill its TIME column.

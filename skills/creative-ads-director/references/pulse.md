@@ -1,6 +1,6 @@
 # Pulse: reading audiences and clients
 
-Load at: step 1 (client pulse: brief interrogation), step 5 (pulse check), step 6 (insight: pulse evidence feeds the tension), step 8 (L1 and L2 lenses), step 22 (testing and 24-hour readout), and when presenting work for approval. Tags: **(vendor)**, **(verify)**, **(synthesis)**. Most figures come from press releases or trade write-ups, not the full reports.
+Load at: step 2 (client pulse: brief interrogation), step 6 (pulse check), step 7 (insight: pulse evidence feeds the tension), step 8 (L1 and L2 lenses; presenting the idea, with `creative-director.md` §6), step 22 (testing and 24-hour readout), and when presenting work for approval. Tags: **(vendor)**, **(verify)**, **(synthesis)**. Most figures come from press releases or trade write-ups, not the full reports.
 
 ## Part 1: Audience pulse
 
@@ -19,11 +19,13 @@ Instagram head Adam Mosseri (early 2025): the top ranking signals are watch time
 | X | Real-time cricket and news spikes | Around moments |
 | Meta India Year-in-Review (Dec 2025); YouTube India culture-and-trends post; Edelman; Webby/Meltwater trend report **(vendor)** | Yearly backdrop | Yearly |
 
+**Desk pulse (fallback).** When there is no Instagram access or no time for interviews, read public Reddit threads, YouTube comments, news-article comments and app-store reviews (the brand's and competitors', newest first) for the same codes as comment mining below. Label the result "desk pulse" in the pulse note and the default output. Run the Instagram comment scan whenever access exists.
+
 Not verified this session: Pinterest Predicts, WGSN, TikTok "What's Next" (TikTok is banned in India).
 
 ### Comment mining (proposed framework, synthesis)
 
-1. Collect 200–500 comments from 5–10 category Reels.
+1. Collect 200–500 comments from 5–10 category Reels (desk pulse: the same from Reddit, YouTube, news comments and app-store reviews).
 2. Code each: (a) tags a friend → send; (b) quotes a line → hook; (c) "this is so me" → relatability; (d) critique or "AI slop" callout; (e) product question (price, where to buy); (f) regional or language pride.
 3. **(a)+(b)+(c) ÷ (d)** is a quick spreadability-vs-backlash index.
 4. In the first 24 h of your own post: friend-tags and quotes predict spread; product questions predict conversion; "is this AI?" predicts backlash.
@@ -69,7 +71,7 @@ No India-specific data on AI-ad attitudes was found; US figures may not transfer
 
 ### From finding to insight
 
-Observation → tension → brand role. Example: "people tag friends on lo-fi wedding-chaos Reels" → "people want polish-free proof of real life" → "the brand shows up unpolished". The tension goes into the insight line at step 6.
+Observation → tension → brand role. Example: "people tag friends on lo-fi wedding-chaos Reels" → "people want polish-free proof of real life" → "the brand shows up unpolished". The tension goes into the insight line at step 7.
 
 ## Part 2: Client pulse
 
@@ -90,7 +92,7 @@ Observation → tension → brand role. Example: "people tag friends on lo-fi we
 
 Dissatisfaction with value is the #1 reason clients end relationships; agencies wrongly think it's leadership change or budget (Setup survey, ~400 respondents) **(vendor)**. Delivery dissatisfaction reported as #1 at 48% vs 7th in agencies' ranking; average tenure ~7 years vs 3.2 in 2016 **(verify)**. So: report results after every campaign (sends, completion, brand lift where available), because proving value is the CMO's own top problem.
 
-### Brief interrogation (step 1)
+### Brief interrogation (step 2)
 
 1. What business number moves if this works, and how will we measure it? (Only 7% of Indian CMOs have full measurement: agree a proxy such as sends per reach, completion or search lift.)
 2. Who approves, what was rejected before, and why?
@@ -117,10 +119,11 @@ Blair Enns: offer options on **price and scope**, and always recommend one; clie
 
 Pre-empt "will people hate that it's AI?" with the IAB disclosure finding (73% raise or unchanged) and Kantar's finding that seamless GenAI ads can be top-tier; then show why your AI beat is motivated (`house-style.md`, H3).
 
-## Pulse note (step 5 output)
+## Pulse note (step 6 output)
 
 | Field | Content |
 |---|---|
+| Source | Instagram comment scan · or "desk pulse" (Reddit, YouTube, news comments, app-store reviews) · sends test done / pending |
 | Audience mood | 2–3 current signals for this segment and region, with source |
 | Send behaviour | What this audience sends in the category, to whom; 3 real comment quotes (paraphrase handles away) |
 | Tension | The audience tension the insight will resolve |

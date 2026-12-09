@@ -13,7 +13,7 @@ Source: `research_notes/How ad film directors work/ad_director_role_process.md`.
 | DOP | Turns the director's look into light, lens and exposure | Proposes how; the director decides what it must feel like (standard split, partly sourced) |
 | Editor | Proposes structure from the footage; may attend the shoot to learn how it should cut (Frame.io) | First assembly; the director's cut follows |
 
-In this skill one agent plays all four. Keep the hats separate: the creative director's work ends at GATE A; from step 12 on you are the director.
+In this skill one agent plays all four. Keep the hats separate: the creative director's work (`creative-director.md`) runs from brand research to the AV script and GATE A; from step 12 on you are the director.
 
 ### "Bring a point of view, don't hand back the board"
 
@@ -102,7 +102,7 @@ AI faces stay medium-wide and brief; no peak-emotion close-ups (`ai-realism.md`)
 | Dailies | What's true, what's usable | Step 18: keep/reject with reasons, re-prompt |
 | Offline edit → client rounds → picture lock | Structure | Step 20: assembly → director's cut → client cut → lock |
 | Online, grade, mix | Finish | Steps 19 and 21 |
-| Versions | Lengths and placements | Step 20 cutdowns (:30/:15/:06) |
+| Versions | Lengths and placements | Step 20 cutdowns (native :06 from the 15 s master) |
 
 Gap: no authoritative source defines director's cut and agency cut as distinct rounds. Common practice (UNVERIFIED): the director presents a first cut, the agency cuts its version, both go to the client.
 
@@ -184,4 +184,4 @@ Log format: `C03 · T4 · REJECT · bubble jumps, level warps · re-prompt: "bub
 | Director's cut | Protect the one feeling; check rhythm against the vision; cut anything that explains; hold the punctuating moment |
 | Client/agency cut | A separate version for notes; compare against the director's cut, don't overwrite it (UNVERIFIED as a formal round) |
 | Picture lock | Structure settled before sound, compositing and colour (offline approval settles structure: Storyflow; Pixflow) |
-| Cutdowns | :30 / :15 / :06 from the hero (or :15 / :10 / :06 for a 20 s hero). Rebuild each around hook + peak + brand button; never just trim the end. Each keeps a brand asset by 1.5–2 s and the end frame |
+| Cutdowns | The native :06 from the 15 s master; :15 and :06 from a 20–30 s hero. Rebuild each around hook + peak + brand button; never just trim the end. Each keeps a brand asset by 1.5–2 s and the end frame |

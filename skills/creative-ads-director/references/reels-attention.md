@@ -1,6 +1,6 @@
 # Reels attention rules and safe zones
 
-Load at: step 9 (beat sheet), step 20 (cutdowns), step 21 (finish), step 22 (posting kit).
+Load at: step 9 (AV script), step 20 (cutdowns), step 21 (finish), step 22 (posting kit).
 
 ## The time budget
 
@@ -30,13 +30,13 @@ Load at: step 9 (beat sheet), step 20 (cutdowns), step 21 (finish), step 22 (pos
 | R5 | Sound-on with captions | Burned-in captions for every spoken line; a sound hit in the first second; custom audio only for paid |
 | R6 | Native 9:16 at 1080×1920 | Never letterboxed 16:9 |
 | R7 | Safe zones | See below |
-| R8 | Default 6–15 s | Trim 15 s to 8–10 s on fast feeds (Amplified); 20–30 s only when a story or mandated warning needs it; everything essential lands by 10 s |
+| R8 | Default: 15 s master + native 6 s cutdown | Trim 15 s to 8–10 s on fast feeds (Amplified); 20–30 s only when the idea needs it (a held human beat, a mandated warning), with the reason stated; everything essential lands by 10 s |
 | R9 | One idea, one CTA | CTA in VO + on-screen text in the last 2–3 s; Meta's button does the click |
 | R10 | Design for a send | "That's so you", a surprising reveal, or something useful; final frame loops into frame 1 |
 
 ## Safe zones (1080×1920)
 
-No official Meta spec was retrieved; these are third-party consensus (AdNabu; Socialync).
+Canonical home for safe zones; other files point here. No official Meta spec was retrieved; these are third-party consensus (AdNabu; Socialync). Meta reportedly unified the Stories/Reels safe zone from Mar 2026 (top 14%, bottom 20–35%, sides 6%; Billo, (vendor, verify)); the stricter numbers below cover both.
 
 | Zone | Keep clear of text, logo, product |
 |---|---|
@@ -68,8 +68,8 @@ No official Meta spec was retrieved; these are third-party consensus (AdNabu; So
 
 | Length | Use when |
 |---|---|
-| 6 s | Bumper, single idea, brand throughout |
+| 6 s | Native cutdown of every 15 s master; bumper, single idea, brand throughout |
 | 8–10 s | Fast-feed cut of a 15 |
-| 15 s | Default one-take |
-| 20 s | A story with a held human beat (one more segment) |
-| 30 s | Regulated sector (e.g. mutual-fund 5 s warning) or story; must still work cut to 15 |
+| 15 s | Default master (one-take, locked frame or cuts, whichever the idea needs) |
+| 20 s | Only when the idea needs a held human beat (one more segment); state why |
+| 30 s | Only for a regulated sector (e.g. mutual-fund 5 s warning) or a story that needs it; state why; must still work cut to 15 |

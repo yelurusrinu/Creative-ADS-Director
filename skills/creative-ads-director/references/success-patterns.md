@@ -1,6 +1,6 @@
 # Success pattern library
 
-Load at: step 7 (three concepts). Recent award mechanics (final-beat reframe, product as hinge, foil, series): `case-library.md`.
+Load at: step 8 (the idea: one pattern per route; devices in `creative-devices.md`). Recent award mechanics (final-beat reframe, product as hinge, foil, series): `case-library.md`.
 
 The pattern-to-sector mapping and one-take fit are **(synthesis)** from cases, not a head-to-head study. Patterns 1, 2, 9 and 11 have the strongest long-term evidence. Patterns 4, 6 and 14 buy attention fast but need the product built into the payoff, or you get "great ad, forgot the brand".
 
@@ -32,7 +32,7 @@ The pattern-to-sector mapping and one-take fit are **(synthesis)** from cases, n
 | Step | Action |
 |---|---|
 | 1 | Shortlist 3 patterns whose "best sectors" include the brand's sector |
-| 2 | Build each concept on a different pattern (e.g. one human comedy, one impossible visual, one sensory) |
+| 2 | Build the recommended idea and any alternate on different patterns (e.g. one human comedy, one impossible visual, one sensory) |
 | 3 | Check the product truth creates the spectacle; if the product is decoration, change pattern |
 | 4 | Name the retellable unit (one image or line) |
 | 5 | Never reuse the example ad's characters, worlds, lines or sequence — borrow the mechanism only |

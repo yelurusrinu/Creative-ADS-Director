@@ -1,6 +1,6 @@
 # Briefing, testing, business and disclosure
 
-Load at: step 1 (brief), step 22 (testing pack, ASCI and platform labels), and whenever quoting, contracting, delivering or building a portfolio. **(vendor)** = figure from a company selling the tool or service; **(verify)** = secondary or single-source.
+Load at: step 2 (brief; prefilled from the brand dossier, `brand-research.md`), step 22 (testing pack; AI labels live in `checklists.md`), and whenever quoting, contracting, delivering or building a portfolio. **(vendor)** = figure from a company selling the tool or service; **(verify)** = secondary or single-source.
 
 ## Brief template
 
@@ -14,7 +14,7 @@ Insight: a tension, not a demographic (one line; must pass the test in india-ins
 SMP: one sentence the audience should believe, find relevant, act on
 RTB: concrete proof, not adjectives (+ substantiation document)
 Angles (performance work): 3–5 distinct persona × pain point × format combinations
-Tone:                                  Length (default 15–20 s):     Paid or organic:
+Tone:                                  Length (default 15 s + 6 s):     Paid or organic:
 Brand platform: emotion, line, colours, fluent device/character, sonic logo, proven assets
 Mandatories: logo, supers, CTA, legal lines, budget ceiling
 AI mandatories: packshots (front, 3/4, label), human likeness and consent status, ASCI label wording,
@@ -41,8 +41,8 @@ Spec or commissioned:                  Must avoid:
 | Counterpoint: the system responds to measured engagement, not visual variety for its own sake | HunchAds; AdExchanger |
 | Partnership (creator) ads: 19% lower CPA, 13% higher CTR (15 tests, 2021–22) | Meta via eMarketer |
 | Partnership ads: 30% lower CPA, 53% higher CTR / 11% lower CPA | Aspire / Billo (vendor) |
-| Spec 9:16, 1440×2560 recommended; "Safe Zone Guardrail" overlay in Ads Manager; unified Stories/Reels safe zone from Mar 2026 (top 14%, bottom 20–35%, sides 6%) | Billo (vendor, verify) |
-| Meta "AI info" label on images made or significantly edited with AI; next to "Sponsored" when a photorealistic AI human appears; political/social-issue ads self-disclose | Meta Help Center |
+| Spec 9:16, 1440×2560 recommended; "Safe Zone Guardrail" overlay in Ads Manager; safe-zone numbers in `reels-attention.md` | Billo (vendor, verify) |
+| Meta "AI info" label: rules in `checklists.md` (AI labels); political/social-issue ads self-disclose | Meta Help Center |
 
 **Diversification rule:** give 3–5 distinct angles. A distinct concept differs in persona, pain point, format (talking head, demo, letter/text static, skit) or emotional register. Changing music, colour or the first line is hook iteration, not a new concept.
 
@@ -93,18 +93,7 @@ Safest in India: a real creator (partnership ad) plus AI cutaways, environments 
 
 ## Disclosure and labels (India)
 
-| Rule | Detail |
-|---|---|
-| ASCI SGC guidelines | *Guidelines for Responsible Labelling of Synthetically Generated Content in Advertising*, final reported 29 Sep 2026, effective 3 months after publication (exact date unconfirmed; apply now) |
-| Prohibited even with a label | Fabricated endorsements or testimonials; misleading synthetic product results or features; non-existent places shown as real; unauthorised copyrighted work; deepfakes or unconsented likeness |
-| Must label | Synthetic influencers/ambassadors; a real person's likeness or voice used with consent; fabricated events or settings that affect understanding; demos of products that don't exist yet; SGC sound effects tied to core product features |
-| No label needed | Colour correction, lighting, noise reduction, minor blemish removal, decorative or ambient elements, obviously fantastical effects. Exempt: ad copy text, subtitles, translations |
-| Label wording | "Video created using AI" / "Audio created using AI" / "…enhanced using AI", platform labels, or other accurate wording. AI product suggestions: "Sponsored by [Brand]". "The responsibility remains with advertisers" (Manisha Kapoor, ASCI) |
-| ASCI influencer rules | Labels: #ad, #collab, #promo, #sponsored, #partnership only; platform tool alone not enough; videos ≤15 s keep the label ≥3 s; virtual influencers disclose upfront they're not real; brand bears the duty for brand-run virtual influencers |
-| IT Rules 2026 | G.S.R. 120(E), in force 20 Feb 2026: synthetic audio/visual content labelled (visual: prominent label; audio: reportedly a prefixed disclosure); platforms collect and verify declarations (see `sound.md`) |
-| Meta | Turn on the AI info label where applicable |
-
-Decide per ad: a fully generated photoreal film with human characters = "Video created using AI" on the end frame and in the caption, plus Meta's label; obviously fantastical effects alone may need none — label anyway when in doubt.
+ASCI SGC tiers, label wording, IT Rules 2026 and Meta's label: `checklists.md` (compliance, "AI labels and disclosure"), the canonical home.
 
 ## Why clients reject AI work, and the pre-empt checklist
 
@@ -157,7 +146,7 @@ Ladder (synthesis): single AI reel ₹5k–25k · 30 s film ₹75k–1.5L · cam
 |---|---|
 | Deliverables | Lengths, ratios, number of concepts, hooks, statics |
 | Revision rounds | 2 included (stills, final); extra billed |
-| Timeline | Brief → concepts → treatment → stills → rough cut → final |
+| Timeline | Brand research → brief → idea → AV script → treatment → stills → rough cut → final |
 | Usage rights | Organic / paid / TV; duration; territories |
 | Client supplies | Packshots (front, 3/4, label), logo files, fonts, sonic logo, approved claims and substantiation, mandatory supers |
 | Exclusions | No real likeness or voice without written consent; no unlicensed music |
@@ -166,8 +155,8 @@ Ladder (synthesis): single AI reel ₹5k–25k · 30 s film ₹75k–1.5L · cam
 
 | Gate | Sign-off on | Before |
 |---|---|---|
-| 1 | Brief + sector diagnosis + insight | Concept work |
-| 2 | Concept + gate score | Beat sheet and treatment |
+| 1 | Brand dossier + brief + sector diagnosis + insight | Idea work |
+| 2 | Idea + gate score | AV script and treatment |
 | 3 | Treatment + shot list (after realism and dialogue passes) | Any generation |
 | 4 | Keyframe stills (animatic) | Motion generation |
 | 5 | Rough cut with sound | Finishing |

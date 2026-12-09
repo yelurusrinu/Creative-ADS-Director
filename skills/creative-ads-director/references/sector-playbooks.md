@@ -1,10 +1,10 @@
 # Sector playbooks
 
-Load at: step 2 (sector diagnosis); again at steps 10, 14 and 22 for realism, directing defaults and compliance.
+Load at: step 1 (brand research: category regulation), step 3 (sector diagnosis); again at steps 10, 14 and 22 for realism, directing defaults and compliance.
 
 Emotion, product role, codes and directing defaults are **(synthesis)** from the research, not tested per sector. Regulatory lines are sourced and lead with India. Always confirm current rules with the client's legal team before release.
 
-## Step 2 procedure: diagnose the sector
+## Step 3 procedure: diagnose the sector
 
 | Question | How to decide |
 |---|---|
@@ -21,17 +21,11 @@ Emotion, product role, codes and directing defaults are **(synthesis)** from the
 
 ## India compliance layer for AI ads (all sectors)
 
-| Item | Detail |
-|---|---|
-| ASCI AI-labelling guidelines | Draft May 2026; final issued ~29 Sep 2026. Start date conflicts: late Dec 2026 or 1 Jan 2027 (verify) — apply them now |
-| Three tiers | Prohibited / label required / no label needed. Routine low-impact AI use is exempt. Exact examples per tier unclear (verify) |
-| Suggested labels | "Audio/Video created using AI" or "…enhanced using AI" |
-| Banned even with a label | Fabricated endorsements; unauthorised use of a person's likeness |
-| Label never excuses | A misleading depiction |
-| Skill default | Output an AI-label line on every ad and a consent flag for every human likeness |
-| Open question | Whether depicting product efficacy counts as high risk (verify) |
+ASCI SGC labelling tiers, label wording, IT Rules 2026 and Meta's label: `checklists.md` (compliance, "AI labels and disclosure"). Skill default: an AI-label line on every ad and a consent flag for every human likeness.
 
 ## Records
+
+The **Camera engine** and **Seams** rows are defaults for a one-take. When the idea is deadpan or a demo, use locked-frame or cut grammar instead and read the Seams row as cut options; add an impossible beat only when it carries the idea (`house-style.md` H1, H3).
 
 ### 1. Soft drinks and beverages
 
@@ -329,7 +323,7 @@ Emotion, product role, codes and directing defaults are **(synthesis)** from the
 | Use / subvert | Use the joy of learning; subvert rank walls and fear |
 | Proof | Audited outcomes with batch year |
 | India red lines | ASCI 2023 education guidelines: no 100% placement claims, no FOMO, no low scorers shown as failures, genuine toppers only |
-| AI risk | AI "toppers" with fake ranks; AI children |
+| AI risk | AI "toppers" with fake ranks; AI-generated children (cast real children or keep them off-screen) |
 | Camera engine | Push-in on the "aha" |
 | Shots / moves | Eye level, MS teacher and student |
 | Light / grade | Warm daylight |

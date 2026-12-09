@@ -1,26 +1,29 @@
 # Dialogue, VO, supers and copy
 
-Load at: step 11 (dialogue pass), step 19 (sound plan), step 22 (captions and posting copy). Which language per market: `geography.md`.
+Load at: step 9 (word budget in the AV script header), step 11 (dialogue pass), step 19 (sound plan), step 22 (captions and posting copy). Script format and doctoring checklist: `script-craft.md`. Which language per market: `geography.md`.
 
 Rule: write to one person, in the register they speak at home, and let the picture do the selling. Write under the word cap; a script at the ceiling forces "announcer" delivery, which is itself ad-speak.
 
 ## Word budgets
 
-English commercial VO runs ~2.3–3 words/sec (Killerspots, Voicecrafters). Working budgets use ~2.5 w/s with headroom **(synthesis)**.
+Canonical home for word budgets; other files point here. English commercial VO runs ~2.3–3 words/sec (Killerspots, Voicecrafters). Working budgets use ~2.5 w/s with headroom **(synthesis)**. Default length: 15 s master + native 6 s cutdown.
 
 | Length | Solo VO ceiling (sourced) | Working VO budget | Two-voice dialogue | AI one-take, on-camera speech **(synthesis)** |
 |---|---|---|---|---|
 | 6 s | — | 8–12 words: one line + brand name | One exchange at most | ≤ 8 |
 | 15 s | 35–40 (Voicecrafters, VoiceBros) | 25–35 | ~25–30 | 12–20 |
 | 20 s | — | 35–45 (interpolated) | ~35–40 | 15–25 |
-| 30 s | 65–85; ~80 (Voices.com); 65–75 ideal +10% headroom | 50–65 | 65–70 (Killerspots) | 25–40 |
-| 60 s | 140–160 | 110–140 | — | — |
+| 30 s | 65–85; ~80 (Voices.com); 65–75 ideal +10% headroom | 55–75; aim ≤65 when music or SFX carry beats | 65–70 (Killerspots) | 25–40 |
+| 60 s | 140–160 | 120–150 | — | — |
+| Off-screen, phone or speaker voice (any length) | — | Not VO: count as dialogue | ~2 words/s, inside the dialogue budget | Same; count every interjection, leave silences |
 
 | Rule | Detail |
 |---|---|
 | Hindi/Hinglish | No measured benchmark exists. Sarvam (vendor) gives ~80 words / 500 characters per :30 and ~150 wpm. Plan from the English range, then **stopwatch-read** in the target language |
 | Budget by seconds-per-line | Hindi compound verbs ("kar diya hai") add words for the same meaning; time each line, not the total |
 | Line timing **(synthesis)** | words ÷ 2.5 + 0.3 s breath; overlaps and reactions take real seconds, so the AI column sits below the dialogue column |
+| Off-screen, phone and speaker voices | Treat as dialogue, not VO: ~2 words/s; count every interjection ("haan", "hello?", "arre"); leave silences between turns, because the pause is the performance |
+| Industry 30 s ranges | 60–75 (Atlas Cloud), 75–85 (Voices.com), 65/75/85 slow/normal/fast (Voice123 via Truscribe); Indian TV FMCG ads average ~65 words per 30 s (Business Standard 2022, snippet). Budgets subtract ~15–20% for music, SFX, packshot and breath **(synthesis)** |
 | Caption fit | 6–10 words per spoken line, so it captions in 1–2 lines |
 | 6 s | Build for :06, never cut down a :30; one purpose only, "a product feature or a single joke"; product on screen lifts recall (Think with Google) |
 
@@ -58,13 +61,14 @@ Vernacular performance: Google case reports 22% lower CPA (Telugu) and 36% lower
 
 | Rule | Detail |
 |---|---|
+| Brand playbook exists | End lines and taglines come from its **approved lines**. A new line may be proposed only labelled "for Brand team review", never in the end frame by default |
 | 2–4 words, spoken idiom | "Daag Acche Hain", "Kuch Meetha Ho Jaaye", "Thanda Matlab Coca-Cola" |
 | Borrow a habit, don't invent a slogan | Attach the brand to an existing phrase or ritual (muh meetha karna → Cadbury; "thanda" redefined as Coke) |
 | Mnemonic test | Would a viewer say it to a friend in another context ("Daag acche hain", "Indiranagar ka gunda")? If not, it is a slogan, not a line |
 | Land the line on the product | Last line and packshot share the frame or follow back-to-back (Fevicol bus: brand is the sign on the bus) |
 | Super length **(synthesis)** | 3–6 words, one line, readable in 1.5–2 s (~3 words/s of hold + 0.5 s) |
 | Don't double | VO never reads the super word for word, except in a 6 s spot (same 3–5 words for reinforcement) |
-| Placement | Meta safe zone: clear top 14% (~269 px), bottom 35% (~672 px), 6% each side; one message per ad. Primary text ~40 characters, headline ~55 (third-party; verify in Meta's Ads Guide) |
+| Placement | Inside the Reels safe zones (`reels-attention.md`); one message per ad. Primary text ~40 characters, headline ~55 (third-party; verify in Meta's Ads Guide) |
 | Corporate abstraction | "Empowering possibilities" fails; if it can't be said aloud at home, rewrite |
 
 ## Humour mechanics
@@ -96,7 +100,7 @@ Vernacular performance: Google case reports 22% lower CPA (Telugu) and 36% lower
 
 ## Bad-copy checklist (any yes → rewrite)
 
-1. Over the word budget, or dialogue counted like solo VO.
+1. Over the word budget, or dialogue (incl. off-screen, phone and speaker voices) counted like solo VO.
 2. A character says the full brand name, a spec or a benefit.
 3. Two characters explain what both already know.
 4. Rhetorical question to the viewer.

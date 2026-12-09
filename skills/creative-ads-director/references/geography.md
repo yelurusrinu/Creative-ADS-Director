@@ -1,12 +1,12 @@
 # Geography: lock the place before the script
 
-Load at: step 4 (geography lock), step 6 (insight details), step 10 (realism pass: region cues), step 18 (dailies geography check), step 22 (compliance: language, map, market rules), teardown mode. Non-India market detail: `markets.md`.
+Load at: step 5 (geography lock), step 7 (insight details), step 10 (realism pass: region cues), step 18 (dailies geography check), step 22 (compliance: language, map, market rules), teardown mode. Non-India market detail: `markets.md`.
 
 Sources: `research_notes/Geography and regional ad localisation/` (north, south, west-central, east-northeast, India playbook, global). Rows or items marked **[UNVERIFIED]** are practitioner or general knowledge the research could not source: use them as scene prompts and check them with a native reviewer, never cite them as fact. Census language and urbanisation figures are 2011 (no later census data exists).
 
 Why this step exists: creatives often hold a "borrowed picture" of a state shaped by cinema (exchange4media), and the fastest backlash triggers in India are language, stereotype and wrong ritual. Native-language originals had ~3x the top-of-mind recall of dubbed ads (see Language strategy).
 
-## Geography lock checklist (step 4)
+## Geography lock checklist (step 5)
 
 | Field | Decide | Example |
 |---|---|---|
@@ -194,4 +194,4 @@ Localisation wins awards when it **is the idea** (Cadbury "Shah Rukh Khan-My-Ad"
 | Geography-led creative: maps, flags, borders | Legal check |
 | Scripts | Telugu vs Kannada and Bengali vs Assamese look alike to outsiders: native eyes on every frame with text |
 
-Regional representation inside the creative team reduces blind spots (Karthik Srinivasan). Record the reviewer's name and sign-off in the pack before generation.
+Regional representation inside the creative team reduces blind spots (Karthik Srinivasan). Record the reviewer's name and sign-off in the pack before generation or shoot; until then a desk run may read "role assigned, pending".

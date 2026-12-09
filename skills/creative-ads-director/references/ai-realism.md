@@ -48,7 +48,7 @@ India evidence (First December Films, a production house; self-reported): genera
 | 7 | **Speech VO-led.** None of the cited native lip-sync language lists include Hindi, Tamil or Telugu → record real VO; keep speakers off-camera, back-to-camera, mouths hidden or in wide shots | TheTechTrends; 3DAI Studio (secondary) |
 | 8 | **Cut, don't extend.** Plan more, shorter coverage so the editor can drop failures | Genyad; Accetturo ("cut around the messy sections and keep the gold") |
 | 9 | **Real hands for hero handling.** Film hand–product inserts live, or keep hands small | Genyad |
-| 10 | **No AI children as hero talent;** no emotionally manipulative scenarios | Toys"R"Us ("ghoulish"); Ole Miss (faked emotion feels deceptive) |
+| 10 | **Cast real children (live action) or keep them off-screen; never AI-generated children.** Child-centred insights stay usable that way. No emotionally manipulative scenarios | Toys"R"Us ("ghoulish"); Ole Miss (faked emotion feels deceptive) |
 | 11 | **Verify every place and detail** that claims to be real | First December Films |
 | 12 | **Motivate the AI.** Use it for the impossible, scale or fantasy, or make it invisible craft; never to replace something real the brand depends on | Ole Miss (Choi & Magee 2026); First December Films |
 

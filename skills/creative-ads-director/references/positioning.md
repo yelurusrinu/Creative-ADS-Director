@@ -1,8 +1,8 @@
 # Positioning: brand + region → what this ad must say and show
 
-Load at: step 3 (positioning), step 4 (geography lock: the flex layer), step 7 (concepts: enemy, proof, assets), step 8 (positioning check), teardown mode. Region-by-region cues: `geography.md`; non-India markets: `markets.md`; factor weights: `what-matters-most.md`.
+Load at: step 4 (positioning), step 5 (geography lock: the flex layer), step 8 (the idea: enemy, proof, assets; positioning re-check), teardown mode. Region-by-region cues: `geography.md`; non-India markets: `markets.md`; factor weights: `what-matters-most.md`.
 
-Labels: **[EVIDENCE]** peer-reviewed or large-panel data · **[REPORTED]** company, agency, award-entry or trade-press figures, not audited · **[OPINION]** practitioner view · **[LORE]** consultancy framework with little or no empirical testing. Several cases are **(verify)**; nothing here is invented, and gaps are listed.
+Labels: **[EVIDENCE]** peer-reviewed or large-panel data · **[REPORTED]** company, agency, award-entry or trade-press figures, not audited · **[OPINION]** practitioner view · **[LORE]** consultancy framework with little or no empirical testing. Several cases are **(verify)**; nothing here is invented, and gaps are listed. Convert to the five output tags with the legend in `SKILL.md`.
 
 ## 1. Frameworks, graded
 
@@ -67,7 +67,7 @@ Indian premiumisation is selective and uneven: rural premium FMCG volume growth 
 
 **Rule: never drop the main distinctive asset and the core promise at the same time.**
 
-## 6. Method: brand + region → positioning block (step 3)
+## 6. Method: brand + region → positioning block (step 4)
 
 A miniature of Ritson's diagnosis → strategy → tactics, converted into creative fields **(synthesis)**.
 
@@ -83,7 +83,7 @@ A miniature of Ritson's diagnosis → strategy → tactics, converted into creat
 | 8 | Tone (flex within a band) | Language and dialect, humour register, cast and star, pace and price cues (luxury restraint ↔ mass energy) |
 | 9 | Guardrails | Fixed / flex / separate-brand list; repositioning check: are we dropping an asset and the promise together? |
 
-Output it as a table at step 3, then carry the CEP, enemy, proof and assets into steps 6–8. Score the positioning check (P1–P8) in `checklists.md`.
+Output it as a table at step 4, then carry the CEP, enemy, proof and assets into steps 7–8. Score the positioning check (P1–P8) in `checklists.md`.
 
 ## 7. Worked example: Thums Up, summer Reel for Telangana and Andhra Pradesh (illustrative)
 
@@ -99,4 +99,4 @@ Output it as a table at step 3, then carry the CEP, enemy, proof and assets into
 | Tone | Telugu dialogue, mass-hero action grammar, high energy, value pack on the end frame |
 | Guardrails | Hindi-belt version keeps assets and line, swaps star, language, CEP and setting. Never move Thums Up to "togetherness" (that is Coke's territory) |
 
-Coca-Cola's fixed vs flex for Jaipur: `examples/coca-cola-reel.md`, step 3.
+Coca-Cola's fixed vs flex for Jaipur: `examples/coca-cola-reel.md`, step 4.

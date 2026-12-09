@@ -23,7 +23,7 @@ Every oner has **one continuity anchor** that never leaves the screen: a person 
 | 1 | Pick the continuity anchor: camera travel, character, product relay or chain reaction | Never leaves the screen |
 | 2 | Write the one-line journey: "we travel from X to Y, and the product is why we get there" | Ends on the product hero frame |
 | 3 | Sketch the path (floor plan or world map); mark 3–5 zones and each join K1…Kn | Every join has a library device |
-| 4 | Beat sheet: timecode, action, camera verb, speed, sound bridge per segment | Segments 5–8 s; turn at 65–75% |
+| 4 | AV script: timecode, action, camera verb, speed, sound bridge per segment | Segments 5–8 s; turn at 65–75% |
 | 5 | Reference pack: character sheet; product at close, mid, wide + label detail; style frame (palette, light direction, lens) | One reference set for all segments |
 | 6 | Generate keyframes K0…Kn as stills, same lens, light and grade; compose the occluder or blur state into both sides of each join | Each adjacent pair reachable by one plausible move |
 | 7 | Generate segments with first/last frame (or a motion-reference video for FPV); restate setting, subject and move in every prompt; keep product motion low | One camera move per segment |

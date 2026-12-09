@@ -1,6 +1,6 @@
 # Directing: situation, casting, performance, treatment
 
-Load at: step 6 (situation design), step 7 (concepts), step 13 (director's treatment). Vision, performance direction and the director's role: `director-mindset.md`.
+Load at: step 7 (situation design), step 8 (the idea), step 13 (director's treatment). Vision, performance direction and the director's role: `director-mindset.md`.
 
 Principle: direct backwards from a feeling. Engineer a situation built on an observed human truth, make the product the cause of the turn, and only then choose camera, light, sound and cut.
 
@@ -58,7 +58,7 @@ Plus: AI faces stay medium-wide and brief; any real likeness needs documented co
 Sixteen parts; 8a and 8b follow `production-design.md`. A treatment is a visual pitch that proves the director can solve the brief, organised in chapters (casting, camera, edit, music, sound, locations, art direction, challenges) with text plus images (Robin Piree). Clients expect the director to **improve** the script — Mathew: clients are "sometimes disappointed if I don't suggest changes". Gehrig builds a project bible plus **two boards**: a conceptual one to sell, a shooting one for crew. The skill mirrors this: a one-page treatment the client approves (steps 12–13), then a shot list with prompts the generator executes (steps 14–17).
 
 ```
-TREATMENT (15–30 s Reel, 9:16)
+TREATMENT (15 s Reel + 6 s cutdown by default; 20–30 s with a stated reason; 9:16)
 1  LOGLINE (one sentence)
 2  THE TRUTH (observed behaviour it rests on)
 3  DIRECTOR'S NOTE (the vision statement from step 12: feeling, POV, tone, never-show)

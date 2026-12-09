@@ -1,6 +1,6 @@
 # AI prompting: consistency kit, keyframes, motion
 
-Load at: steps 15–17. Realism recipe, safe shots and post pipeline: `ai-realism.md`; continuity bible: `production-design.md`.
+Load at: steps 15–17. Art-director prompt skeleton and style references: `art-direction.md`. Realism recipe, safe shots and post pipeline: `ai-realism.md`; continuity bible: `production-design.md`.
 
 ## Wording rules (from tool guides)
 
@@ -69,7 +69,7 @@ K0n — [beat name], [time]
 [shot size] + [angle] of [subject doing one action], in [setting restated in full],
 [lens / depth of field], [named lighting setup], [grade / palette],
 [product lock], [characters by sheet name], photorealistic, vertical 9:16,
-subject centred in safe band, clear space top 14% and bottom 35%.
+subject centred in safe band, clear space top and bottom for the platform UI.
 Reference images: [packshot], [character sheets], [previous keyframe for continuity].
 Avoid: warped label, extra fingers, text artifacts, [sector-specific risk].
 ```
