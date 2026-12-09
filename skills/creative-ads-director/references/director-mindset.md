@@ -121,7 +121,7 @@ Winning-treatment checklist (inference): opening line states the one feeling · 
 
 ## Signature-style menu (mechanisms to borrow, never imitations)
 
-The studio's own style (Lived-in Impossible: a method, not a look; rules H1–H9, signature moves, AI-fit grammar, never-list, review ritual) is in `house-style.md`; these touchstones are mechanisms the vision may borrow inside it.
+The studio's own style (Lived-in Real: a method, not a look; rules H1–H9, signature moves, AI-fit grammar, never-list, review ritual) is in `house-style.md`; these touchstones are mechanisms the vision may borrow inside it.
 
 Borrow the **mechanism** in the right-hand column. Never reproduce a director's actual scenes, characters, framing sequences or a named ad.
 

@@ -1,8 +1,8 @@
-# Brand-research check, positioning check, geography gate, idea tests, originality gate, success gate, all-directions lens check, script-doctor check, story check, hook check, panel line, house-style check, realism & dialogue gate, director's checklist, directing checklist, compliance check
+# Brand-research check, positioning check, geography gate, idea tests, originality gate, feeling and real-life gate, success gate, all-directions lens check, script-doctor check, story check, hook check, panel line, house-style check, realism & dialogue gate, director's checklist, directing checklist, compliance check
 
 Load at: step 1 (brand-research check), step 4 (positioning check), step 5 (geography gate), step 9 (idea tests, 1–10 review, originality gate, 16-point gate, lens check, house-style check), step 11 (script-doctor check, story check N1–N8, hook check K1–K9), steps 10 and 12 (panel line), step 14 (realism & dialogue gate), steps 15–23 (director's checklist), steps 17 and 24 (directing checklist), step 15 and step 23 (house-style check), step 25 (compliance).
 
-**In the default output** (GATE A+B package) show only T1–T7, the 1–10 score and the `Freshness:` line, plus the `Novelty:` line on every shown idea, then one line `Other gates: pass / fails: …`; run every other check here internally (including O1–O8, K1–K9, N1–N8 and the panel line) and report only failures.
+**In the default output** (GATE A+B package) show only T1–T7, the 1–10 score, the `Feeling` and `Real life` lines (F1, F2, R-real) and the `Freshness:` line, plus the `Novelty:` line on every shown idea, then one line `Other gates: pass / fails: …`; run every other check here internally (including O1–O8, K1–K9, N1–N8 and the panel line) and report only failures.
 
 **Desk-run fallback.** Human checks (G10 native reviewer, H8 signed line, R12 local reader, S12 native check, the sends test) may read "role assigned, pending" through GATE A+B and production approval. They are hard-required only before generation or shoot (and native sign-off again before posting).
 
@@ -87,13 +87,25 @@ One point per "yes". **8/8 to show an idea**; O1, O2 and the `Novelty:` line (`o
 | O1 | Been-done search done (hard) | Mechanism searched in 3–5 paraphrases, in English and the local language, against the web, the brand's own past ads, the rival map's ads and famous category ads; no remake, homage, sequel, parody of a specific ad or "our version of X"; La Pompe match test applied (device-only match = change execution; idea + situation + framing + dialogue = kill); `Freshness:` line written |
 | O2 | Ledger clear, no reskin (hard) | No mechanic or world from any `idea-ledger.md` row (benchmark rows included), compared as "[who] does [what], revealing [truth]"; no reskin (same mechanic or leap, different brand, setting or product); shown alternates share no mechanic; no device family or setting from the last 3 rows |
 | O3 | No stock situation | The premise is not a stock situation, line, visual or spent subversion in `been-done-bank.md` (it may sit in the background only) |
-| O4 | Creative leap | At least one leap no current ad in the category makes: an unexpected world, a new mechanic, or a strange rule the film obeys (H1). A familiar moment shot well is craft, not an idea |
-| O5 | AI-native | The impossible thing carries the idea: remove it and the idea collapses; it is not decoration, gloss or a trope in the AI-ad section of the bank (H7) |
+| O4 | Fresh leap | At least one thing no current ad in the category does: a real moment no one has shown, a true detail nobody noticed, or a new mechanic inside real life. An impossible beat is never required. A stock moment shot well is craft, not an idea |
+| O5 | AI-fit | AI can make it well with every frame reading as observed life (AI-fit grammar); any impossible beat carries feeling, not cleverness; no gloss and no trope from the AI-ad section of the bank (H7) |
 | O6 | Appropriate | Original *and* right: T1 and T3 pass, the idea serves the positioning line, and it is developed (retell sentence, one-glance image) (Rosengren et al. 2020) |
 | O7 | Logo-swap test | Another brand's logo does not fit the end frame; the entertainment fails with the brand deleted |
 | O8 | Soulless check | No "soulless" signal in `house-style.md` (uncanny close-ups, generic faces, AI-faked heritage warmth, symbol montage, gloss, "made with AI" as the message) |
 
 Score format: `O1 ✓ … O8 ✓ = 8/8 — fresh.`
+
+## Feeling and real-life gate (step 9 on every shown idea; re-run at steps 11, 12 and 23)
+
+All three are **hard**: a "no" means the idea is not shown. Detail: `feeling-engine.md`, `audience-mind.md` §6. Synthesis, built on IPA, System1 and Unruly evidence cited there.
+
+| # | Check | Pass if |
+|---|---|---|
+| F1 | Feeling named | One feeling (laugh, smile, warmth, pride, lump in the throat, relief) named with the second it peaks and the frame; the brand causes that peak and is in the frame; the film resolves high |
+| F2 | Felt test | Answered honestly as the step 7 person: they would laugh, smile or get a lump at that second, for a real reason. "They'd think it's clever / interesting / weird" fails; so does a feeling that needs a rule understood first |
+| R-real | Real-life test | The idea starts from an observed moment with a source, not a mechanism; every action and line is what a real person in that city would do or say; writer constructs (invented rules, symbolic objects, literal metaphors) each have a one-line reason; at most one impossible beat, never the premise |
+
+Score format: `F1 ✓ warmth at 0:21 · F2 ✓ · R-real ✓ — felt and real.`
 
 ## 16-point success gate (step 9, on the recommended idea)
 
@@ -103,7 +115,7 @@ One point per "yes". **≥12 green light · 9–11 revise · ≤8 rethink.** Wei
 |---|---|---|
 | Idea | 1 | Can a stranger repeat the idea in one sentence? |
 | | 2 | Is there one image or line that survives without the video? |
-| | 3 | Does the product truth create the spectacle? |
+| | 3 | Does the product truth create the moment? |
 | Insight | 4 | Is it built on a one-line insight that passes the seven-question test in `india-insight.md`? |
 | | 5 | Does it speak to the real buyer (who decides, not only who uses)? |
 | | 6 | Is the brand credible on any cause it touches? |
@@ -185,7 +197,7 @@ One point per "yes". **≥8/9 to proceed; K1, K4 and K9 are hard gates.** Detail
 
 | # | Question |
 |---|---|
-| K1 | The first frame IS the idea: the concept's strange rule, incident or person in motion, and the concept line passes the ooh test? |
+| K1 | The first frame IS the idea: the concept's real moment, incident or person in motion, and the concept line passes the ooh test? |
 | K2 | 10–15 hooks generated as entry points into the same story, each tagged by type and evidence grade (lore marked lore)? |
 | K3 | A distinctive brand asset inside the entertainment by ~2 s; no logo slate in the first 2 s? |
 | K4 | Hook → payoff contract: each hook's promise is paid off at a named timecode; no over-promise (stricter in finance, health, education, personal care)? |
@@ -200,7 +212,7 @@ Score format: `K1 ✓ … K9 ✓ = 9/9 — hooks locked.`
 
 ## Panel line (steps 10 and 12)
 
-Not scored; reported inside `Other gates` as `Panel: R1 rank n/N (spread), R2 r rounds, open risks k`. It fails if the panel ran in the writing context, was not blind, had no category-typical control, reported scores or forecasts instead of ranks and problems, or showed unanimous praise without a rerun (`audience-panel.md`).
+Not scored; reported inside `Other gates` as `Panel: R1 rank n/N (spread), felt n/N, real n/N, R2 r rounds, open risks k`. It fails if most seats answered "clever", "weird" or "not real" (`audience-panel.md` §3), or if the panel ran in the writing context, was not blind, had no category-typical control, reported scores or forecasts instead of ranks and problems, or showed unanimous praise without a rerun (`audience-panel.md`).
 
 ## Realism & dialogue gate (run on the AV script after steps 13–14, again at rough cut)
 
@@ -242,19 +254,19 @@ Every item must be "yes" before the pack moves on. Source: `director-mindset.md`
 | D9 | 23 | A director's cut exists before client notes; any client cut is a separate version; picture locked before finish |
 | D10 | 23 | Cutdowns (a native :06 always; :15 from anything longer; a hook-first cut for skippers past 30 s) are rebuilt around hook + peak + brand button, each with a brand asset by 1.5–2 s |
 
-## House-style check: Lived-in Impossible (steps 9, 15, 23)
+## House-style check: Lived-in Real (steps 9, 15, 23)
 
-One point per "yes". **≥8/9 to proceed; H7, H8 and H9 are hard gates.** H1 may be skipped for ritual, grief or heritage moments or a pure observational idea: a skip with a one-line reason scores as a pass. Brand early and product-as-hinge are checked by the 16-point gate (items 10–11), P6 and T3. Synthesis; detail and rationale: `house-style.md`.
+One point per "yes". **≥8/9 to proceed; H1, H7, H8 and H9 are hard gates.** "Impossible" is never required: an impossible beat is a rare option, at most one, never the premise, with a one-line reason (`house-style.md`). Brand early and product-as-hinge are checked by the 16-point gate (items 10–11), P6 and T3. Synthesis; detail and rationale: `house-style.md`.
 
 | # | Rule | Check |
 |---|---|---|
-| H1 | One strange rule per world, obeyed deadpan | One impossible law, set up in the first seconds, never explained, treated as ordinary, and it dramatises the brand truth; or skipped with a one-line reason |
+| H1 | Real life first: one true, observed moment | Built on one moment real people live, with real behaviour and real speech; the emotion is the point; passes R-real; any impossible beat is ≤1, not the premise, reasoned |
 | H2 | Locked or slow, motivated camera | Locked frame or one slow motivated move per shot; shots ≤ ~6 s with one action; a one-take only when the idea lives in continuous time, with a one-line reason |
 | H3 | Motivated light in a specific place and hour | Every light has an in-world source; a native could name the city and time of day from a still |
 | H4 | Local faces cast from the region | Unfamiliar, regionally real faces with exact ages and honest skin; reference sheet per character |
 | H5 | Hidden craft (Pandey's test) | No choice made "to impress"; grain, muted 3–5 colour palette, no frame that "looks AI" |
 | H6 | Real sound and native voices | Room tone, real native-dialect VO, one owned product sound, ~0.5 s silence before the turn |
-| H7 | AI only where it is the idea | AI makes the impossible thing and nothing else visible; it replaces no real people, food, heritage or proof |
+| H7 | AI serves the real moment | AI makes scenes that read as observed life; it shows only in the one impossible beat, if any; it replaces no real people, food, heritage or proof |
 | H8 | Respect rule | The joke is never on a region, dialect, community, body or the customer; native reviewer signs the line (pending allowed until generation or shoot) |
 | H9 | AI production budget (step 9 before showing; step 11 again) | ≤30 s: ≤3 recurring characters and ≤3 locations unless reasoned; no crowds as performers; no moving-vehicle continuity across shots; every shot ≤6 s, one action; past 30 s only if each extra beat is a new escalation (`house-style.md`) |
 

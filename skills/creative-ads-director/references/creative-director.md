@@ -57,7 +57,7 @@ Each territory is one sentence: a tension or truth + an angle. Draw them from di
 
 ### 3.4 Raw thoughts (volume, no judging)
 
-Generate **30–60 short idea titles** with `originality-engine.md`: seeds from real observation (E1), the obvious written and banned first (E2), 6–10 randomly sampled ordinary personas (E3), a second round past the obvious (E4). Each title is one line: situation + device + what the brand does. Never shown to the user.
+Start from real **moments** (what actually happens in homes, streets and offices), then find the brand's role in them; choose the feeling first (`feeling-engine.md`). Freshness comes from a moment nobody has shown or a true detail nobody noticed, not from a magical device. Generate **30–60 short idea titles** with `originality-engine.md`: seeds from real moments (E1), the obvious written and banned first (E2), 6–10 randomly sampled ordinary personas (E3), a second round past the obvious (E4). Each title is one line: situation + device + what the brand does. Never shown to the user.
 
 ### 3.5 Originality: the engine, the bank and the ledger
 
@@ -113,7 +113,7 @@ Score each surviving idea on the Leo Burnett GPC scale (published by a Leo Burne
 | 2 | Destructive |
 | 1 | Appalling |
 
-Rules **(synthesis)**: show nothing below 7. A 5–6 goes back to 3.4 with a named problem ("the brand is decoration", "the image doesn't survive one glance"). Score the *idea's potential as written*, not the AI previs. Self-scores inflate: justify any 8+ against a named ad that set the category standard.
+Rules **(synthesis)**: show nothing below 7. **Cleverness penalty:** if the idea needs a rule explained before it works, take 2 points off; if the honest felt-test answer is "clever", it fails F2 and is not shown (`feeling-engine.md` §5). Models weight novelty, people weight empathy (`audience-panel.md` §1), so score the feeling, not the device. A 5–6 goes back to 3.4 with a named problem ("the brand is decoration", "the image doesn't survive one glance"). Score the *idea's potential as written*, not the AI previs. Self-scores inflate: justify any 8+ against a named ad that set the category standard.
 
 Run the crit like a Braintrust (Catmull): notes are candid, specific ("I lost the brand at 0:20", not "make it pop"), name the problem not the fix, say what's working first, and carry no authority; the CD decides. Don't score fragile ideas too early: "new ideas are fragile. They don't look good" (Catmull) [S].
 
@@ -141,6 +141,8 @@ INSIGHT          [step 8 line]
 
 RECOMMENDED: "[Title]"  — [score]/10
 Concept          [one line; ooh test: yes] (`hook-engine.md` §1)
+Feeling          [laugh | smile | warmth | pride | lump | relief], peaks at [n] s ([the frame]) · felt test ✓ (`feeling-engine.md`)
+Real life        ✓ moment: "[observed moment]" ([source]) · constructs: none | 1: [..] because [..] (`audience-mind.md` §6)
 Frame 1          [what we see and hear in 0–1 s; the brand asset inside it]
 Length           [n s · reason · cutdowns] (`story-craft.md` §1)
 Idea             [one sentence a stranger would repeat]
@@ -158,11 +160,11 @@ Freshness        [searches run, en + local · nearest match → action · ledger
 Novelty          [nearest existing ad | none found] · [nearest ledger idea] · [why different at the mechanic level]
 
 ALTERNATES (≤2, one line each, only if ≥7/10)
-B "[Title]" — [one sentence] · [device] · [score]/10 · Novelty: [nearest ad | none found] · [nearest ledger idea] · [mechanic difference] · why not first: [..]
-C "[Title]" — [one sentence] · [device] · [score]/10 · Novelty: [nearest ad | none found] · [nearest ledger idea] · [mechanic difference] · why not first: [..]
+B "[Title]" — [one sentence] · [device] · Feeling: [x] at [n] s · [score]/10 · Novelty: [nearest ad | none found] · [nearest ledger idea] · [mechanic difference] · why not first: [..]
+C "[Title]" — [one sentence] · [device] · Feeling: [x] at [n] s · [score]/10 · Novelty: [nearest ad | none found] · [nearest ledger idea] · [mechanic difference] · why not first: [..]
 ```
 
-Then score the recommended idea only on the 16-point gate, the positioning re-check and L1–L10 (`checklists.md`). In the default output show only T1–T7, the 1–10 score and the `Freshness:` line, plus one line `Other gates: pass / fails: …` (O1–O8 included) (`SKILL.md`). After GATE A, append the idea and shown alternates to `idea-ledger.md`.
+Then score the recommended idea only on the 16-point gate, the positioning re-check and L1–L10 (`checklists.md`). In the default output show only T1–T7, the 1–10 score, the `Feeling` and `Real life` lines and the `Freshness:` line, plus one line `Other gates: pass / fails: …` (O1–O8 included) (`SKILL.md`). After GATE A, append the idea and shown alternates to `idea-ledger.md`.
 
 **Brand lines.** When a brand playbook exists, the end line and any tagline come from its approved lines. You may propose a new line only labelled "for Brand team review", and never put it in the end frame by default. With no playbook, use the line in use; a new line is still labelled a proposal.
 
@@ -197,3 +199,4 @@ Label it "for idea, not for look"; prefer deliberately rough or stylised previs 
 | Blaming the client | Droga: difficult clients as "an alibi" for mediocre work (headline paraphrase) [S] — find a better idea instead |
 | Unsound but persuasive | Bernbach's warning: check T1 before polishing |
 | Spectacle without concept (FOOH, AI gloss) | The device dramatises the one benefit (`creative-devices.md`) |
+| Clever, not felt | A rule to explain, a symbolic object, a magic premise; the honest reaction is "clever". F2 and R-real (`feeling-engine.md`, `audience-mind.md` §6) |

@@ -24,9 +24,11 @@ Source: `research_notes/Original AI ad concepts and style/originality_methods.md
 
 Everything collected here goes onto the negative list in E2.
 
-## E1 Seeds: 5–8 human observations
+## E1 Seeds: 5–8 real moments
 
-Write 5–8 one-line observations drawn from the dossier, the geography lock and the pulse note: a person, a place, an hour, a behaviour, a phrase people actually say. "A Lucknow auto driver keeps his phone in a plastic sleeve tied to the mirror." Not a theme, not a benefit.
+Write 5–8 one-line **moments** drawn from the person file, the dossier, the geography lock and the pulse note: what actually happens in homes, streets and offices, with a person, a place, an hour, a behaviour and a phrase people actually say. "A Lucknow auto driver keeps his phone in a plastic sleeve tied to the mirror." Not a theme, not a benefit, not a mechanism. Then ask of each: **what is the brand's role in this moment?** Pick the feeling first (`feeling-engine.md` §1).
+
+**Freshness comes from a moment nobody has shown, or a true detail nobody noticed, not from a magical device.** An impossible rule, object or world is a rare option (`house-style.md` H1), never the default way to be new.
 
 - Most good ideas come from real life, not from category ads (Piyush Pandey) **(synthesis)**.
 - Human-led direction protects the diversity of the pool (inference from Doshi & Hauser) **(synthesis)**.
@@ -49,7 +51,7 @@ Sample 6–10 **ordinary** personas, each as occupation + city + age. Make the c
 
 Examples of the register: a 52-year-old electrician in Jalandhar · a 19-year-old ITI student in Nashik · a 34-year-old night-shift nurse in Kochi · a 61-year-old retired bank clerk in Patna · a 27-year-old pharmacy counter clerk in Guwahati. Never "a Cannes-winning CD", "a genius copywriter" or "a visionary founder".
 
-Each persona, seeded with a different E1 observation, writes **3–5 short idea titles** (≤10 words: situation + device + what the brand does). Rotate a different device family from `creative-devices.md` per persona so the batches don't share a lens. Target 30–60 titles in total, in one context.
+Each persona, seeded with a different E1 moment, writes **3–5 short idea titles** (≤10 words: real moment + true detail + what the brand does). Rotate a different device family from `creative-devices.md` per persona so the batches don't share a lens. Target 30–60 titles in total, in one context.
 
 - Ordinary personas sampled from a large persona bank matched humans on unique category combinations (208 vs 208); creative-entrepreneur personas reached 164 and the default LLM 89 (Deng, Brucks & Toubia) **(verify)**.
 - Ordinary personas plus chain-of-thought reached 240 vs a human baseline of 196 in the second study; a third-party summary gives a different figure, so the exact gain is uncertain **(verify)**.
@@ -61,7 +63,7 @@ Scan the 30–60 titles against the negative list. Delete every match. Then run 
 
 ## E5 The bolder-and-more-different pass
 
-Take the surviving titles and rewrite each one: **"make this bolder, and more different from every other title on the list."** Keep titles short; expand only after this pass. Chain-of-thought of this kind (many short ideas, then bold and different) produced the most diverse pool of 35 prompts tested on GPT-4 (Meincke, Mollick & Terwiesch 2024) **(source)**; an independent study found a large gain on GPT-4 and a smaller one on GPT-4o **(verify)**.
+Take the surviving titles and rewrite each one: **"make this bolder, and more different from every other title on the list."** Bolder means **truer and more specific** (a moment nobody has shown, a detail nobody noticed, a feeling sharper), not stranger or more magical. Keep titles short; expand only after this pass. Chain-of-thought of this kind (many short ideas, then bold and different) produced the most diverse pool of 35 prompts tested on GPT-4 (Meincke, Mollick & Terwiesch 2024) **(source)**; an independent study found a large gain on GPT-4 and a smaller one on GPT-4o **(verify)**.
 
 ## E6 Verbalized sampling: ask for the likelihood, keep the unlikely
 
@@ -109,6 +111,8 @@ Before anything is shown: no mechanic or world from any ledger row; no device fa
 
 An original idea that is off-brief or undeveloped doesn't count. A meta-analysis of ad creativity found robust positive effects, with **both originality and appropriateness** mattering (Rosengren et al. 2020) **(source)**. Across 437 campaigns, originality was in the most effective combinations only together with elaboration and synthesis (Reinartz & Saffert, HBR 2013, read second-hand) **(verify)**. So the recommended idea must also pass T1 (truth), T3 (only this brand) and be developed: one-glance image, retell sentence, platform (`creative-director.md` §3.6–3.8).
 
+**Cleverness penalty.** If an idea needs a rule explained (in the concept line, by a VO or super, or before the viewer can feel anything), score it down (`creative-director.md` §3.8). Models weight novelty and people weight empathy (`audience-panel.md` §1) **(source)**, so our own taste drifts to clever; correct for it.
+
 Step back before choosing: once the shortlist exists, work on something else (the dossier gaps, the script header), then re-read the shortlist cold and combine. Incubation with a low-demand break helps divergent tasks most (Sio & Ormerod 2009) **(source)**; doing this as an AI pass is our adaptation **(synthesis)**.
 
 ## Rules that stay from the previous anti-sameness list
@@ -116,7 +120,7 @@ Step back before choosing: once the shortlist exists, work on something else (th
 | Rule | Where it now lives |
 |---|---|
 | Ban the Indian ad-film stock situations (guests, relatives, mom's cooking, homecoming, wedding chaos, society neighbours, office standoffs, street cricket, monsoon chai, the brand's famous voice repeated) | `been-done-bank.md`; checked by O3 |
-| Make one creative leap: an unexpected world (genre, profession, era, animal or object POV), a new mechanic, or a strange rule the film obeys. A familiar moment shot well is craft, not an idea | Here; checked by O4. The strange rule is also house-style H1 |
+| Make one fresh leap: a real moment no category ad has shown, a true detail nobody noticed, or a new mechanic inside real life. An impossible rule is optional and rare (H1), never required. A stock moment shot well is craft, not an idea | Here; checked by O4 |
 | "Been done?" search in English and the local language, with a `Freshness:` line | E9; checked by O1 |
 | Sniff test: "Would 10 agencies write this?" / "Is this AI?" | E6 likelihood; O7 |
 | Combine two devices when one feels familiar (torture test + mascot; absence + topical) | E5 |
@@ -142,7 +146,9 @@ Novelty: nearest existing ad: [brand, title, year | none found] · nearest ledge
 | Sign | Fix |
 |---|---|
 | Most titles share one world (all homes, all offices) | Re-sample personas; add the world to the negative list |
-| The bolder pass only adds spectacle | Bold means a stranger mechanism, not bigger VFX; check H7 (`house-style.md`) |
+| The bolder pass only adds spectacle or magic | Bold means a truer, more specific moment, not a stranger mechanism or bigger VFX; check H1 and H7 (`house-style.md`) |
+| Most titles are magic devices (rules, objects, worlds that can't exist) | Re-seed from E1 moments; check the ledger magic cap (`idea-ledger.md` rule 3a) |
+| You'd explain the idea, not retell it | Cleverness penalty; F2 felt test (`feeling-engine.md`) |
 | The best idea scores high on likelihood | It's the obvious answer in disguise; push it through E5 again |
 | The search found nothing because it searched the headline | Search the mechanism, in both languages |
 | An original idea that no one would retell | Fails E11; develop or drop |

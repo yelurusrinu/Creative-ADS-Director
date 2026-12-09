@@ -28,7 +28,7 @@ Principle: direct backwards from a feeling. Engineer a situation built on an obs
 | Exaggeration | How far we push it, played straight |
 | Turn | How the product causes the change (swap test) |
 | Button | The after-beat: reaction, callback, deadpan line |
-| What AI does | The impossible element only |
+| What AI does | The real scene, invisibly; the one impossible beat only if the idea has one |
 | What stays human | The emotional beat |
 
 ## Casting and performance

@@ -117,3 +117,16 @@ THINKS   "verbatim-based line" (source type) · say vs do gap in one clause
 JOB      When …, I hire … to …, so I can …
 CODE     emergent code used · object means …
 ```
+
+## 6. The real-life test (R-real, hard)
+
+Run at step 9 on every shown idea, at step 11 on every scene and line, and at step 14. Gate R-real in `checklists.md`. It exists because a clever, writer-made idea (an obeying flat) was rejected as "Not real life" (`feeling-engine.md`).
+
+1. **Start from a moment, not a mechanism.** Write the observed moment (a `do` trace or the step 8 truth detail, with its source) before any device. If the idea began as a rule, an object or a metaphor, it fails.
+2. **Every action:** a real person in that city, class and age would do exactly this. Name the source (verbatim, review, comment, the person file) or "observed pattern".
+3. **Every line:** someone there would say exactly these words. Take the speech pattern from the §2 quotes: their code-switching, terms of address, half-sentences, what they say instead of what they mean. No line that only a copywriter would write.
+4. **Writer constructs need a reason.** Invented rules, symbolic objects, metaphors made literal, talking objects, magic: each needs a one-line reason; at most one impossible beat, never the premise, and the feeling must still come from the real moment (`house-style.md` H1).
+
+```
+Real life    ✓ moment: "[observed moment]" (source type) · lines from: [quote register] · constructs: none | 1: [construct] because [reason]
+```
