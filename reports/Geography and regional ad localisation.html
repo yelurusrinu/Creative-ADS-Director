@@ -1,0 +1,1212 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang xml:lang>
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>Geography and regional ad localisation</title>
+  <style>
+
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+
+ul.task-list[class]{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+font-size: inherit;
+width: 0.8em;
+margin: 0 0.8em 0.2em -1.6em;
+vertical-align: middle;
+}
+.display.math{display: block; text-align: center; margin: 0.5rem auto;}
+
+html { -webkit-text-size-adjust: 100%; }
+pre > code.sourceCode { white-space: pre; position: relative; }
+pre > code.sourceCode > span { display: inline-block; line-height: 1.25; }
+pre > code.sourceCode > span:empty { height: 1.2em; }
+.sourceCode { overflow: visible; }
+code.sourceCode > span { color: inherit; text-decoration: inherit; }
+div.sourceCode { margin: 1em 0; }
+pre.sourceCode { margin: 0; }
+@media screen {
+div.sourceCode { overflow: auto; }
+}
+@media print {
+pre > code.sourceCode { white-space: pre-wrap; }
+pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
+}
+pre.numberSource code
+{ counter-reset: source-line 0; }
+pre.numberSource code > span
+{ position: relative; left: -4em; counter-increment: source-line; }
+pre.numberSource code > span > a:first-child::before
+{ content: counter(source-line);
+position: relative; left: -1em; text-align: right; vertical-align: baseline;
+border: none; display: inline-block;
+-webkit-touch-callout: none; -webkit-user-select: none;
+-khtml-user-select: none; -moz-user-select: none;
+-ms-user-select: none; user-select: none;
+padding: 0 4px; width: 4em;
+color: #aaaaaa;
+}
+pre.numberSource { margin-left: 3em; border-left: 1px solid #aaaaaa; padding-left: 4px; }
+div.sourceCode
+{ }
+@media screen {
+pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
+}
+code span.al { color: #ff0000; font-weight: bold; } 
+code span.an { color: #60a0b0; font-weight: bold; font-style: italic; } 
+code span.at { color: #7d9029; } 
+code span.bn { color: #40a070; } 
+code span.bu { color: #008000; } 
+code span.cf { color: #007020; font-weight: bold; } 
+code span.ch { color: #4070a0; } 
+code span.cn { color: #880000; } 
+code span.co { color: #60a0b0; font-style: italic; } 
+code span.cv { color: #60a0b0; font-weight: bold; font-style: italic; } 
+code span.do { color: #ba2121; font-style: italic; } 
+code span.dt { color: #902000; } 
+code span.dv { color: #40a070; } 
+code span.er { color: #ff0000; font-weight: bold; } 
+code span.ex { } 
+code span.fl { color: #40a070; } 
+code span.fu { color: #06287e; } 
+code span.im { color: #008000; font-weight: bold; } 
+code span.in { color: #60a0b0; font-weight: bold; font-style: italic; } 
+code span.kw { color: #007020; font-weight: bold; } 
+code span.op { color: #666666; } 
+code span.ot { color: #007020; } 
+code span.pp { color: #bc7a00; } 
+code span.sc { color: #4070a0; } 
+code span.ss { color: #bb6688; } 
+code span.st { color: #4070a0; } 
+code span.va { color: #19177c; } 
+code span.vs { color: #4070a0; } 
+code span.wa { color: #60a0b0; font-weight: bold; font-style: italic; } 
+</style>
+  <style type="text/css">*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+body{font:16px/1.65 -apple-system,BlinkMacSystemFont,"Inter","Segoe UI",sans-serif;color:#1c1c1e;background:#faf9f6;max-width:960px;margin:0 auto;padding:48px 24px 96px}
+h1{font-size:36px;line-height:1.15;margin:0 0 18px}
+h2{font-size:25px;margin:48px 0 10px;padding-top:12px;border-top:1px solid #e4e1da}
+h3{font-size:19px;margin:28px 0 8px}
+h4{font-size:16px;margin:20px 0 6px}
+p{margin:10px 0}
+ul,ol{margin:10px 0 10px 24px}
+li{margin:4px 0}
+a{color:#b5451b}
+table{width:100%;border-collapse:collapse;margin:16px 0;font-size:14px;background:#fff;display:block;overflow-x:auto}
+th,td{text-align:left;padding:8px 10px;border:1px solid #e4e1da;vertical-align:top}
+th{background:#f3efe7}
+blockquote{border-left:4px solid #b5451b;background:#fff4ec;padding:10px 16px;margin:14px 0}
+code{font:13px ui-monospace,Menlo,monospace;background:#f3efe7;padding:1px 4px;border-radius:4px}
+pre{background:#1c1c1e;color:#f2efe9;padding:14px;border-radius:8px;overflow-x:auto;margin:12px 0;white-space:pre-wrap}
+pre code{background:none;color:inherit}
+nav#TOC{background:#fff;border:1px solid #e4e1da;border-radius:10px;padding:14px 20px;margin:20px 0;font-size:14px}
+</style>
+</head>
+<body>
+<nav id="TOC" role="doc-toc">
+<ul>
+<li><a href="#place-every-ad-where-locals-actually-live" id="toc-place-every-ad-where-locals-actually-live">Place every ad where
+locals actually live</a>
+<ul>
+<li><a href="#native-language-originals-beat-dubs-by-about-3x-on-recall-so-plan-versions-before-the-script" id="toc-native-language-originals-beat-dubs-by-about-3x-on-recall-so-plan-versions-before-the-script">Native-language
+originals beat dubs by about 3x on recall, so plan versions before the
+script</a></li>
+<li><a href="#north-india-is-a-dozen-home-languages-under-one-hindi-label" id="toc-north-india-is-a-dozen-home-languages-under-one-hindi-label">North
+India is a dozen home languages under one “Hindi” label</a></li>
+<li><a href="#south-india-is-four-language-markets-with-one-live-fault-line-hindi" id="toc-south-india-is-four-language-markets-with-one-live-fault-line-hindi">South
+India is four language markets with one live fault line, Hindi</a></li>
+<li><a href="#west-and-central-india-puts-marathi-on-the-wall-and-gujarati-in-the-kitchen" id="toc-west-and-central-india-puts-marathi-on-the-wall-and-gujarati-in-the-kitchen">West
+and Central India puts Marathi on the wall and Gujarati in the
+kitchen</a></li>
+<li><a href="#east-and-northeast-india-reward-precision-and-punish-the-generic-northeast" id="toc-east-and-northeast-india-reward-precision-and-punish-the-generic-northeast">East
+and Northeast India reward precision and punish the generic
+“Northeast”</a></li>
+<li><a href="#bharat-is-55-of-internet-users-so-tier-is-a-casting-and-set-decision-not-a-budget-tier" id="toc-bharat-is-55-of-internet-users-so-tier-is-a-casting-and-set-decision-not-a-budget-tier">Bharat
+is 55% of internet users, so tier is a casting and set decision, not a
+budget tier</a></li>
+<li><a href="#the-monsoon-reaches-kerala-five-weeks-before-it-covers-india-so-stagger-weather-and-festival-cuts" id="toc-the-monsoon-reaches-kerala-five-weeks-before-it-covers-india-so-stagger-weather-and-festival-cuts">The
+monsoon reaches Kerala five weeks before it covers India, so stagger
+weather and festival cuts</a></li>
+<li><a href="#maps-scripts-and-signboards-carry-legal-and-physical-risk" id="toc-maps-scripts-and-signboards-carry-legal-and-physical-risk">Maps,
+scripts and signboards carry legal and physical risk</a></li>
+<li><a href="#abroad-family-first-indian-creative-transfers-to-the-gulf-and-southeast-asia-but-needs-most-re-tuning-for-the-uk-and-us" id="toc-abroad-family-first-indian-creative-transfers-to-the-gulf-and-southeast-asia-but-needs-most-re-tuning-for-the-uk-and-us">Abroad,
+family-first Indian creative transfers to the Gulf and Southeast Asia,
+but needs most re-tuning for the UK and US</a></li>
+<li><a href="#geography-lock-the-checklist-a-skill-runs-before-scripting" id="toc-geography-lock-the-checklist-a-skill-runs-before-scripting">Geography
+lock: the checklist a skill runs before scripting</a></li>
+<li><a href="#conclusion" id="toc-conclusion">Conclusion</a></li>
+</ul></li>
+</ul>
+</nav>
+<h1 id="place-every-ad-where-locals-actually-live">Place every ad where
+locals actually live</h1>
+<p>An Indian ad reads as “ours” when its language, season, street and
+ritual all point to one specific place, and it reads as an outsider’s
+work the moment any of them points somewhere generic. The strongest
+evidence for this is a NielsenIQ test for Disney Star, in which ads
+originally shot in the viewer’s language earned <strong>about 3x the
+top-of-mind recall</strong> of dubbed ads and beat them on likeability,
+relevance and intent to act. Among dubs, only celebrity-led ones were
+recalled at all (<a href="https://dev.impactonnet.com/more-from-impact/original-ads-outperform-dubbed-ads-nielseniq-7919.html">Impact</a>).
+The market makes this the default rather than a niche, because
+<strong>98% of India’s 886 million internet users</strong> go online in
+Indic languages and <strong>55% are rural</strong> (<a href="https://www.business-standard.com/india-news/india-to-exceed-900mn-internet-users-by-2025-125011600669_1.html">Business
+Standard</a>). Geography also changes the calendar. The monsoon reaches
+Kerala around 1 June but covers the whole country only by about 8 July
+(<a href="https://mausam.imd.gov.in/backend/assets/press_release_pdf/IMD_Press_release_new_onset_and_withdrawal_dates%28Final%29.pdf">IMD</a>),
+and Chennai’s main rains come in October to December (<a href="https://mausam.imd.gov.in/chennai/mcdata/ne_monsoon_2025.pdf">IMD
+Chennai</a>). One harvest window goes by five names. And geography
+carries legal and physical risk: an incorrect India map is a criminal
+matter, Karnataka now mandates 60% Kannada on signboards, and in 2025
+Mumbai activists blackened Hindi billboards. The backlash pattern is
+consistent across regions. Locals punish outsiders who flatten them (the
+“Madrasi”, the “Northeast” aesthetic, Bhojpuri as a punchline) and
+reward work that takes one ritual, one dialect and one household
+seriously. The hard numbers are thin. Beyond NielsenIQ, most uplift
+figures are brand anecdotes or vendor claims, and most scene detail
+below is practitioner knowledge, tagged <strong>[UNVERIFIED]</strong>
+for a native reviewer to confirm. This report extends <em>Realistic ad
+writing and craft</em>, which covered insight, Hinglish, sound, props,
+skin lighting and the 2020–21 festive backlash cases. Here the question
+is where the scene is set, and how to make the people who live there
+recognise it.</p>
+<h2 id="native-language-originals-beat-dubs-by-about-3x-on-recall-so-plan-versions-before-the-script">Native-language
+originals beat dubs by about 3x on recall, so plan versions before the
+script</h2>
+<p>The localisation evidence points in one direction, but its strength
+varies. The best independent-ish study is the NielsenIQ reel of 48 TV
+ads (25 dubbed, 23 shot in the native language). Originals won on every
+measure, and <strong>51% of people who liked an ad said it was because
+it was in their language</strong> (<a href="https://dev.impactonnet.com/more-from-impact/original-ads-outperform-dubbed-ads-nielseniq-7919.html">Impact</a>).
+Read it with care: a broadcaster that sells regional inventory
+commissioned it, and it does not disclose sample size or languages.
+Performance anecdotes agree. <strong>Policybazaar got 18% lower cost per
+lead</strong> and 11% more clicks from local-language ads than from
+English ones (<a href="https://thinkwithgoogle.com/intl/en-apac/consumer-insights/consumer-trends/speak-my-language-how-local-language-messaging-can-help-brands-offer-richer-experiences">Think
+with Google</a>), though that page now redirects and its date is
+unconfirmed. An older independent test by Ozone Media found regional ads
+up to 30% better than English. It also found the one durable exception:
+<strong>financial services, where English held up</strong> (<a href="https://www.exchange4media.com/digital-news/regional-language-ads-outperform-english-ads-online-41517.html">exchange4media</a>).
+Trade claims of “25–30% higher conversion” and “2x engagement” circulate
+without a named method and should not be quoted as fact (<a href="https://www.exchange4media.com/advertising-news/do-regional-ads-deliver-better-returns-than-pan-india-campaigns-147721.html">exchange4media</a>).
+One statistic is often misused: IAMAI–Kantar’s <strong>57% preference
+for vernacular content applies to urban users</strong>, not all users
+(<a href="https://www.business-standard.com/india-news/use-of-indian-languages-key-for-increasing-internet-access-in-india-report-124031000395_1.html">Business
+Standard</a>).</p>
+<p>Language preference is not uniform, and this changes how many
+versions a brief needs. IAMAI–Kantar groups <strong>Gujarati, Marathi
+and Bengali as “low conversion” languages</strong>: many speakers browse
+mainly in Hindi or English. Tamil, Telugu and Malayalam speakers are far
+more likely to stay in their own language (<a href="https://www.iamai.in/sites/default/files/research/Kantar_%20IAMAI%20report_2024_.pdf">IAMAI–Kantar
+2024</a>). Viewing is also concentrated in home states. In Hotstar’s
+2019 data, <strong>about 80% of Tamil and Telugu viewing came from those
+states</strong>, against 35% of Bengali viewing from outside Bengal (<a href="https://india.entrepreneur.com/news-and-trends/over-40-video-content-is-consumed-in-regional-language/343653">Entrepreneur
+India</a>). The practical consequences follow. A Chennai or Hyderabad
+edit must be fully native. A Mumbai, Ahmedabad or Kolkata digital edit
+can often run bilingual, with Hindi or English carrying the dialogue and
+the regional language carrying signage, supers and the emotional line.
+Pure regional work is reserved for festival films and TV.</p>
+<p>Industry practice has moved the same way. The old model of shooting a
+Mumbai Hindi film and dubbing it for the South is giving way to
+regionally developed ideas and regional creators (<a href="https://www.exchange4media.com/festive-season-news/the-end-of-dubbed-festive-ads-brands-embrace-hyperlocal-storytelling-regional-creators-156953.html">exchange4media</a>).
+Parle-G now makes separate state festival films with local writers,
+talent and music. Its media mix has shifted from about 70–75% TV and 5%
+digital to roughly 35–40% each (<a href="https://www.afaqs.com/marketing/from-pan-india-to-many-indias-why-parle-g-is-creating-ads-locally-11726394">afaqs</a>).
+Thums Up set the two-film template: Salman Khan or Shah Rukh Khan
+nationally, Mahesh Babu and later Vijay Deverakonda for a South-specific
+cut of the same idea (<a href="https://www.campaignindia.in/video/thums-up-gets-all-new-star-cast-and-tagline/416129">Campaign
+India</a>; <a href="https://www.coca-cola.com/in/en/media-center/vijay-deverakonda-action-packed-stunts-in-thumsup-campaign">Coca-Cola
+India</a>). The template has a limit: Mahesh Babu’s ads were wasted on
+Mumbai and Delhi viewers, who did not recognise him (<a href="https://www.afaqs.com/news/advertising/33554_thums-up-from-taste-the-thunder-to-live-the-thunder">afaqs</a>).
+Regional remakes can add <strong>up to 100% to production cost</strong>
+(<a href="https://www.afaqs.com/news/advertising/27648_special-national-brands-with-regional-tongue">afaqs</a>),
+and that cost line is exactly what AI generation removes.</p>
+<p>Dubbing fails in a specific way, beyond the recall gap: it carries
+the source culture’s jokes into a culture that hears them differently.
+Sprite’s 2023 Nawazuddin Siddiqui ad was fine in Hindi. Its Bengali dub
+turned a ghee idiom into a joke implying Bengalis are lazy. A Calcutta
+High Court lawyer filed a petition, and Sprite <strong>withdrew only the
+Bengali version and apologised in Bengali</strong> (<a href="https://www.businesstoday.in/latest/trends/story/sprite-in-trouble-calcutta-hc-advocate-files-complaint-against-beverage-brand-nawazuddin-siddiqui-for-offending-bengali-community-378876-2023-04-26">Business
+Today</a>). AI lip-sync narrows the cost gap. Cadbury’s 2021 “Shah Rukh
+Khan-My-Ad” generated SRK’s face and voice naming local stores by pin
+code (<a href="https://www.wpp.com/en/case-studies/ogilvy-and-wavemaker-notjustacadburyad">WPP</a>),
+and Amazon India used NeuralGarage to lip-sync ads into seven languages
+(<a href="https://www.afaqs.com/news/mktg/amazon-india-collaborates-with-neuralgarage-to-implement-generative-ai-for-multilingual-lipsync-of-dialogues-in-advertising">afaqs</a>).
+But some global speech models have <strong>transcription error rates
+above 55% in Indian languages</strong> and miss proverbs (<a href="https://www.exchange4media.com/digital-news/is-indias-language-challenge-exposing-the-next-big-gap-in-ai-advertising-153061.html">exchange4media</a>).
+Since 20 February 2026, India’s amended IT Rules have required prominent
+labels on synthetically generated content (<a href="https://www.businesstoday.in/technology/story/govt-tightens-rules-on-ai-generated-content-mandates-labels-and-faster-takedowns-515505-2026-02-10">Business
+Today</a>).</p>
+<p>The decision rule that follows is a ladder. Write natively and
+re-generate the scene (cast, set, language) for large, culturally
+distinct markets where the brand is building salience: Tamil Nadu,
+Andhra Pradesh and Telangana, Kerala, Karnataka, West Bengal and usually
+Maharashtra. Use AI dubbing with lip-sync plus a native-speaker
+transcreation pass for always-on performance variants and long-tail
+languages, and never translate a joke literally. Use burned-in captions
+alone only for test cells. A sensible version budget (a practitioner
+heuristic, not a measured optimum) has three tiers. Hindi and
+English/Hinglish are always made. Tamil, Telugu, Kannada, Malayalam,
+Bengali and Marathi are added when the South or East matters, giving 6–8
+versions. Gujarati, Punjabi, Odia and Assamese are added only where the
+category is strong. Meta’s Multi-Language Ads can carry several language
+versions in one ad and needs exactly one default version (<a href="https://developers.facebook.com/docs/marketing-api/multi-language-ads">Meta
+for Developers</a>). It keys off interface language, though, and many
+Indians run an English or Hindi interface while watching regional
+content, so state geo-targeting is often the better proxy. Burned-in
+captions must use the correct script (Devanagari for Hindi and Marathi,
+Gurmukhi, and the Tamil, Telugu, Kannada, Malayalam, Bengali–Assamese,
+Gujarati and Odia scripts) in fonts that render conjuncts, because most
+mobile video plays muted.</p>
+<h2 id="north-india-is-a-dozen-home-languages-under-one-hindi-label">North
+India is a dozen home languages under one “Hindi” label</h2>
+<p>What looks like one Hindi market is several. The 1971 census folded
+Bhojpuri (<strong>about 5.05 crore speakers</strong>), Rajasthani (about
+2.58 crore) and the Pahari group under Hindi. <strong>About 12 crore of
+2011’s roughly 53 crore “Hindi speakers”</strong> actually speak
+languages still seeking recognition (<a href="https://www.outlookindia.com/national/how-grouping-of-languages-inflated-number-of-hindi-speakers-news-195648">Outlook
+India</a>). Script in plain Bollywood Hindi sounds written in Mumbai.
+Light, respectful dialect colouring sounds local. Dialect used as the
+punchline gets read as contempt. Cadbury Fuse (c. 2018) cut from “grace,
+elegance” to a frantic chase set to a Bhojpuri song. Newslaundry argued
+that this cast Bhojpuri as the uncouth contrast, in the same month an
+actor apologised for calling a Bhojpuri line a “latrine feeling” (<a href="https://www.newslaundry.com/amp/story/2018%2F02%2F06%2Fsidharth-malhotra-latrine-bhojpuri-cadbury-fuse-ad-cultural-ignorance">Newslaundry</a>).
+Bihar’s identity politics are live. A Delhi comic faced an FIR and
+apologised for Chhath jokes (<a href="https://theprint.in/india/the-jokes-on-him-delhi-comic-faces-fir-after-chhath-remarks-on-women-spark-bihar-backlash/3109028/">ThePrint</a>),
+and a politician’s “copy-paste” Chhath greeting was attacked for having
+no connection to Bihar’s traditions (<a href="https://www.deccanherald.com/amp/story/india%2Frahuls-copy-paste-chhath-puja-greeting-triggers-row-bjp-says-no-connection-with-bihars-traditions-3776876">Deccan
+Herald</a>). Chhath is now a growth occasion for national brands from
+skincare to scooters, and Plum worked with the Bihari creator “Wonder
+Biharan” (<a href="https://www.exchange4media.com/festive-season-news/from-skincare-to-scooters-how-brands-are-embracing-chhath-puja-this-year-160248.html">exchange4media</a>).
+That makes ritual accuracy commercial, not just polite.</p>
+<p>The settings are less urban than a Delhi-based writer assumes. In
+Census 2011, <strong>Himachal was 10.0% urban, Bihar 11.3%, Uttar
+Pradesh 22.3% and Rajasthan 24.9%</strong>, against Punjab at 37.5% and
+31.2% nationally (<a href="https://www.mha.gov.in/MHA1/Par2017/pdfs/par2013-pdfs/ls-070513/6458.pdf">MHA</a>;
+<a href="https://worldstats.io/states-of/india/rankings/urbanisation">worldstats.io</a>).
+So the default “small-town North India” frame for UP, Bihar and HP
+should be semi-rural. Dress is a political object, too. A Haryana
+government magazine captioned a veiled woman as “the identity of my
+Haryana”. Wrestlers Geeta Phogat and Sakshi Malik objected, and the
+state suspended several magazines (<a href="https://www.business-standard.com/article/pti-stories/haryana-govt-magazine-praises-veil-sparks-row-117062800226_1.html">Business
+Standard/PTI</a>). The ghunghat can be one woman’s choice in one scene,
+never a regional default. Kashmir has its own record. OLX was criticised
+in 2015 for “bearded, skull-capped, pheran-clad” Kashmiris shown as
+subordinates (<a href="https://kashmirpost.org/2015/08/why-kashmir-hates-the-new-olx-ad/">Kashmir
+Post</a>), and a hosiery brand angered viewers by casting Kashmiris as
+thieves (<a href="https://madhyamamonline.com/india/kashmiris-being-portrayed-as-thieves-say-netizens-in-reply-to-a-leading-indian-hosiery-brands-advertisement-605292">Madhyamam</a>).
+“Sardar jokes” were serious enough to reach the Supreme Court, which in
+2017 declined to issue guidelines (<a href="https://scroll.in/latest/828736/scroll_in">Scroll</a>). Caste is
+the cross-regional landmine: Zomato pulled its “Kachra” ad and ASCI
+removed a Kent RO ad as casteist and classist (<a href="https://www.thequint.com/opinion/zomato-ad-kachra-lagaan-caste-marketing-teaching-moment">The
+Quint</a>; <a href="https://www.huffingtonpost.in/entry/kent-ro-casteist-ad-atta-maker_in_5ece38bdc5b6643beb936cee">HuffPost
+India</a>).</p>
+<p>The work that landed borrowed the region’s own pop culture rather
+than an outsider’s view of it. Fevicol’s “Bus” won a Cannes Silver in
+2002 with an overloaded rural bus on a bad desert road and no voiceover.
+Its realism came from the specific road, crowd and props, not costume
+(<a href="https://www.storyboard18.com/advertising/when-fevicol-bus-ad-stuck-its-way-to-a-silver-lion-at-cannes-2002-71860.htm">Storyboard18</a>).
+Punjab is the North’s most mature regional ad market. Mahindra Tractors
+revived Sukhbir’s “Oh Ho Ho Ho” with Parmish Verma for Punjab farmers
+(<a href="https://www.medianews4u.com/mahindra-tractors-launches-duniya-vich-ikko-lalkaar-campaign-in-punjab-with-sukhbir-singh-and-parmish-verma/">Medianews4u</a>),
+Mountain Dew ran a Punjabi campaign with Guru Randhawa (<a href="https://indiantelevision.com/mam/mountain-dew-guru-randhawa-launches-campaign-darr-nu-dara/">IndianTelevision</a>),
+and Jagbani built a “Maa Boli Punjabi” language-pride campaign (<a href="https://www.exchange4media.com/media-print-news/jagbani-celebrates-36-years-by-honouring-maa-boli-punjabi-with-its-signature-campaign-56797.html">exchange4media</a>).
+Haryanvi and Bhojpuri music are white space. Renuka Panwar’s “52 Gaj Ka
+Daman” passed <strong>1 billion YouTube views</strong> (<a href="https://www.tribuneindia.com/news/haryana/haryanvi-singer-renuka-panwar-opens-up-on-her-song-crossing-1-bn-views-278527">Tribune</a>),
+and Medusa Beverages made an original Haryanvi music video in 2026 (<a href="https://indiantelevision.com/iworld/medusa-beverages-celebrates-haryana-with-original-haryanvi-music-video-campaign/">IndianTelevision</a>).
+Haryana has cracked down on gun-glorifying songs, though, so brands
+should borrow the music grammar and leave out the gun imagery (<a href="https://theprint.in/feature/lathis-replacing-guns-in-haryana-music-videos-crackdown-is-bringing-tamer-lyrics-now/2632850">ThePrint</a>).
+Karva Chauth remains the riskiest North Indian festival for
+reinterpretation: Dabur withdrew its same-sex Karva Chauth ad in 2021
+(<a href="https://scroll.in/latest/1008577/scroll_in">Scroll</a>).</p>
+<p>The scene palette below is practitioner knowledge, not sourced
+catalogue data. Every cell is <strong>[UNVERIFIED]</strong> and needs a
+native check.</p>
+<table>
+<colgroup>
+<col style="width: 20%" />
+<col style="width: 20%" />
+<col style="width: 20%" />
+<col style="width: 20%" />
+<col style="width: 20%" />
+</colgroup>
+<thead>
+<tr>
+<th>State / sub-region</th>
+<th>Speech cues [UNVERIFIED]</th>
+<th>Homes, streets, transport [UNVERIFIED]</th>
+<th>Occasion dress and food [UNVERIFIED]</th>
+<th>Light and season [UNVERIFIED]</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Delhi NCR</td>
+<td>Hinglish; Punjabi loanwords (“paaji”, “chal koi na”); “bhaiya” to
+drivers; Gurugram far more English</td>
+<td>DDA flats with coolers in windows; builder floors with marble stairs
+and a car half on the pavement; Gurugram towers with Blinkit riders at
+the gate; Metro, CNG autos, e-rickshaws</td>
+<td>Chole-bhature, winter gajar halwa, shakarkandi carts in fog; Nov–Feb
+farmhouse weddings with baraat and ghodi</td>
+<td>Dec–Jan fog and smog, mufflers, angithi; Apr–Jun harsh white light
+at 45°C+</td>
+</tr>
+<tr>
+<td>Punjab</td>
+<td>Gurmukhi on signage (AI garbles it, so fix in post); “Sat Sri Akal”,
+“Bebe”, “Puttar”</td>
+<td>Doaba kothis with sculpted water tanks; tubewell kotha; tractors,
+Thars, Bullets</td>
+<td>Saag-makki, lassi, langar seated in rows; Lohri bonfire with revri;
+phulkari, chooda</td>
+<td>Mustard Jan–Feb, golden wheat by Baisakhi in April</td>
+</tr>
+<tr>
+<td>Haryana</td>
+<td>Haryanvi “ke haal se?”, “Ram Ram”, “Tau/Tai”; blunt read as
+honest</td>
+<td>Brick village homes with baithak and charpai; Murrah buffalo;
+Roadways buses; Gurugram is a separate world</td>
+<td>Daaman and odhni on older women, jeans on young; Teej swings and
+ghewar</td>
+<td>Monsoon Teej green</td>
+</tr>
+<tr>
+<td>Uttar Pradesh</td>
+<td>Khari Boli (west), Braj (“Radhe Radhe”), Awadhi Lucknow “aap”,
+Bhojpuri (east); never cast a Lucknow character with Bhojpuri
+speech</td>
+<td>Pucca homes with rebar waiting for the next floor; Varanasi ghats;
+cane-piled tractor trolleys; e-rickshaws, Splendor bikes</td>
+<td>Chikankari; kachori-sabzi, galouti kebab; Dev Deepawali</td>
+<td>Winter cane season; dusk aarti lamp light</td>
+</tr>
+<tr>
+<td>Bihar</td>
+<td>Bhojpuri, Maithili, Magahi kept distinct; “Pranam” to elders</td>
+<td>Gangetic plain, ponds, litchi orchards; Patna coaching-hub signage;
+crowded homecoming trains</td>
+<td>Litti-chokha, sattu, thekua; Chhath: waist-deep at sunrise and
+sunset, soop baskets, no shoes at the ghat</td>
+<td>Oct–Nov Chhath light on water</td>
+</tr>
+<tr>
+<td>Rajasthan</td>
+<td>“Khamma Ghani”, “-sa” honorifics; Marwari vs Mewari vs
+Dhundhari</td>
+<td>Mud-plastered homes with mandana art; Shekhawati havelis; jeeps and
+overloaded buses; camels only in rural or tourist contexts</td>
+<td>Safa colour varies by region and occasion; dal-baati-churma, ghewar
+at Teej</td>
+<td>Hard, dusty, high-contrast light</td>
+</tr>
+<tr>
+<td>Himachal / Uttarakhand</td>
+<td>Pahari dialects; Garhwali and Kumaoni are distinct cultures</td>
+<td>Kath-kuni stone-and-wood homes, slate roofs, apple crates, HRTC
+buses on hairpins; shared Sumo taxis</td>
+<td>Kinnauri topi, pattu shawl; siddu, dham; Harela, Phool Dei</td>
+<td>Snow Dec–Feb; monsoon landslides</td>
+</tr>
+<tr>
+<td>J&amp;K / Ladakh</td>
+<td>Kashmiri, Dogri, Ladakhi; “Julley”</td>
+<td>Green or red tin roofs, chinars red in Oct–Nov; whitewashed Ladakhi
+homes with fodder on the roof</td>
+<td>Pheran with modern details (phone, jeans underneath); noon chai,
+wazwan</td>
+<td>Thin, hard Ladakh light, deep blue sky</td>
+</tr>
+</tbody>
+</table>
+<p>The craft rule for the North is to show the self-image each state
+celebrates, and to avoid the outsider version of it. Positive
+self-images include Punjabi generosity and <em>chardi kala</em>
+(resilient optimism), Haryanvi wrestling and army grit, the Bihari UPSC
+aspirant and Chhath homecoming, Rajasthani hospitality, and pahadi army
+families. The outsider versions are the loud or drunk Sardar, the Bihari
+as the only migrant labourer, the Haryanvi goon, and Kashmir as a
+scenery prop. These pairings are [UNVERIFIED] synthesis of the cited
+cases above. Farm-protest imagery from 2020–21 should stay out of Punjab
+and Haryana farmer scenes.</p>
+<h2 id="south-india-is-four-language-markets-with-one-live-fault-line-hindi">South
+India is four language markets with one live fault line, Hindi</h2>
+<p>The South is four language markets plus Deccani Hyderabad, not one.
+Census 2011 counts <strong>8.11 crore Telugu, 6.90 crore Tamil, 4.37
+crore Kannada and 3.48 crore Malayalam speakers</strong> (<a href="https://www.thenewsminute.com/article/what-india-speaks-south-indian-languages-are-growing-not-fast-hindi-83823">The
+News Minute</a>). The fastest route to backlash is a Hindi-first script,
+or one “Madrasi” figure standing in for all of them. The fault line is
+now partly law. Karnataka’s February 2024 amendment requires <strong>60%
+Kannada on business signboards</strong>, with fines of ₹5,000–20,000 and
+licence cancellation (<a href="https://www.deccanherald.com/amp/story/india%2Fkarnataka%2F60-kannada-signage-bill-tabled-2893291">Deccan
+Herald</a>). Any Bengaluru street or store frame must therefore show
+Kannada-dominant signs to look real. In Tamil Nadu, Hindi words on
+public signs were defaced in February 2025 (<a href="https://www.businesstoday.in/india/story/big-blow-to-tn-brand-mohandas-pai-blasts-stalin-govt-over-hindi-sign-defacement-466009-2025-02-26">Business
+Today</a>). October 2025 reports of a bill restricting Hindi hoardings
+conflict on whether a bill ever existed (<a href="https://www.businesstoday.in/bt-tv/video/tamil-nadus-hindi-ban-bill-sparks-political-storm-govt-puts-move-on-hold-498545-2025-10-16">Business
+Today</a>). Even packaging is contested: FSSAI withdrew its order to
+print “Dahi” on curd packs in March 2023 after Tamil Nadu and Karnataka
+objected (<a href="https://indialegallive.com/magazine/dahi-curd-fssai-language-fracas-karnataka-tamil-nadu-nandini-aavin/">India
+Legal</a>). Local brands double as identity symbols. Amul’s Bengaluru
+entry in April 2023 triggered “Save Nandini, Boycott Amul”, and the
+city’s hotels association pledged to use only Nandini (<a href="https://www.deccanherald.com/state/explained-what-is-the-amul-vs-pride-of-karnataka-nandini-row-1208179.html">Deccan
+Herald</a>). A storyline in which an outsider brand “replaces” Aavin,
+Milma or Nandini is a political act.</p>
+<p>The reference case for handling this fault line is Cadbury Dairy
+Milk’s March 2025 Ogilvy film. A Chennai woman who has moved north
+admits “My Hindi. Thoda. Thoda.” to her neighbours, meets some side-eye,
+and is welcomed with chocolate. Released mid-dispute over Hindi
+imposition, it was <strong>praised in both North and South</strong> (<a href="https://theprint.in/feature/vigyapanti/new-cadbury-ad-has-fresh-take-on-the-language-debate-both-north-and-south-are-impressed/2548853">ThePrint</a>;
+<a href="https://www.businesstoday.in/latest/trends/story/new-cadbury-dairy-milk-ad-on-north-south-language-gap-has-internet-just-loving-it-watch-here-467850-2025-03-13">Business
+Today</a>). ThePrint noted that a sister ad “fell flat”, so the theme
+alone is not enough; the kindness of the execution did the work. The
+opposite pattern is film stereotyping. <em>Param Sundari</em>’s 2025
+trailer was attacked by Malayali viewers for jasmine gajras, exaggerated
+English and “broken Malayalam” (<a href="https://www.onmanorama.com/entertainment/entertainment-news/2025/08/23/param-sundari-movie-row-cultural-representation-bollywood-south-industries.amp.html">Onmanorama</a>).
+The <em>Padosan</em>-to-<em>Chennai Express</em> lineage of curd rice,
+lungi dance and “aiyyo” accents is well documented (<a href="https://www.outlookindia.com/art-entertainment/padosan-to-param-sundari-the-offensive-south-indian-stereotype-refuses-to-die-in-bollywood">Outlook</a>).
+Inside Tamil Nadu there is a second trap. Titan’s 2019 “Namma Tamil
+Nadu” collection was attacked under #BoycottTitan for passing off
+<strong>Brahminical traditions as Tamil culture</strong> (<a href="https://www.exchange4media.com/marketing-news/titan-ad-faces-backlash-boycotttitan-takes-over-twitter-101313.html">exchange4media</a>).
+Agraharam streets, the madisar saree and the sacred thread are one
+community’s imagery, not the state’s.</p>
+<p>Season is where generic South creative most often goes wrong.
+<strong>Tamil Nadu and Puducherry get about 48% of their annual rain
+from the October–December northeast monsoon</strong>, and November is as
+wet as October (<a href="https://mausam.imd.gov.in/chennai/mcdata/ne_monsoon_2025.pdf">IMD
+Chennai</a>). A Chennai rain scene belongs in November, while Kerala and
+coastal Karnataka are wet from June. Festivals are the largest regional
+ad windows. Onam 2025 ad spend in Kerala was projected above
+<strong>₹1,100 crore</strong>, up 15–20%, with digital at about 45% (<a href="https://www.exchange4media.com/marketing-news/onam-2025-ad-spends-in-kerala-to-cross-rs-1100-crore-digital-to-grabs-45-share-146767.html">exchange4media</a>).
+National brands are shifting to Malayalam-first storytelling, with the
+Gulf diaspora built into the plan (<a href="https://www.exchange4media.com/festive-season-news/the-pan-india-playbook-why-are-national-brands-joining-the-onam-sadya-146864.html">exchange4media</a>).
+Onam runs before the Ganesh–Navratri–Diwali cluster and gives an early
+read on festive demand (<a href="https://www.exchange4media.com/festive-season-news/onam-2026-media-agencies-reveal-the-fomo-fuelling-keralas-festive-ad-boom-157635.html">exchange4media</a>).
+Telugu-first work from ITC Aashirvaad and Freedom Oil, and Tanishq’s
+multi-language southern festive films, show the format spreading (<a href="https://www.exchange4media.com/advertising-news/do-regional-ads-deliver-better-returns-than-pan-india-campaigns-147721.html">exchange4media</a>).
+Colourism is sharper here than elsewhere, because most people are not
+fair: Tamil actresses are trolled for dark skin while dark-skinned male
+heroes are accepted (<a href="https://www.filmcompanion.in/features/tamil-features/the-un-fair-battle-a-probe-into-kollywoods-colourism-problem-aishwarya-rajesh-nimisha-sajayan-rajinikanth-jigarthanda-doublex">Film
+Companion</a>). Casting light-skinned North Indian models as “local”
+leads is a giveaway.</p>
+<p>Every cell below is <strong>[UNVERIFIED]</strong> practitioner
+knowledge for a location scout and native writer to confirm.</p>
+<table>
+<colgroup>
+<col style="width: 20%" />
+<col style="width: 20%" />
+<col style="width: 20%" />
+<col style="width: 20%" />
+<col style="width: 20%" />
+</colgroup>
+<thead>
+<tr>
+<th>State</th>
+<th>Speech cues [UNVERIFIED]</th>
+<th>Homes, streets, transport [UNVERIFIED]</th>
+<th>Occasion dress and food [UNVERIFIED]</th>
+<th>Festival and light [UNVERIFIED]</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Tamil Nadu</td>
+<td>Anna/akka/thambi, “Saapteengala?”; Chennai “Madras bashai” differs
+from Kongu “-nga” and Madurai; Tanglish, never Hinglish</td>
+<td>Grilled balcony, steel almirah, fan always on, front-step kolam;
+Chettinad mansions; share autos, MTC buses, Metro</td>
+<td>Veshti with shirt for festivals; Kanjeevaram for weddings only;
+filter coffee poured from height; banana-leaf meals; Dindigul or Ambur
+biryani</td>
+<td>Pongal mid-Jan (pot boils over, sugarcane); Deepavali at dawn with
+oil bath; Margazhi kolams Dec–Jan; white harsh sun</td>
+</tr>
+<tr>
+<td>Kerala</td>
+<td>Chetta/chechi, mone/mole; Thrissur, Malabar and Travancore dialects
+distinct; Manglish</td>
+<td>Two-storey “Gulf-money” homes with tile roofs and laterite walls;
+KSRTC and loudly named private buses; Kochi water metro; churches and
+mosques as common as temples</td>
+<td>Kasavu set-mundu at Onam; mundu folded to the knee; puttu-kadala,
+appam-stew, chayakada tea</td>
+<td>Onam Aug–Sep (pookalam, sadhya); Vishu mid-April; green, wet,
+diffused light from June</td>
+</tr>
+<tr>
+<td>Karnataka</td>
+<td>“Guru”, “maga”, “swalpa adjust maadi”; coastal Tulu, Konkani and
+Beary</td>
+<td>Kannada-dominant signs (law); gated Whitefield apartments, darshini
+standing restaurants, Namma Metro, Silk Board traffic; red-tile coastal
+homes</td>
+<td>Mysore silk; masala dosa, bisi bele bath, ragi mudde, filter
+coffee</td>
+<td>Ugadi, Mysuru Dasara, Rajyotsava 1 Nov in red and yellow; mild
+evening showers</td>
+</tr>
+<tr>
+<td>Andhra Pradesh</td>
+<td>“-garu” honorific; Godavari, Coastal and Rayalaseema dialects; never
+make one accent the comic one</td>
+<td>Godavari paddy and coconut; Vizag beach; tonsured heads after
+Tirupati</td>
+<td>Pochampally, half-saree on festival days only; gongura, avakaya
+season</td>
+<td>Sankranti is the biggest: muggulu, decorated bulls, kites,
+homecoming</td>
+</tr>
+<tr>
+<td>Telangana / Hyderabad</td>
+<td>Deccani “nakko”, “baigan”, which is not Delhi Hindi</td>
+<td>Charminar, Irani cafés with Osmania biscuits; HITEC City glass; tank
+villages</td>
+<td>Burqa or abaya in the old city; dum biryani; haleem in Ramzan</td>
+<td>Bathukamma Sep–Oct, Bonalu Jul–Aug; hot, dry summers</td>
+</tr>
+</tbody>
+</table>
+<h2 id="west-and-central-india-puts-marathi-on-the-wall-and-gujarati-in-the-kitchen">West
+and Central India puts Marathi on the wall and Gujarati in the
+kitchen</h2>
+<p>Mumbai is the region’s legal-and-physical risk zone. Its language
+shares are contested, with Marathi put at 42–45% and Hindi at 20–30%
+depending on the source (<a href="https://swarajyamag.com/amp/story/politics/class-interests-and-geographic-limits-why-maharashtras-language-politics-isnt-like-the-souths">Swarajya</a>;
+<a href="https://www.milestoneloc.com/top-languages-spoken-in-mumbai">Milestone
+Localization</a>). The politics are not contested. In 2025, <strong>MNS
+workers blackened a Hindi advertisement at Andheri Metro
+station</strong> and demanded Marathi-only ads at Maharashtra metro
+stations (<a href="https://www.lokmattimes.com/mumbai/mumbai-mns-workers-protest-at-andheri-metro-station-damage-billboard-demand-only-marathi-ads-a475">Lokmat
+Times</a>). They protested at PVR Inox in Vashi over a chatbot ad that
+listed languages but left out Marathi (<a href="https://www.freepressjournal.in/mumbai/navi-mumbai-news-mns-protests-at-vashi-pvr-inox-over-disrespect-to-marathi-language">Free
+Press Journal</a>). A Gujarati-only BJP signboard in Navi Mumbai was
+replaced with Marathi after protest (<a href="https://www.freepressjournal.in/mumbai/insult-to-marathi-bjp-office-in-navi-mumbai-faces-backlash-over-gujarati-signage-later-replaced">Free
+Press Journal</a>). The low-risk default is bilingual copy, which Mother
+Dairy’s 2025 Ogilvy OOH modelled: “Maa jaisa khayal, Aai jaisi Mumbaai”
+(<a href="https://www.afaqs.com/news/advertising/mother-dairy-celebrates-mumbais-nurturing-spirit-with-aai-jaisi-mumbai-campaign-9074498">afaqs</a>).
+Newslaundry adds that “Marathi asmita” politics is concentrated in
+Mumbai, and that Vidarbha and Marathwada have different concerns (<a href="https://www.newslaundry.com/2025/07/10/politics-of-marathi-asmita-skips-half-of-maharashtra">Newslaundry</a>).
+The Mumbai rule should not be applied to Nagpur by default.</p>
+<p>Festivals are the localisation lever here, and the best work starts
+in the regional language. <strong>Parle-G conceived its 2024 Ganesh
+Chaturthi film in Marathi</strong>, then released four more languages
+(<a href="https://www.afaqs.com/news/advertising/parle-gs-ganesh-chaturthi-film-celebrates-long-standing-traditions-with-a-fresh-perspective">afaqs</a>).
+CaratLane set a 2025 Marathi proposal story at Ganpati (<a href="https://www.mediainfoline.com/advertising/caratlanes-film-bappancha-ashirwaad-celebrates-the-beauty-of-commitment-with-a-marathi-twist">Mediainfoline</a>),
+and Maruti Suzuki Arena bought about 1,000 spots across 10 Marathi
+channels for the festival (<a href="https://www.afaqs.com/news/advertising/maruti-suzuki-arena-spends-rs-10cr-on-tv-and-rs-8cr-on-ott-digital-for-its-vernacular-push">afaqs</a>).
+Gujarat’s Navratri is so crowded that trade press runs headlines like
+“<strong>Not another garba ad</strong>”. The campaigns that stood out
+found an inside joke: boAt had Falguni Pathak smash a speaker, and
+Swiggy Instamart played on her annual Navratri resurfacing (<a href="https://bestmediainfo.com/ad-craft/not-another-garba-ad-navratri-campaigns-that-found-a-different-beat-12673951">BestMediaInfo</a>).
+Most “Gujarati” Navratri work is still Hindi with Gujarati cues. The
+clearest Gujarati-language TVC found was Maruti Celerio in 2015 (<a href="https://bestmediainfo.com/2015/9/maruti-suzuki-celerio-taps-the-festival-fervour-in-gujarat">BestMediaInfo</a>),
+which leaves the field open. Gujarat Tourism’s “Khushboo Gujarat Ki” is
+the region’s proof that pride sells to locals as much as to visitors.
+Business Standard reported that it <strong>lured Gujaratis more than
+others</strong> (<a href="https://business-standard.com/article/current-affairs/khushboo-gujarat-ki-lures-gujaratis-more-than-others-116073000188_1.html">Business
+Standard</a>). MP Tourism’s long Ogilvy run (“MP Ajab Hai”, with a
+jingle by MP-native actor Raghubir Yadav) shows the same use of local
+voice (<a href="https://www.storyboard18.com/quantum-brief/throwback-tourism-advertising-and-mp-ajab-hai-storytelling-in-silhouette-3915.htm">Storyboard18</a>).</p>
+<p>The region’s other backlash triggers are image and caricature. Goa’s
+tourism minister wants “more sports and spirituality, less ruckus” (<a href="https://skift.com/2025/02/25/goas-tourism-minister-wants-a-new-image-more-sports-and-spirituality-less-ruckus/">Skift</a>),
+and Goans complain of influencer shoots outside their Portuguese-era
+homes (<a href="https://www.heraldgoa.in/cafe/the-changing-hues-of-tourism-in-goa-have-a-lot-to-do-with-social-media/118122">Herald
+Goa</a>). A party-and-bikini Goa is a tourist’s Goa. Tribal communities
+in MP, Chhattisgarh and Maharashtra are routinely exoticised.
+Non-Adivasi media sensationalise the Bhil festival Bhagoria as a “love
+market” (<a href="https://www.newslaundry.com/2021/05/08/how-non-adivasi-journalists-trivialise-and-misrepresent-adivasi-culture">Newslaundry</a>),
+and Coca-Cola’s commercial use of Warli art was criticised (<a href="https://aliran.com/civil-society-voices/kala-cola">Aliran</a>).
+Tribal dress needs a named community and consent, never generic “jungle”
+costume. Indore offers documented specificity: Sarafa Bazaar turns from
+jewellers by day to food stalls until about 2 a.m., and poha-jalebi is
+the morning ritual (<a href="https://foodfoundation.org.uk/sites/default/files/2022-04/FOOD%20CITIES%202022_Indore.pdf">Food
+Foundation</a>; <a href="https://thefederal.com/category/features/indore-madhya-pradesh-street-food-hub-poha-cuisine-sarafa-bazaar-chaat-195138">The
+Federal</a>).</p>
+<p>Every cell below is <strong>[UNVERIFIED]</strong> general knowledge
+for a local consultant to check.</p>
+<table>
+<colgroup>
+<col style="width: 20%" />
+<col style="width: 20%" />
+<col style="width: 20%" />
+<col style="width: 20%" />
+<col style="width: 20%" />
+</colgroup>
+<thead>
+<tr>
+<th>Place</th>
+<th>Speech cues [UNVERIFIED]</th>
+<th>Homes, streets, transport [UNVERIFIED]</th>
+<th>Occasion dress and food [UNVERIFIED]</th>
+<th>Festival and light [UNVERIFIED]</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Mumbai</td>
+<td>One or two Bambaiya words (“bole toh”, “jhakaas”), not full tapori;
+a Marathi address term (“Aai”, “Dada”, “Kaku”) signals respect</td>
+<td>Chawl corridor beside its redevelopment tower; suburban CHS flat
+with shoe rack, surname nameplate and watchman; AC local trains, Metro
+Lines 2A/7/3, electric red BEST buses; the Premier Padmini kaali-peeli
+(retired 2023) reads as nostalgia</td>
+<td>Nauvari only for Padwa, weddings and processions; vada pav, cutting
+chai, faral at Diwali</td>
+<td>Ganeshotsav Aug–Sep with shadu-clay idols; Jun–Sep monsoon haze and
+waterlogged subways</td>
+</tr>
+<tr>
+<td>Pune / rest of Maharashtra</td>
+<td>Puneri precision, Varhadi in Vidarbha, Malvani in Konkan</td>
+<td>Activa riders with scarves; Peth wadas; Konkan laterite and
+Mangalore tiles; Vidarbha cotton fields (do not aestheticise farmer
+distress)</td>
+<td>Paithani, green bangles; misal, puran poli, saoji</td>
+<td>Gudi Padwa gudi at the window; Pandharpur wari; Nagpur 45°C
+summer</td>
+</tr>
+<tr>
+<td>Gujarat</td>
+<td>“Kem cho”, “-ben”/“-bhai” suffixes, “Jai Shri Krishna”; Kathiyawadi,
+Surti and Kutchi differ</td>
+<td>Ahmedabad pols with chabutro bird-feeder; the indoor swing (hichko);
+Kutch bhunga huts; BRTS</td>
+<td>Seedha-pallu saree on elders, chaniya choli at Navratri; thali with
+sweet dal, farsan; many homes vegetarian, Jain homes skip root
+vegetables; no alcohol in a home (prohibition state)</td>
+<td>Uttarayan 14 Jan rooftop kites (“kaipo che”); Bestu Varas greeting
+“Saal Mubarak”; dry, bright, dusty light</td>
+</tr>
+<tr>
+<td>Goa</td>
+<td>Konkani in Devanagari, Romi Konkani for Catholics; “susegad” is a
+self-description, resented from outsiders</td>
+<td>Balcão porches, oyster-shell windows, ochre and blue walls;
+scooters, the “pilot” motorcycle taxi; poee bread from the poder’s
+bicycle</td>
+<td>Western dress for Catholic Goans; fish-curry-rice with kokum</td>
+<td>Ganesh Chaturthi matoli canopies, Christmas, São João on 24
+June</td>
+</tr>
+<tr>
+<td>MP / Chhattisgarh</td>
+<td>Malwi “bhiya”, Bundeli; “Jai Johar” as the Chhattisgarh
+greeting</td>
+<td>Indore e-rickshaws and “cleanest city” signage; Malwa mud homes with
+mandana; Bastar haats</td>
+<td>Poha-jalebi, dal bafla; chila, bore-baasi</td>
+<td>Bastar Dussehra (75 days, tribal-run); Hareli and Pola farm
+festivals</td>
+</tr>
+</tbody>
+</table>
+<h2 id="east-and-northeast-india-reward-precision-and-punish-the-generic-northeast">East
+and Northeast India reward precision and punish the generic
+“Northeast”</h2>
+<p>The East’s languages are big blocs (about <strong>97 million Bengali,
+37.5 million Odia and 15.3 million Assamese speakers</strong>), and next
+to them sit dozens of smaller community languages in the Northeast (<a href="https://en.wikipedia.org/wiki/List_of_languages_by_number_of_native_speakers_in_India">Census
+2011 tables via Wikipedia</a>). Language accuracy is the most visible
+authenticity signal. Netflix’s “Cherrapunji Ki Diwali” (2022) was
+attacked for <strong>formal “sudh” Hindi narration, no Khasi singer, and
+a mistranslated Khasi song</strong>, and the Khasi Students’ Union
+condemned it (<a href="https://www.thequint.com/neon/social-buzz/north-eastern-netizens-call-out-netflix-diwali-ad-for-misrepresentation-cherrapunji-ki-diwali-houseful-waali-diwali">The
+Quint</a>; <a href="https://www.indiatodayne.in/meghalaya/story/meghalaya-khasi-students-union-condemns-netflix-advertisement-cherrapunji-ki-diwali-wrong-presentation-state-462008-2022-10-23">India
+Today NE</a>). It was also a festival error: Sohra is largely Christian
+(<a href="https://www.eastmojo.com/meghalaya/2022/10/23/meghalaya-cherrapunji-ki-diwali-netflix-ad-slammed-over-cultural-appropriation/">EastMojo</a>).
+The agency still claimed 130M+ views (<a href="https://lovethework.com/work-awards/campaigns/cherrapunji-ki-diwali-diwali-in-cherrapunji-the-worlds-wettest-place-1491404">Spikes
+Asia</a>), so reach and resentment can co-exist. In Nagaland, Mizoram
+and Meghalaya, a Christmas scene is more truthful than a Diwali one.</p>
+<p>The East’s backlash cases share a pattern: outsiders policing local
+custom. In 2018, <strong>Fortune’s Bengali “Pet Pujo” ad showed fish and
+mutton at Durga Puja</strong>. A Hindu group objected that it clashed
+with Navratri fasting, and Fortune apologised. Bengalis then protested
+the apology, because meat at Puja is normal in Bengal, and Fortune later
+said it was “very wrong to confuse Durga Puja with Navaratri” (<a href="https://www.thequint.com/news/india/fortune-foods-ad-durga-puja">The
+Quint</a>; <a href="https://www.dnaindia.com/india/report-durga-puja-fortune-foods-issues-fresh-statement-on-non-veg-ad-says-apology-for-one-is-not-an-insult-for-other-2675214">DNA</a>).
+Backing down can cost more than the original complaint. Iconography is
+policed too: in 2026 the West Bengal CM apologised for a government ad
+showing an <strong>11-armed Durga</strong> (<a href="https://theprint.in/politics/bengal-cm-suvendu-apologises-after-govt-ad-with-11-armed-durga-sparks-political-slugfest/3036181/">ThePrint</a>).
+AI image models routinely get deity arm counts and attributes wrong, so
+this needs a check. Northeast representation sits on top of documented
+racism. The Bezbaruah Committee, set up after Nido Tania’s 2014 killing,
+recorded slurs such as “chinky” and “momos” (<a href="https://en.wikipedia.org/wiki/Racism_against_Northeast_Indians">Wikipedia</a>),
+and an Ogilvy creative reported clients asking agencies <strong>not to
+cast Northeast faces</strong> (<a href="https://scroll.in/article/667254/scroll_in">Scroll</a>). The ads
+that answered it, Brooke Bond Red Label’s #Unstereotype and Sony KBC’s
+“Kohima” promo, put the stereotype on the outsider (<a href="https://www.exchange4media.com/advertising-news/brooke-bond-red-labels-digital-campaign-shatters-stereotyping-of-northeast-residents-94266.html">exchange4media</a>;
+<a href="https://www.afaqs.com/news/advertising/41368_kbc-kohima-winning-hearts">afaqs</a>).</p>
+<p>Visual shorthand is ageing out of date as well. Kolkata’s
+<strong>yellow Ambassador taxis are being phased out</strong> under a
+15-year age limit, with the state saying about 4,500 of some 7,000 would
+go before the end of 2025 (<a href="https://scmp.com/lifestyle/travel-leisure/article/3299086/why-are-kolkatas-yellow-taxis-disappearing-death-knell-hindustan-ambassador-india">SCMP</a>).
+Yellow WagonRs are replacing them (<a href="https://www.outlooktraveller.com/experiences/culture/after-trams-will-kolkatas-iconic-yellow-ambassador-taxi-ride-into-the-sunset">Outlook
+Traveller</a>). An Ambassador or tram in a “today” scene now signals
+deliberate nostalgia. The regional work that landed was built by local
+teams on one ritual moment. Examples include Parle-G’s Bihu film with
+Assamese actor Partha Hazarika (<a href="https://www.afaqs.com/marketing/from-pan-india-to-many-indias-why-parle-g-is-creating-ads-locally-11726394">afaqs</a>),
+Sohum Shoppe’s mother asking if her son will be home for Bihu (<a href="https://m.guwahatiplus.com/article/bihu-is-about-belonging-sohum-shoppes-campaign-celebrates-what-matters-most/38716">Guwahati
+Plus</a>), Rollick’s #AddaJomeJabe for Puja (<a href="https://archive.adgully.com/feast-from-the-east-rollick-ice-cream-blends-humour-with-nostalgia-to-evoke-pujo-spirit-151166.html">Adgully</a>),
+and Sunrise Spices’ AI filter dressing users in mekhela chador and
+gamosa (<a href="https://www.socialsamosa.com/indian-social-media-case-studies/how-sunrise-spices-rekindled-assam-bihu-spirit-9048855">Social
+Samosa</a>). Odisha has made a food into a public occasion: Pakhala
+Dibasa (20 March) is government-promoted and creator-driven (<a href="https://odishabytes.com/odisha-celebrates-pakhala-dibasa-aroma-of-our-soil-pride-of-traditions-says-cm-majhi/">OdishaBytes</a>).
+Northeast creators are an under-priced channel. A May 2026 KlugKlug
+report found engagement rates such as <strong>15.28% for Martin
+Irengbam</strong>, and said brands are “asleep at the wheel” (<a href="https://www.buzzincontent.com/insight/northeast-influencers-are-turning-smaller-audiences-into-stronger-engagement-11851300">BuzzInContent</a>).</p>
+<p>Every cell below is <strong>[UNVERIFIED]</strong> for native-speaker
+and community checks. Tribe-specific dress in particular must not be
+mixed.</p>
+<table>
+<colgroup>
+<col style="width: 20%" />
+<col style="width: 20%" />
+<col style="width: 20%" />
+<col style="width: 20%" />
+<col style="width: 20%" />
+</colgroup>
+<thead>
+<tr>
+<th>Place</th>
+<th>Speech cues [UNVERIFIED]</th>
+<th>Homes, streets, transport [UNVERIFIED]</th>
+<th>Occasion dress and food [UNVERIFIED]</th>
+<th>Festival and light [UNVERIFIED]</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Kolkata / Bengal</td>
+<td>“-da”/“-di” suffixes, “boudi”, “ki khobor?”; transcreate every
+joke</td>
+<td>North Kolkata bonedi bari with rowak for adda; South Kolkata
+apartments and para clubs; New Town towers; Metro, Hooghly ferries,
+yellow WagonRs</td>
+<td>Laal-paar saree and shakha-pola at Ashtami; maachh-bhaat, phuchka,
+bhaanr tea, nolen gur in winter</td>
+<td>Mahalaya dawn radio, dhaak, sindoor khela; Poila Baisakh mid-April;
+hazy humid light</td>
+</tr>
+<tr>
+<td>Odisha</td>
+<td>“Nani”, “bhauja”, “kana khabar?”</td>
+<td>Mud walls with white jhoti art, tulasi chaura; Puri, Cuttack</td>
+<td>Sambalpuri ikat; pakhala with fried fish, chhena poda</td>
+<td>Rath Yatra Jun–Jul; Raja Parba swings in June</td>
+</tr>
+<tr>
+<td>Assam</td>
+<td>“Baideu”, “bhal ne?”</td>
+<td>Assam-type tin-roofed timber homes; tea gardens; Brahmaputra
+ferries</td>
+<td>Mekhela chador in muga or paat; gamosa as gift and headband; masor
+tenga, pitha</td>
+<td>Rongali Bihu April, Magh Bihu January (meji, uruka)</td>
+</tr>
+<tr>
+<td>NE hill states</td>
+<td>English plus mother tongue; Nagamese as Naga link language;
+Hindi-heavy dialogue reads as mainland imposition</td>
+<td>Shillong pine and tin roofs; Aizawl houses stacked on ridges; Kohima
+terraces</td>
+<td>Tribe-specific shawls (never mixed); jainsem, puan, phanek;
+K-fashion streetwear on youth</td>
+<td>Christmas biggest in Nagaland, Mizoram, Meghalaya; Hornbill 1–10
+Dec; early sunrise and dark by 5–6 p.m.</td>
+</tr>
+<tr>
+<td>Sikkim / Arunachal</td>
+<td>Nepali street lingua franca; “dai”, “didi”</td>
+<td>Gangtok MG Marg, prayer flags, Tawang, Ziro terraces</td>
+<td>Bakhu, daura-suruwal; thukpa, momo</td>
+<td>Losar Feb–Mar</td>
+</tr>
+</tbody>
+</table>
+<p>Manipur needs particular care. Since May 2023, any Manipur-set work
+must avoid signalling one side of the Meitei–Kuki-Zo conflict
+[UNVERIFIED: no ad-specific guidance found].</p>
+<h2 id="bharat-is-55-of-internet-users-so-tier-is-a-casting-and-set-decision-not-a-budget-tier">Bharat
+is 55% of internet users, so tier is a casting and set decision, not a
+budget tier</h2>
+<p>Rural India has <strong>488 million internet users, 55% of the
+total</strong> (<a href="https://www.storyboard18.com/digital/surge-in-indic-language-adoption-leads-to-55-surge-in-rural-internet-users-53632.htm">Storyboard18</a>).
+The mass audience for most categories therefore lives in tier-2, tier-3
+and rural settings, and an ad that only knows metro apartments is aimed
+at a minority. The practitioner critique is that “India vs Bharat”
+coding lets marketers believe “rustic for one, slick for the other” is
+enough. The real test is whether the ad respects the audience’s
+intelligence (<a href="https://www.socialsamosa.com/guest-post/comfort-false-divide-11727495">Social
+Samosa</a>). Many creatives carry a “borrowed picture” of Kerala or
+Punjab taken from cinema (<a href="https://www.exchange4media.com/marketing-news/are-brands-finally-taking-regional-creativity-seriously-158829.html">exchange4media</a>).
+Indian ads show <strong>3% ethnic diversity against a 19% global average
+and 4% skin-tone variation against 27%</strong> (<a href="https://www.socialsamosa.com/experts-speak/is-advertising-keeping-pace-changing-indian-middle-class-9626640">Social
+Samosa</a>), so the default AI cast is already narrower than the
+country. In small towns, one vendor anecdote suggests a distant rich
+celebrity can signal “expensive, not sold here” while a local face
+signals availability (<a href="https://www.mgid.com/blog/how-indian-advertisers-can-reach-tier-2-and-tier-3-audiences-more-effectively">MGID</a>).
+Brands now move <strong>30–35% of influencer budgets beyond the
+metros</strong> (<a href="https://www.outlookbusiness.com/industry/small-cities-serious-money-indias-influencer-economy-moves-beyond-the-metros">Outlook
+Business</a>).</p>
+<p>No study maps which visual cues tier-2 and tier-3 viewers read as
+“us”. The table below is craft synthesis, <strong>[UNVERIFIED]</strong>
+throughout.</p>
+<table>
+<colgroup>
+<col style="width: 20%" />
+<col style="width: 20%" />
+<col style="width: 20%" />
+<col style="width: 20%" />
+<col style="width: 20%" />
+</colgroup>
+<thead>
+<tr>
+<th>Tier</th>
+<th>Homes and streets [UNVERIFIED]</th>
+<th>Movement and commerce [UNVERIFIED]</th>
+<th>Language register [UNVERIFIED]</th>
+<th>Condescension traps [UNVERIFIED]</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Metro</td>
+<td>Gated high-rise or compact modular flat; cafés, malls</td>
+<td>Metro rail, app cabs, quick-commerce riders, UPI on apps</td>
+<td>English/Hinglish or the local metro mix (Tanglish, Kannada-English,
+Bengali-English)</td>
+<td>Treating the metro as “India”</td>
+</tr>
+<tr>
+<td>Tier-2 (Indore, Lucknow, Coimbatore, Nagpur, Surat, Kochi)</td>
+<td>Independent house or low-rise flat, joint family; local market
+beside new branded outlets</td>
+<td>Scooters, family car, e-rickshaws</td>
+<td>Regional language first, English nouns</td>
+<td>Making the “upgrade” the joke</td>
+</tr>
+<tr>
+<td>Tier-3 / small town</td>
+<td>Pucca homes with a ground-floor shop, terrace, courtyard</td>
+<td>Kirana with dense sachet walls, UPI QR and soundbox, bikes and
+autos</td>
+<td>Regional language and dialect</td>
+<td>Exaggerated “rustic” accents</td>
+</tr>
+<tr>
+<td>Rural</td>
+<td>Agrarian rhythm, haat, cattle, shared smartphone</td>
+<td>Tractors, buses and shared jeeps; trusted shopkeeper, teacher,
+sarpanch</td>
+<td>Dialect, local proverbs</td>
+<td>Poverty set-dressing; villager as learner who needs the city
+expert</td>
+</tr>
+</tbody>
+</table>
+<p>The working rule is to make the small-town character the competent
+one, to cast locally, and to dress the set with real local brands and
+shops rather than generic props. In festive films, the strongest
+emotional story in this geography is migration and homecoming. Bihari
+families return by crowded train for Chhath, Andhra workers go home from
+the cities for Sankranti, Assamese sons are called home for Bihu, and
+Kerala’s Gulf workers come home for Onam. Each is documented in the
+regional cases above.</p>
+<h2 id="the-monsoon-reaches-kerala-five-weeks-before-it-covers-india-so-stagger-weather-and-festival-cuts">The
+monsoon reaches Kerala five weeks before it covers India, so stagger
+weather and festival cuts</h2>
+<p>India has no single season, and national “summer” or “rainy day”
+creative is wrong somewhere on the day it launches. IMD’s normals put
+<strong>Kerala onset on 1 June, full-country coverage by 8 July, and
+withdrawal from about 17 September to 15 October</strong> (<a href="https://mausam.imd.gov.in/backend/assets/press_release_pdf/IMD_Press_release_new_onset_and_withdrawal_dates%28Final%29.pdf">IMD</a>).
+Actual years vary. In 2025 onset came on 24 May, the earliest since 2009
+(<a href="https://www.business-standard.com/amp/india-news/india-monsoon-2025-kerala-onset-imd-forecast-rainfall-125052400509_1.html">Business
+Standard</a>). In 2026 it came on 4 June, with full coverage by 9 July
+and withdrawal beginning 19 September (<a href="https://mausam.imd.gov.in/Forecast/marquee_data/Salient_Features_SW_MONSOON%20_2026_30_sep.pdf">IMD
+2026</a>). Tamil Nadu runs on the other monsoon, wettest in October and
+November. The craft consequence is that May–June can be peak loo heat in
+Delhi and Nagpur and rain in Kochi and Mangaluru in the same week.
+Weather should be geo-split, and rain-dependent outdoor media now needs
+contingency plans: rain-hit Durga Puja and Ganesh Chaturthi in 2025
+pushed agencies to plan digital-first (<a href="https://www.campaignindia.in/article/monsoon-rains-force-brands-to-rethink-festive-advertising/505040">Campaign
+India</a>). Real cold (woollens, fog, breath in the air) belongs to the
+North and Northeast. The South and the coastal West have no winter
+imagery to use.</p>
+<p>Festival geography has a repeating structure: the same astronomical
+window under different names, foods and rituals. The mid-January harvest
+window is Lohri on 13 January in Punjab, Makar Sankranti and Uttarayan
+kites in Gujarat, Pongal in Tamil Nadu, Sankranti in Andhra and
+Karnataka, Magh Bihu in Assam and Poush Sankranti in Bengal. The
+mid-April new-year window is Baisakhi, Bohag Bihu, Puthandu, Vishu and
+Pohela Boishakh, with Ugadi and Gudi Padwa often in late March or April.
+The Navratri dates read as garba in Gujarat, pandal-hopping in Bengal,
+Golu in Tamil Nadu, Mysuru Dasara and Bathukamma in Telangana. Diwali
+morning in Tamil Nadu (oil bath, crackers at dawn) differs from the
+North’s evening Lakshmi puja, and Bengal holds Kali Puja that night.
+These mappings are cultural synthesis drawn from the regional notes. A
+single “Happy Sankranti” cut flattens five markets. A secondary 2026
+calendar lists Pongal 15 January, Onam 26 August, Ganesh Chaturthi 14
+September, Durga Puja 16–20 October and Diwali 8 November (<a href="https://coresight.com/research/key-festivals-and-holidays-for-promotional-campaigns-in-india-in-2026-calendar/">Coresight</a>).
+Lunar dates shift every year and vary by region, and Eid can fall on
+different days in Kerala and the North, so the skill should verify each
+date against a state panchang or official holiday list, never a travel
+calendar. Festive production starts months early (Bikaji begins product
+planning around March), so the geography lock has to happen at brief
+stage, not at edit (<a href="https://www.socialsamosa.com/experts-speak/india-festive-campaigns-planned-advance-12239036">Social
+Samosa</a>).</p>
+<h2 id="maps-scripts-and-signboards-carry-legal-and-physical-risk">Maps,
+scripts and signboards carry legal and physical risk</h2>
+<p>The highest-<em>legal</em>-risk geographic error is the India
+outline. The Criminal Law Amendment Act 1961, amended in 1990, penalises
+publishing maps of India that do not conform to Survey of India maps,
+with <strong>up to six months’ imprisonment, a fine, or both</strong> as
+secondary sources describe it (<a href="https://www.mondaq.com/india/publishing/812872/maps-in-publications-permissions-restrictions-and-legal-consequences">Mondaq</a>;
+<a href="https://future.indiankanoon.org/doc/258943/">Indian
+Kanoon</a>). The exact sub-section text still needs legal confirmation.
+The 2016 draft Geospatial Bill, with its seven-year and ₹100-crore
+penalties, does not appear to have been enacted and should not be cited
+(<a href="https://amp.scroll.in/latest/804183/scroll_in">Scroll</a>).
+Enforcement is real. Police filed an FIR against Twitter in 2021 over a
+map placing J&amp;K and Ladakh outside India (<a href="https://www.upi.com/Top_News/World-News/2021/06/29/India-police-file-crime-report-over-Twitter-Indias-distorted-Kashmir-map/4111624989778/">UPI</a>).
+WhatsApp apologised after a minister said “use correct map of India if
+you want to continue working” (<a href="https://scroll.in/latest/1040940/scroll_in">Scroll</a>). Byju’s,
+Olio Stories and Nepal Airlines (2026) all issued apologies or
+clarifications (<a href="https://www.freepressjournal.in/amp/education/byjus-map-shows-jk-parts-as-part-of-azad-kashmir-and-aksai-chin-faces-backlash">Free
+Press Journal</a>; <a href="https://www.indiatvnews.com/news/world/nepal-airlines-shows-jammu-and-kashmir-as-part-of-pakistan-in-network-map-issues-apology-after-backlash-latest-updates-2026-04-30-1039459">India
+TV</a>). Global stock libraries and AI image models default to
+“disputed” dotted lines, which is exactly the illegal version. The rule
+for an AI studio is never to generate an India map. If the idea needs
+one, composite the official Survey of India outline in post, with all of
+J&amp;K and Ladakh (including PoK and Aksai Chin) and Arunachal shown as
+Indian, and the northern border never cropped or stylised. The Flag Code
+also limits commercial use of the tricolour. That rule comes from
+background knowledge, not a source checked this session, so legal must
+clear any flag use.</p>
+<p>Language risk is now partly physical. Karnataka’s signboard law, the
+MNS’s blackened billboards, Tamil Nadu’s defaced Hindi signs and the
+Navi Mumbai signboard row all show that <strong>the wrong script on a
+wall is a vandalism and PR risk, not a tone issue</strong>. The
+language-script mistakes to block are predictable and mostly anticipated
+rather than documented: Hindi supers in a Tamil or Kannada edit;
+Hindi-only Mumbai OOH; Bengali and Assamese confused (similar scripts,
+different languages and politics); Telugu and Kannada glyphs swapped
+(they look alike to outsiders); Tamil text in a Telugu ad; and Kerala
+and Tamil scenes sharing visuals, mundu for veshti or puttu for idli. AI
+models garble Indic scripts, so all on-screen regional text should be
+composited, never generated. Bengaluru frames must show Kannada-dominant
+signs. Mumbai frames need visible Marathi.</p>
+<h2 id="abroad-family-first-indian-creative-transfers-to-the-gulf-and-southeast-asia-but-needs-most-re-tuning-for-the-uk-and-us">Abroad,
+family-first Indian creative transfers to the Gulf and Southeast Asia,
+but needs most re-tuning for the UK and US</h2>
+<p>Cross-cultural adaptation helps on average, but not reliably. A
+meta-analysis of about 120 comparisons calls cultural-value adaptation
+“<strong>effective, but not dependable</strong>” (<a href="https://sage.cnpereading.com/doi/10.1177/23294884231199088">SAGE</a>).
+Thirty years of standardisation-versus-adaptation reviews find that
+outcomes depend on fit, not on either extreme (<a href="https://eprints.whiterose.ac.uk/170999/1/Manuscript_Performance%20consequences%20of%20marketing%20standardizationadaptation.pdf">White
+Rose</a>). Treat market rules as hypotheses to A/B test. Hofstede scores
+show the distance. Indonesia (power distance 78, individualism 14),
+Thailand (64/20) and India (77/48) sit close together; the UK (35/89)
+and US (40/91) sit at the other pole (<a href="https://ils.unc.edu/courses/2013_spring/inls285_001/materials/hofstede-s-cultural-attitudes-research-cultural-dimensions.pdf">UNC
+table</a>). An Indian studio’s default of family, elders, belonging and
+indirect storytelling therefore travels naturally to the GCC and
+Southeast Asia. It needs the most work for the UK and US, which expect
+self-expression, clear claims and proof.</p>
+<p>The GCC now regulates social advertising directly. Saudi GCAM
+requires the Mawthooq influencer licence (<a href="https://www.clydeco.com/en/insights/2022/09/new-social-media-requirements-for-saudi-arabia">Clyde
+&amp; Co</a>), and its September 2025 rules added clothing guidelines
+“to uphold cultural values and maintain public modesty” (<a href="https://www.khaleejtimes.com/world/gulf/no-bullying-misleading-content-saudi-authority-issues-new-media-regulations?amp=1">Khaleej
+Times</a>). The UAE’s 2025 media content standards carry fines reported
+at AED 1–2 million (<a href="https://gulfnews.com/uae/uae-media-law-media-must-follow-20-key-standards-to-avoid-fines-of-up-to-dh1m-1.500157204">Gulf
+News</a>), and its July 2025 Advertiser Permit, with a displayed permit
+number, is required for individuals posting ads (<a href="https://www.tamimi.com/law-update/technology-edition/articles/uae-introduces-mandatory-advertiser-permit-for-content-creators/">Al
+Tamimi</a>). Ramadan is the peak. MENA users watch <strong>63% more
+online video</strong> in Ramadan, and Google advises building around
+suhoor, iftar preparation and iftar itself (<a href="https://business.google.com/en-all/think/consumer-insights/creative-ramadan-2024-video-marketing-strategies/">Think
+with Google</a>). We Are Social’s pitfalls list warns against passive
+greetings, stereotyped “super mums” and one long video copy-pasted
+across platforms, which saw views fall from 12M+ to 1–2M (<a href="https://wearesocial.com/uk/?p=11502">We Are Social</a>). Vendors
+advise Khaleeji dialect for consumer and youth work and MSA for finance
+and health, because MSA voiceover “sounds cold” (<a href="https://translated.com/resources/arabic-dialect-localization-choices">Translated</a>).
+The GCC also contains an Indian market: <strong>about 4.5 million
+Indians in the UAE, more than 1 million of them from Kerala</strong> (<a href="https://gulfnews.com/uae/shopping-rush-picks-up-across-uae-ahead-of-onam-celebrations-1.500650756">Gulf
+News</a>). LuLu’s Onam sadya pre-booking and Tanishq’s “India Wali
+Diwali” for “Indians missing home” show that Malayalam and Tamil
+diaspora cuts belong in the plan (<a href="https://campaignme.com/tanishq-brings-india-wali-diwali-to-life-for-indians-missing-home-across-the-globe/">Campaign
+ME</a>). The GCC scene defaults are well established but were not
+verified against primary rule texts this session, so they are
+<strong>[UNVERIFIED]</strong>: shoulders and knees covered, no alcohol,
+pork, dating or romantic contact, no mosques or Quranic text as decor,
+no dogs indoors, right hand for food and money, and no thumbs-up. The
+thumbs-up is documented as obscene in Iran and Afghanistan (<a href="https://matadornetwork.com/read/hand-signs-meaning/">Matador</a>).</p>
+<p>Southeast Asia rewards story before brand. Thai Life Insurance’s
+“Unsung Hero” (Ogilvy, 2014) won multiple Cannes Lions with a long run
+of everyday kindness and the brand held to the end (<a href="https://www.thedrum.com/news/2022/06/14/world-s-best-ads-ever-16-thai-life-pulls-heartstrings-with-unsung-hero">The
+Drum</a>), although commentators note weak recall of product detail (<a href="https://www.marketingmonk.so/p/unsung-hero-campaign-by-thai-life-insurance">Marketing
+Monk</a>). Indonesia regulates through the self-regulatory EPI code,
+with halal assurance under Law 33/2014 and certification deadlines for
+some categories extended to October 2028 (<a href="https://avia.org/wp-content/uploads/2024/11/Indonesia-2024-Advertising-Matrix_Final.pdf">AVIA</a>).
+Malaysian scholarship flags gaps in dress-code rules framed through
+Islamic norms (<a href="https://www.ukm.my/jcil/wp-content/uploads/2023/06/4-Nurul-Najihah-Norhoneydayatie-2023.pdf">UKM</a>).
+Singapore’s SCAP is self-regulatory but has teeth: ASAS has ruled
+against greenwashing and an unhealthily thin model (<a href="https://insightplus.bakermckenzie.com/bm/intellectual-property/singapore-advertising-standards-watchdog-finds-company-in-breach-of-advertising-code-for-greenwashing">Baker
+McKenzie</a>). The practical defaults, which are
+<strong>[UNVERIFIED]</strong> inferences, are hijab-wearing talent and
+halal marks for Malay-Muslim targeting, Chinese New Year and Deepavali
+variants for multi-ethnic Malaysia and Singapore, multiracial casting in
+Singapore, and no casual Buddha imagery or monarchy jokes in
+Thailand.</p>
+<p>The UK and US punish different things. UK CAP rule 4.9 bans harmful
+gender stereotypes even in jokes. Philadelphia’s ad showing two dads
+leaving a baby on a sushi conveyor was among the first banned (<a href="https://www.fieldfisher.com/en/services/franchising/franchise-commercial-law-blog/first-bans-for-ads-breaking-uk-gender-stereotyping-rules">Fieldfisher</a>).
+Since <strong>5 January 2026</strong>, identifiable less-healthy food
+and drink cannot appear in paid online ads in the UK at any time.
+Brand-only creative is exempt (<a href="https://www.gov.uk/government/news/landmark-junk-food-ad-ban-to-protect-kids-health">GOV.UK</a>;
+<a href="https://www.asa.org.uk/news/new-rules-and-guidance-for-less-healthy-food-and-drink-advertising.html">ASA</a>).
+Neither country has a blanket legal AI-label rule. The UK ASA requires
+disclosure where leaving it out would mislead (<a href="https://www.asa.org.uk/news/disclosure-of-ai-in-advertising-striking-the-balance-between-creativity-and-responsibility.html">ASA</a>),
+and the US FTC treats AI “customers” under its deception and endorsement
+rules (<a href="https://www.loeb.com/en/insights/passle/2026/08/aigenerated-advertising-when-is-disclosure-required-and-when-is-it-not-enough">Loeb
+&amp; Loeb</a>). Meta adds an “AI info” label next to “Sponsored” on ads
+with photorealistic AI humans (<a href="https://www.meta.com/en-gb/help/artificial-intelligence/355108217670024/">Meta
+Help</a>). Two blunders frame the rule for humour abroad. Dolce &amp;
+Gabbana’s 2018 “chopsticks” videos cost it a Shanghai show and retail
+listings, and H&amp;M’s “coolest monkey” hoodie closed stores in South
+Africa (<a href="https://www.bloomberg.com/news/articles/2018-11-22/dolce-gabbana-china-shows-ad-industry-blunders-know-no-borders">Bloomberg</a>;
+<a href="https://business-standard.com/article/companies/d-g-h-m-pepsi-more-racist-ads-show-tone-deaf-marketing-knows-no-border-118112300068_1.html">Business
+Standard</a>). Humour about a culture has to come from inside it. That
+is the same rule that governs Bhojpuri, Bengali and “Madrasi” jokes at
+home.</p>
+<h2 id="geography-lock-the-checklist-a-skill-runs-before-scripting">Geography
+lock: the checklist a skill runs before scripting</h2>
+<p>The lock turns everything above into fields that must be filled
+before a single line of dialogue is written. A blank field blocks
+scripting. An [UNVERIFIED] cue may be used only after a native reviewer
+has signed it off. The design principle is the glocal split from the
+international evidence, which matches the Thums Up and Parle-G practice.
+The brand kit stays fixed: logo, colour, sonic logo, end card, product
+hero shot and core proposition. Everything that signals place is
+re-derived per market.</p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr>
+<th>Gate</th>
+<th>What the skill must set</th>
+<th>Fail or escalate when</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1. Region</td>
+<td>Country → state → sub-region (e.g. “Bihar, Mithila, Darbhanga”;
+“Maharashtra, Konkan”; “Kerala, Malabar”). One place per film</td>
+<td>The brief says “South India”, “Northeast” or “North India” without a
+state; two states’ cues in one frame</td>
+</tr>
+<tr>
+<td>2. City tier</td>
+<td>Metro / tier-2 / tier-3 / rural, with home type, street, transport
+and shop drawn from that tier</td>
+<td>Metro set dressing for a mass-market product; poverty dressing; the
+small-town character is the joke or the learner</td>
+</tr>
+<tr>
+<td>3. Language and register</td>
+<td>Script language, dialect, code-mix (Tanglish ≠ Hinglish), address
+terms, on-screen script and font; version tier (original / AI dub with
+transcreation / captions only); Meta default-language version</td>
+<td>Hindi supers in TN/KA edits; Hindi-only Mumbai OOH; dialect used as
+the punchline; literal translation of a joke; AI-generated Indic text
+left uncorrected</td>
+</tr>
+<tr>
+<td>4. Season and date</td>
+<td>Flight dates per state; monsoon phase (SW from about 1 June in
+Kerala, full-country by about 8 July; NE in TN Oct–Dec); festival name,
+date and ritual checked against an official state calendar; sunrise and
+sunset times for the location</td>
+<td>National “rain” or “summer” creative; one “Sankranti” cut for five
+states; a Diwali scene in a Christian-majority hill state; Navratri food
+rules applied to Durga Puja</td>
+</tr>
+<tr>
+<td>5. Local cues</td>
+<td>Three to five specific cues per frame (home, street, transport,
+dress tied to an occasion, food), current-year-correct (no Ambassador or
+Padmini taxi “today” unless the film is about nostalgia) and with no
+tourist icons standing in for daily life</td>
+<td>Every cue is a cliché (jasmine, camel, shikara, gamosa on everyone);
+tribe-specific dress mixed or uncredited; Brahmin-coded imagery standing
+in for “Tamil”</td>
+</tr>
+<tr>
+<td>6. Risk flags</td>
+<td>Map (none generated; Survey of India outline composited only); flag
+(legal clearance); deity iconography (arm count, attributes); religion
+plus romance plus festival; caste markers; local-champion brands
+(Nandini, Aavin, Milma); colourism in casting; Northeast racial tropes;
+abroad: GCC modesty, gestures and Ramadan dayparts, halal, UK LHF
+identifiability, FTC/ASA AI-endorser rules, India IT Rules AI label</td>
+<td>Any flag hit routes to human review with the specific risk named,
+not silent softening</td>
+</tr>
+<tr>
+<td>7. Native reviewer</td>
+<td>Named reviewer from the target state, fluent in the target dialect,
+signs off script, captions, signage, wardrobe and ritual; for the
+Northeast and Adivasi communities, a reviewer from that community</td>
+<td>No reviewer, or a reviewer from a neighbouring language (“a Tamil to
+check the Telugu”); [UNVERIFIED] cues unconfirmed</td>
+</tr>
+</tbody>
+</table>
+<div class="sourceCode" id="cb1"><pre class="sourceCode yaml"><code class="sourceCode yaml"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="fu">geography_lock</span><span class="kw">:</span></span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="at">  </span><span class="fu">region</span><span class="kw">:</span><span class="at"> </span><span class="kw">{</span><span class="fu">country</span><span class="kw">:</span><span class="at"> IN</span><span class="kw">,</span><span class="at"> </span><span class="fu">state</span><span class="kw">:</span><span class="at"> </span><span class="st">&quot;&quot;</span><span class="kw">,</span><span class="at"> </span><span class="fu">sub_region</span><span class="kw">:</span><span class="at"> </span><span class="st">&quot;&quot;</span><span class="kw">,</span><span class="at"> </span><span class="fu">city</span><span class="kw">:</span><span class="at"> </span><span class="st">&quot;&quot;</span><span class="kw">}</span></span>
+<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a><span class="at">  </span><span class="fu">city_tier</span><span class="kw">:</span><span class="at"> metro | tier2 | tier3 | rural</span></span>
+<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a><span class="at">  </span><span class="fu">language</span><span class="kw">:</span></span>
+<span id="cb1-5"><a href="#cb1-5" aria-hidden="true" tabindex="-1"></a><span class="at">    </span><span class="fu">spoken</span><span class="kw">:</span><span class="at"> </span><span class="st">&quot;&quot;</span><span class="co">            # e.g. Tamil (Kongu), Bhojpuri-coloured Hindi, Khaleeji Arabic</span></span>
+<span id="cb1-6"><a href="#cb1-6" aria-hidden="true" tabindex="-1"></a><span class="at">    </span><span class="fu">code_mix</span><span class="kw">:</span><span class="at"> </span><span class="st">&quot;&quot;</span><span class="co">          # Tanglish / Hinglish / Bengali-English / none</span></span>
+<span id="cb1-7"><a href="#cb1-7" aria-hidden="true" tabindex="-1"></a><span class="at">    </span><span class="fu">on_screen_script</span><span class="kw">:</span><span class="at"> </span><span class="st">&quot;&quot;</span><span class="co">  # composited, never generated</span></span>
+<span id="cb1-8"><a href="#cb1-8" aria-hidden="true" tabindex="-1"></a><span class="at">    </span><span class="fu">version_route</span><span class="kw">:</span><span class="at"> native_original | ai_dub_transcreated | captions_only</span></span>
+<span id="cb1-9"><a href="#cb1-9" aria-hidden="true" tabindex="-1"></a><span class="at">  </span><span class="fu">season</span><span class="kw">:</span></span>
+<span id="cb1-10"><a href="#cb1-10" aria-hidden="true" tabindex="-1"></a><span class="at">    </span><span class="fu">flight_window</span><span class="kw">:</span><span class="at"> </span><span class="st">&quot;&quot;</span></span>
+<span id="cb1-11"><a href="#cb1-11" aria-hidden="true" tabindex="-1"></a><span class="at">    </span><span class="fu">monsoon_phase</span><span class="kw">:</span><span class="at"> </span><span class="st">&quot;&quot;</span><span class="co">     # SW / NE / dry / winter, for this state on these dates</span></span>
+<span id="cb1-12"><a href="#cb1-12" aria-hidden="true" tabindex="-1"></a><span class="at">    </span><span class="fu">festival</span><span class="kw">:</span><span class="at"> </span><span class="kw">{</span><span class="fu">name</span><span class="kw">:</span><span class="at"> </span><span class="st">&quot;&quot;</span><span class="kw">,</span><span class="at"> </span><span class="fu">local_name</span><span class="kw">:</span><span class="at"> </span><span class="st">&quot;&quot;</span><span class="kw">,</span><span class="at"> </span><span class="fu">date_verified_against</span><span class="kw">:</span><span class="at"> </span><span class="st">&quot;&quot;</span><span class="kw">}</span></span>
+<span id="cb1-13"><a href="#cb1-13" aria-hidden="true" tabindex="-1"></a><span class="at">    </span><span class="fu">sunrise_sunset</span><span class="kw">:</span><span class="at"> </span><span class="st">&quot;&quot;</span></span>
+<span id="cb1-14"><a href="#cb1-14" aria-hidden="true" tabindex="-1"></a><span class="at">  </span><span class="fu">local_cues</span><span class="kw">:</span><span class="at"> </span><span class="kw">[]</span><span class="co">          # 3-5 specific, current, tier-matched; mark [UNVERIFIED] until reviewed</span></span>
+<span id="cb1-15"><a href="#cb1-15" aria-hidden="true" tabindex="-1"></a><span class="at">  </span><span class="fu">avoid</span><span class="kw">:</span><span class="at"> </span><span class="kw">[]</span><span class="co">               # clichés and cross-region bleed for this place</span></span>
+<span id="cb1-16"><a href="#cb1-16" aria-hidden="true" tabindex="-1"></a><span class="at">  </span><span class="fu">risk_flags</span><span class="kw">:</span><span class="at"> </span><span class="kw">[]</span><span class="co">          # map, flag, deity, religion+romance+festival, caste, local_champion, colourism, NE_racism, market_regulation, ai_label</span></span>
+<span id="cb1-17"><a href="#cb1-17" aria-hidden="true" tabindex="-1"></a><span class="at">  </span><span class="fu">native_reviewer</span><span class="kw">:</span><span class="at"> </span><span class="kw">{</span><span class="fu">name</span><span class="kw">:</span><span class="at"> </span><span class="st">&quot;&quot;</span><span class="kw">,</span><span class="at"> </span><span class="fu">origin</span><span class="kw">:</span><span class="at"> </span><span class="st">&quot;&quot;</span><span class="kw">,</span><span class="at"> </span><span class="fu">dialect</span><span class="kw">:</span><span class="at"> </span><span class="st">&quot;&quot;</span><span class="kw">,</span><span class="at"> </span><span class="fu">signed_off</span><span class="kw">:</span><span class="at"> </span><span class="ch">false</span><span class="kw">}</span></span></code></pre></div>
+<h2 id="conclusion">Conclusion</h2>
+<p>Geography is not a finishing pass. It is the first creative decision,
+because it fixes the language, the calendar, the cast, the set and the
+legal exposure before the idea exists. The evidence reverses a common
+studio instinct. AI makes versions cheap, which tempts a studio to make
+one master and dub or translate it. But the documented failures (the
+Sprite dub, Netflix’s Khasi song, Fortune’s retreat, Titan’s “Tamil”
+imagery, Cherrapunji’s Diwali) were all failures of sameness carried
+across a border, not failures of craft. The cheapness of AI should be
+spent on re-deriving each market’s scene from local truth, not on
+copying one scene more widely. The two cases that crossed India’s
+sharpest divide, Cadbury’s “Thoda Thoda” and Cadbury’s pin-code SRK,
+made the geography the idea itself.</p>
+<p>Three things remain unknown, and a studio can measure them better
+than the literature has. No independent 2022–2026 study publishes CTR or
+ROAS by Indian language on Meta or YouTube. No study maps which set cues
+tier-2 and tier-3 viewers read as “us”. No one has measured
+Indian-language AI lip-sync quality model by model. Logging every
+geo-locked variant against a national control would turn the
+[UNVERIFIED] tags in this report into the studio’s own evidence base
+within a few festive seasons.</p>
+</body>
+</html>
